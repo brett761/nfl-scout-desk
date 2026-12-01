@@ -2,6 +2,45 @@
 
 Beliefs about each input. Updated every Tuesday postmortem.
 
+## 2026-W12 (complete — MNF settled) — 2026-12-01
+
+**Headline:** Model MAE **8.36** (n=16; official rounded 8.34) vs market MAE **8.25**. Lost to the close by 0.11 and won **8/16** head-to-head; on the 15 locked games 7.58 vs 7.03. Model ATS at close 11-4-1. Signed bias in the home frame +3.81 (market +1.50); home teams 8–8. Fav-frame overprojection **+1.81** (locked 15 +3.26 vs market -0.43).
+- Best: SEA@SF **0.34** (gap +4.2 confirmed), WSH@ARI 2.24 (ARI 6 TO), NO@CIN 3.22, ATL@MIN 3.62 (gap +3.9 confirmed), GB@LAR 4.10 (gap +6.4 confirmed).
+- Worst: CAR@TB **22.98** (MNF, agreement game), DEN@PIT 19.94 (no lock; beat the close by 6.6), NE@LAC 18.11 (beat the close), PHI@DAL 11.10 (DAL −10 lost outright), BAL@HOU 9.94 (gap +6.4 falsified).
+- **DEN@PIT had no lock** (Black Friday fell between the Wed and Sunday freezes). Graded on bs-line-history v6; left out of the ablation.
+- **Eighth blind test:** old standing shrink lost again (8.07 vs 7.59; net +2.5 against). Fit-best grid 1.0/0 (7.00) and whole-model 0.6× (7.10) both won blind, first time.
+- **Injury layer:** 8/15 (7.59 with vs 7.68 without); neither W11 rule fired. Pool W2–W12 78/160.
+- **Backup QBs:** model 3–1 ATS in |gap|≥3 backup-QB games (3/10 overall). BAL and PHI IR-QB terms on experienced backups hurt for the second straight week (4/4).
+- **HFA:** home margin +0.28 at n=154; up to Emerging, backtest needed.
+- **Shadow (post-window, scratch-graded W12):** W12 7.78 vs official 8.34; W5–W12 9.62 vs 10.03 (ATS 48-56-11 vs 57-54-4). KEEP TESTING.
+- **Closes:** DK pickcenter post-final, identical to pull_closes.mjs --week 12; repo closes/2026-w12.json waits for the Tuesday fold.
+- **No numeric weight edits.**
+
+### Belief deltas
+| Feature | Prior (W11) | Now | Label |
+|---|---|---|---|
+| Team-rating shrink (standing pick) | Third blind loss; net +2.0 against | Fourth blind loss; net +2.5 against | Insufficient evidence |
+| Spread compression (fit-best) | Lost W11 blind | Won W12 blind | Insufficient evidence |
+| pff_ytd | W11 prefers 1.0 | W12 prefers 0; weekly 5–3 for dropping | Insufficient evidence |
+| Extreme \|gap\|≥8 | Strong (3/17) | 3/18 | **Strong signal** |
+| Mid-gap (3–8) | 32/66 | 37/76 | Insufficient evidence |
+| Backup-QB disagreement games | Emerging (0/6) | 3/10 | Emerging signal (weakened) |
+| IR-QB term on experienced backup | — | BAL, PHI 4/4 hurt | Emerging signal (new) |
+| Injury layer | Emerging (decrease candidate) | 8/15; pool 78/160 | Emerging signal (Sandmoney 0.5×) |
+| Stacked injury clusters | 18/42 | 21/46 | Emerging signal |
+| HFA 2.0 | Insufficient (+0.40, n=139) | +0.28, n=154 | Emerging signal (up) |
+| Q = 0.35 | 66% | 65% (W6–W12) | Emerging signal |
+| Doubtful = 1.0 | 29/29 | 32/32 | Emerging signal |
+| DVOA blend shadow | KEEP TESTING | W5–W12 9.62 vs 10.03 | KEEP TESTING |
+| Lock coverage | — | DEN@PIT unfrozen | Strong (process) |
+| Numeric weights / baselines | No edits | **No edits** | Strong (process) |
+
+### What would change minds
+- **Spread compression / pff_ytd 0:** Emerging if the fit-best variant wins blind in W13 and W14 too; dropped after two more blind losses.
+- **IR-QB decay:** confirm if a replay of IR-QB games with ≥2 backup starts shows a decayed term beats live by ≥0.3/game; falsify if the next three such games go the term's way.
+- **HFA:** promote a cut to a Brett decision only if the 2021–25 backtest prefers ≤1.5.
+- **Injury 0.5×:** unchanged from W11 (replay or W13 blind ≥0.1 better; drop if W13 helps ≥60%).
+
 ## 2026-W11 (complete — MNF settled) — 2026-11-24
 
 **Headline:** Model MAE **7.69** (n=13; official rounded 7.69) vs market MAE **7.92**. Beat the close by 0.23 and won **7/13** head-to-head; third straight week at or under the market. Model ATS at close 8–5. Signed bias in the home frame −6.43 (market −6.23); home teams 11–1 non-neutral. Fav-frame overprojection **−0.38**.

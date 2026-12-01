@@ -2,6 +2,34 @@
 
 Track whether projected injury points improve margin error.
 
+## 2026-W12 — 2026-12-01
+
+**Games with injury stack at lock:** 15/16 (11-25b Wed/Thanksgiving; 11-28a Sunday at the Sun 7:55 AM re-stamp; 11-29a SNF; 11-30a MNF). **DEN@PIT had no lock**, so it is not graded here. Non-zero term in all 15. The term reduced error in **8** of 15 live and **8** under the shrunk base. W12 MAE with injury 7.58, without 7.68, 0.5× 7.61. W2–W12 pool (n=162): live 9.987 with vs 9.948 without (78/160 helped, 49%); 0.5× 9.948. Neither W11 rule fired: not ≥60% (so the 0.5× idea stays), and 0.5× did not beat live by 0.1 (so it isn't confirmed either).
+
+### Findings
+- **IR-QB terms on experienced backups hurt again (4/4 over W11–W12).** BAL@HOU: BAL term (Lamar IR 1.5 cap + Madubuike OUT + Hawkins OUT) netted +2.16 toward HOU; Brissett (third straight start) covered +6.5 and lost by 3; hurt 2.16. PHI@DAL: PHI term (Hurts IR 0.76 + Baun IR) netted +1.40 toward DAL; Milton won 39–38 as a 9.5-pt dog; hurt 1.40. Both teams covered in W11 too (terms hurt 2.81 and 2.65). **Emerging signal** that IR terms should decay toward what the backup has shown; it is two teams, so no QB1 baseline change.
+- **Fresh QB1 OUTs priced about right.** SEA@SF: Purdy OUT 1.5 plus SF IR cluster netted −2.93 and helped 2.25 (SF still won by 3 with Mac Jones). NE@LAC: Herbert OUT 1.5 vs Maye OUT 1.5 netted −1.73 toward NE and helped 1.73 (NE won by 25). ARI Beck OUT (manual 0.45) helped 0.78.
+- **Backup sides vs close: 4/5** (PHI, BAL, NYG, SF covered; ARI didn't). NE@LAC (both backups), MIA and MIN (no live QB term) excluded. **W3–W12: 17/32.** Model ATS in backup-QB games with |gap|≥3: **3–1** (cumulative 3/10).
+- **Clusters:** MIA's IDL cluster (Sieler, Biggers, Grant, Phillips IR) + Achane helped 1.71 in NYJ@MIA. CAR's CB cluster (Evans, Horn IR; Okereke OUT) pushed CAR@TB 1.28 toward TB and CAR won by 18. Big terms ≥1.5: 3/4 this week, pool **21/46** (46%).
+- **Q designations (0.35):** non-OL Q rows with impact ≥0.2 showed box stats in **15/28 (54%)**; none of the no-stat Sunday Qs flipped after the lock (checked 11-29a). Box stats undercount IDL/FB rotation. W6–W12 **135/209 (65%)** vs 65% implied. Keep.
+- **Doubtful = 1.0:** 3/3 no stats (incl. Mesidor LAC, Jalen Davis CIN). **32/32** (W4, W6–W12). Keep.
+- **No home-sweep confound** this week (home 8–8).
+- **Late pull after the lock, fifth straight week:** 11-29a (10:10 AM) after the 7:55 AM re-stamp; no official line changed.
+
+### Positional baselines
+- **No `historical_adjustments` written.** The multi-game evidence (BAL/PHI IR-QB terms, 4 team-games) is about replacement quality for two teams, not a position baseline; the layer-level evidence (78/160) is a team-term scale question for Sandmoney. Q and Doubtful support the status priors. `positional-values.json` got only a `last_postmortem_review` stamp.
+
+### Process recommendations (not weight edits)
+1. Freeze every window, including Black Friday (DEN@PIT had no lock).
+2. Re-freeze Sunday locks after the late-morning pull when a priced row flips (five weeks running).
+3. Sandmoney: IR-QB term decay after 2+ backup starts; injury team term at 0.5×; stacked IR-QB + cluster cap.
+
+### What would confirm/falsify
+- **IR-QB decay:** confirmed if the replay beats live by ≥0.3/game on IR-QB games with ≥2 backup starts; falsified if the next three such games go the term's way.
+- **0.5× team term:** confirmed if the 2021–25 replay or W13 blind beats live by ≥0.1/game; dropped if W13 helps ≥60% live.
+- **Stacked-term cap:** confirmed if big terms stay ≤45% helpful at n≥50 (now 21/46).
+- **Q 0.35 too high:** >75% play rate at n≥230.
+
 ## 2026-W11 — 2026-11-24
 
 **Games with injury stack at lock:** 13/13 (injuries 11-18b TNF; 11-20b Sunday at the Friday 4:25 PM freeze, five re-stamped Sun 7:47 AM on street moves; 11-22a SNF; 11-23a MNF). Non-zero term in all 13. The term reduced error in **4** of 13 live and **5** under the shrunk base. W11 MAE with injury 7.69, without 7.03. Shrunk base: 9.39 with, 9.10 without. W2–W11 pool (n=147): live 10.232 with vs 10.180 without (70/145 helped, 48%); 0.5× 10.186; shrunk 9.99 vs 10.01. Second straight week under 50%: the W10 falsify rule for "earns its keep" is met.
