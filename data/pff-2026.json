@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "source_season": 2025,
-  "pulled": "2026-11-24",
+  "pulled": "2026-12-01",
   "source": "PFF+ Premium Stats CSV export (2025 REG), official download",
   "player_pool": 1994,
   "roster": {
-    "teams_as_of": "2026-11-24T10:44:50-05:00",
+    "teams_as_of": "2026-12-01T10:49:10-05:00",
     "map": "data/pff-roster-map-2026.json",
-    "moved": 291,
-    "dropped_no_2026_club": 114,
+    "moved": 293,
+    "dropped_no_2026_club": 113,
     "note": "2025 grades, counted for each player's current 2026 club (team_2025 shown on movers). Free agents, retired players and practice-squad players are left out; IR players stay in (debited through the injury sheet)."
   },
   "scoring": {
@@ -18,7 +18,7 @@
     "min_snaps": 200,
     "grade_per_point": 5.0,
     "cap": 1.5,
-    "league_grade": 70.93,
+    "league_grade": 70.98,
     "note": "Same 22 per club (11 OFF + 11 DEF by 2025 PFF grade, min snaps, on the 2026 roster). Surplus vs league mean of those 22. 5 grade \u2248 1 point, cap \u00b11.5. Does not rewrite the 2025 prior. Raw CSVs stay off the public desk."
   },
   "teams": {
@@ -172,14 +172,14 @@
           "snaps": 201
         }
       ],
-      "net": -0.9
+      "net": -0.92
     },
     "ATL": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 69.11,
-      "off_grade": 70.76,
+      "grade": 69.85,
+      "off_grade": 72.25,
       "def_grade": 67.45,
       "off": [
         {
@@ -205,6 +205,13 @@
           "pos": "TE",
           "grade": 73.6,
           "snaps": 961
+        },
+        {
+          "name": "Daniel Jones",
+          "pos": "QB",
+          "grade": 71.7,
+          "snaps": 756,
+          "team_2025": "IND"
         },
         {
           "name": "Matthew Bergeron",
@@ -243,13 +250,6 @@
           "pos": "TE",
           "grade": 56.4,
           "snaps": 565
-        },
-        {
-          "name": "Jahan Dotson",
-          "pos": "WR",
-          "grade": 55.4,
-          "snaps": 599,
-          "team_2025": "PHI"
         }
       ],
       "def": [
@@ -325,7 +325,7 @@
           "team_2025": "LAC"
         }
       ],
-      "net": -0.36
+      "net": -0.23
     },
     "BAL": {
       "n": 22,
@@ -477,7 +477,7 @@
           "snaps": 1029
         }
       ],
-      "net": 0.4
+      "net": 0.39
     },
     "BUF": {
       "n": 22,
@@ -626,7 +626,7 @@
           "team_2025": "ATL"
         }
       ],
-      "net": -0.32
+      "net": -0.33
     },
     "CAR": {
       "n": 22,
@@ -775,7 +775,7 @@
           "snaps": 244
         }
       ],
-      "net": -0.01
+      "net": -0.02
     },
     "CHI": {
       "n": 22,
@@ -925,7 +925,7 @@
           "snaps": 610
         }
       ],
-      "net": 0.3
+      "net": 0.29
     },
     "CIN": {
       "n": 22,
@@ -1073,7 +1073,7 @@
           "snaps": 498
         }
       ],
-      "net": -0.18
+      "net": -0.19
     },
     "CLE": {
       "n": 22,
@@ -1223,7 +1223,7 @@
           "snaps": 780
         }
       ],
-      "net": -0.93
+      "net": -0.94
     },
     "DAL": {
       "n": 22,
@@ -1373,7 +1373,7 @@
           "team_2025": "WSH"
         }
       ],
-      "net": 0.27
+      "net": 0.26
     },
     "DEN": {
       "n": 22,
@@ -1519,7 +1519,7 @@
           "snaps": 1089
         }
       ],
-      "net": 0.64
+      "net": 0.63
     },
     "DET": {
       "n": 22,
@@ -1669,7 +1669,7 @@
           "snaps": 446
         }
       ],
-      "net": 0.76
+      "net": 0.75
     },
     "GB": {
       "n": 22,
@@ -1818,7 +1818,7 @@
           "snaps": 724
         }
       ],
-      "net": 0.49
+      "net": 0.48
     },
     "HOU": {
       "n": 22,
@@ -1967,14 +1967,14 @@
           "team_2025": "TB"
         }
       ],
-      "net": 0.75
+      "net": 0.74
     },
     "IND": {
-      "n": 22,
-      "n_off": 11,
+      "n": 21,
+      "n_off": 10,
       "n_def": 11,
-      "grade": 67.61,
-      "off_grade": 68.94,
+      "grade": 68.68,
+      "off_grade": 71.31,
       "def_grade": 66.28,
       "off": [
         {
@@ -2037,13 +2037,6 @@
           "pos": "TE",
           "grade": 58.1,
           "snaps": 227
-        },
-        {
-          "name": "Charlie Heck",
-          "pos": "T",
-          "grade": 45.2,
-          "snaps": 473,
-          "team_2025": "TB"
         }
       ],
       "def": [
@@ -2118,7 +2111,7 @@
           "team_2025": "CIN"
         }
       ],
-      "net": -0.66
+      "net": -0.46
     },
     "JAX": {
       "n": 22,
@@ -2267,7 +2260,7 @@
           "team_2025": "ATL"
         }
       ],
-      "net": 0.55
+      "net": 0.54
     },
     "KC": {
       "n": 22,
@@ -2417,7 +2410,7 @@
           "snaps": 1021
         }
       ],
-      "net": 0.06
+      "net": 0.05
     },
     "LAC": {
       "n": 22,
@@ -2564,7 +2557,7 @@
           "snaps": 640
         }
       ],
-      "net": -0.03
+      "net": -0.04
     },
     "LAR": {
       "n": 22,
@@ -2864,15 +2857,15 @@
           "snaps": 607
         }
       ],
-      "net": -0.98
+      "net": -0.99
     },
     "MIA": {
       "n": 21,
       "n_off": 10,
       "n_def": 11,
-      "grade": 60.66,
+      "grade": 60.78,
       "off_grade": 62.93,
-      "def_grade": 58.6,
+      "def_grade": 58.83,
       "off": [
         {
           "name": "De'Von Achane",
@@ -3002,10 +2995,10 @@
           "snaps": 214
         },
         {
-          "name": "Jason Marshall Jr.",
-          "pos": "CB",
-          "grade": 40.8,
-          "snaps": 243
+          "name": "Matthew Butler",
+          "pos": "DI",
+          "grade": 43.3,
+          "snaps": 215
         }
       ],
       "net": -1.5
@@ -3160,7 +3153,7 @@
           "team_2025": "BAL"
         }
       ],
-      "net": 0.03
+      "net": 0.01
     },
     "NE": {
       "n": 22,
@@ -3311,7 +3304,7 @@
           "snaps": 949
         }
       ],
-      "net": 0.4
+      "net": 0.39
     },
     "NO": {
       "n": 22,
@@ -3460,7 +3453,7 @@
           "snaps": 695
         }
       ],
-      "net": -0.33
+      "net": -0.34
     },
     "NYG": {
       "n": 22,
@@ -3611,7 +3604,7 @@
           "snaps": 811
         }
       ],
-      "net": -0.66
+      "net": -0.67
     },
     "NYJ": {
       "n": 22,
@@ -3766,7 +3759,7 @@
           "team_2025": "CIN"
         }
       ],
-      "net": -0.1
+      "net": -0.11
     },
     "PHI": {
       "n": 22,
@@ -3918,14 +3911,14 @@
           "team_2025": "SEA"
         }
       ],
-      "net": 0.01
+      "net": 0.0
     },
     "PIT": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 72.65,
-      "off_grade": 71.17,
+      "grade": 72.24,
+      "off_grade": 70.36,
       "def_grade": 74.12,
       "off": [
         {
@@ -3972,12 +3965,6 @@
           "team_2025": "IND"
         },
         {
-          "name": "Aaron Rodgers",
-          "pos": "QB",
-          "grade": 68.7,
-          "snaps": 918
-        },
-        {
           "name": "Pat Freiermuth",
           "pos": "TE",
           "grade": 67.4,
@@ -3995,6 +3982,12 @@
           "grade": 64.4,
           "snaps": 590,
           "team_2025": "CAR"
+        },
+        {
+          "name": "Roman Wilson",
+          "pos": "WR",
+          "grade": 59.8,
+          "snaps": 253
         }
       ],
       "def": [
@@ -4068,7 +4061,7 @@
           "team_2025": "CHI"
         }
       ],
-      "net": 0.34
+      "net": 0.25
     },
     "SEA": {
       "n": 22,
@@ -4215,7 +4208,7 @@
           "snaps": 765
         }
       ],
-      "net": 1.19
+      "net": 1.18
     },
     "SF": {
       "n": 22,
@@ -4366,7 +4359,7 @@
           "snaps": 441
         }
       ],
-      "net": 0.54
+      "net": 0.52
     },
     "TB": {
       "n": 22,
@@ -4517,7 +4510,7 @@
           "team_2025": "MIA"
         }
       ],
-      "net": -0.37
+      "net": -0.38
     },
     "TEN": {
       "n": 22,
@@ -4673,7 +4666,7 @@
           "team_2025": "CLE"
         }
       ],
-      "net": -0.85
+      "net": -0.86
     },
     "WSH": {
       "n": 22,
@@ -4827,10 +4820,11 @@
           "snaps": 511
         }
       ],
-      "net": -0.02
+      "net": -0.03
     }
   },
   "missing": [
+    "IND",
     "MIA"
   ]
 }
