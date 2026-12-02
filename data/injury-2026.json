@@ -1,15 +1,15 @@
 {
-  "pulled": "2026-12-01a",
-  "pulled_et": "2026-12-01 10:13 AM ET (America/New_York)",
-  "phase": "WORKING-TUE",
+  "pulled": "2026-12-02a",
+  "pulled_et": "2026-12-02 10:05 AM ET (America/New_York)",
+  "phase": "WORKING-WED",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=12&year=2026",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=13&year=2026"
   ],
-  "note": "WORKING-TUE 2026-12-01a (Tuesday ESPN refresh; Week 12 fully FINAL incl. MNF CAR@TB, no protects; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR Thu 12/3; official sheet Wed ~4pm ET) | prior: WORKING-MON 2026-11-30a (Monday ESPN refresh; Week 12 MNF CAR@TB tonight, CAR/TB weekly sheet protected; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR) | prior: WORKING-SUN 2026-11-29a (Sunday AM ESPN refresh; FINAL teams GB/LAR/CHI/DET/PHI/DAL/KC/BUF/DEN/PIT held verbatim from 2026-11-28a) | prior: WORKING-SAT 2026-11-28a (after Friday FINAL 2026-11-27b) (Week 12 Sunday/SNF/MNF card; prior seed 2026-11-27b FINAL; Saturday ESPN moves applied; DEN/PIT Black Friday rows held verbatim). ESPN injuries API after the official ~4 PM ET Friday report; club injury reports (<club>.com/team/injury-report, curl ~4:32 PM ET) override ESPN where it differed. Wed GB@LAR + Thanksgiving CHI@DET/PHI@DAL/KC@BUF FINAL; Black Friday DEN@PIT in progress at pull - DEN/PIT soft-protect held.  Gaps: nfl.com reg12 Game Status blank for Sunday clubs at pull; club Friday Game Status UNSPECIFIED at pull for CLE/LV (SNF), SF/SEA, LAC, BAL/HOU partial (HOU 5 posted), CIN partial (4 posted)/NO, WSH partial (1 posted), NYJ partial (4 posted); CAR/TB (MNF) on a Thu-Sat schedule, Saturday report. ESPN Friday tags followed as-is for those. SNF LV@CLE / MNF CAR@TB: Friday designations used; refresh Saturday/Monday if status moves. Finished clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
-  "espn_timestamp": "2026-12-01T15:13:10Z",
+  "note": "WORKING-WED 2026-12-02a (Wednesday AM ESPN refresh; Week 13 open, TNF KC@LAR Thu 12/3, byes BAL/IND/LV/NYJ; official sheet Wed ~4pm ET not yet out) | prior: WORKING-TUE 2026-12-01a (Tuesday ESPN refresh; Week 12 fully FINAL incl. MNF CAR@TB, no protects; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR Thu 12/3; official sheet Wed ~4pm ET) | prior: WORKING-MON 2026-11-30a (Monday ESPN refresh; Week 12 MNF CAR@TB tonight, CAR/TB weekly sheet protected; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR) | prior: WORKING-SUN 2026-11-29a (Sunday AM ESPN refresh; FINAL teams GB/LAR/CHI/DET/PHI/DAL/KC/BUF/DEN/PIT held verbatim from 2026-11-28a) | prior: WORKING-SAT 2026-11-28a (after Friday FINAL 2026-11-27b) (Week 12 Sunday/SNF/MNF card; prior seed 2026-11-27b FINAL; Saturday ESPN moves applied; DEN/PIT Black Friday rows held verbatim). ESPN injuries API after the official ~4 PM ET Friday report; club injury reports (<club>.com/team/injury-report, curl ~4:32 PM ET) override ESPN where it differed. Wed GB@LAR + Thanksgiving CHI@DET/PHI@DAL/KC@BUF FINAL; Black Friday DEN@PIT in progress at pull - DEN/PIT soft-protect held.  Gaps: nfl.com reg12 Game Status blank for Sunday clubs at pull; club Friday Game Status UNSPECIFIED at pull for CLE/LV (SNF), SF/SEA, LAC, BAL/HOU partial (HOU 5 posted), CIN partial (4 posted)/NO, WSH partial (1 posted), NYJ partial (4 posted); CAR/TB (MNF) on a Thu-Sat schedule, Saturday report. ESPN Friday tags followed as-is for those. SNF LV@CLE / MNF CAR@TB: Friday designations used; refresh Saturday/Monday if status moves. Finished clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
+  "espn_timestamp": "2026-12-02T15:05:39Z",
   "teams": {
     "ARI": [
       {
@@ -359,7 +359,7 @@
         "name": "Lamar Jackson",
         "pos": "QB1",
         "status": "IR",
-        "note": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will reevaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",
+        "note": "GM Eric DeCosta said Monday that Jackson is in the \"early stages\" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 1.5,
@@ -465,6 +465,24 @@
     ],
     "CAR": [
       {
+        "name": "Jaycee Horn",
+        "pos": "CB1",
+        "status": "IR",
+        "note": "Panthers head coach Dave Canales said Tuesday that he is hopeful that Horn (quadriceps) can return to practice soon, Alex Zietlow of The Charlotte Observer reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Jonathon Brooks",
+        "pos": "RB1",
+        "status": "IR",
+        "note": "Panthers head coach Dave Canales said Tuesday that Brooks (groin) will be activated from injured reserve this week, Joe Person of The Athletic reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
         "name": "Bobby Okereke",
         "pos": "LB",
         "status": "QUESTIONABLE",
@@ -479,14 +497,6 @@
         "pos": "LB",
         "status": "QUESTIONABLE",
         "note": "Jones (ankle) has been ruled out for Monday night's game against the Bucs.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Jonathon Brooks",
-        "pos": "RB1",
-        "status": "IR",
-        "note": "Brooks (groin) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Buccaneers, Mike Kaye of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -507,16 +517,6 @@
         "note": "The Panthers designated Incoom (calf) to return from injured reserve Wednesday, Mike Kaye of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Jaycee Horn",
-        "pos": "CB1",
-        "status": "IR",
-        "note": "Horn is progressing well in his recovery from a quadriceps injury, Joe Person of The Athletic reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
       },
       {
         "name": "Isaiah Simmons",
@@ -574,6 +574,24 @@
     ],
     "CHI": [
       {
+        "name": "Hayden Large",
+        "pos": "TE1",
+        "status": "IR",
+        "note": "The Bears designated Large (abdomen) to return from injured reserve, Courtney Cronin of ESPN.com reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Coby Bryant",
+        "pos": "S",
+        "status": "IR",
+        "note": "Bears coach Ben Johnson said Tuesday that Bryant (knee) isn't ready to practice yet but still could return before the end of the season, Adam Hoge of AllCHGO.com reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
         "name": "Roschon Johnson",
         "pos": "RB1",
         "status": "QUESTIONABLE",
@@ -610,7 +628,7 @@
         "name": "Colston Loveland",
         "pos": "TE1",
         "status": "OUT",
-        "note": "Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN reports.",
+        "note": "Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
@@ -649,16 +667,6 @@
         "note": "Jones (knee) is out for the rest of the season, Brad Biggs of the Chicago Tribune reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Coby Bryant",
-        "pos": "S",
-        "status": "IR",
-        "note": "Coach Ben Johnson said Wednesday that Bryant (knee) will start running again in the \"near future,\" Courtney Cronin of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
       },
       {
         "name": "Cole Kmet",
@@ -715,7 +723,7 @@
         "name": "Tee Higgins",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Coach Zac Taylor noted Monday that  Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports.",
+        "note": "Coach Zac Taylor noted Monday that Higgins (hamstring) isn't expected to practice Wednesday, Jay Morrison of SI.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
@@ -776,6 +784,16 @@
     ],
     "CLE": [
       {
+        "name": "Deshaun Watson",
+        "pos": "QB1",
+        "status": "IR",
+        "note": "The Browns placed Watson (knee) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
+      },
+      {
         "name": "Derek Barnett",
         "pos": "EDGE1",
         "status": "QUESTIONABLE",
@@ -793,16 +811,6 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Deshaun Watson",
-        "pos": "QB1",
-        "status": "OUT",
-        "note": "After sustaining what coach Todd Monken described as a \"significant\" knee injury during the fourth quarter of Sunday night's 16-13 loss to the Raiders, Watson was admitted to University Hospitals as a precaution and is slated to undergo further testing to determine the severity o",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
         "impact_source": "madden"
       },
       {
@@ -905,7 +913,7 @@
         "name": "Jake Ferguson",
         "pos": "TE1",
         "status": "QUESTIONABLE",
-        "note": "Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough practice, Calvin Watkins of The Dallas Morning News reports.",
+        "note": "Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough, Calvin Watkins of The Dallas Morning News reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "injury": "Knee/Ankle",
@@ -1205,7 +1213,7 @@
         "name": "Christian Watson",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Packers head coach Matt LaFleur said Monday that Watson remains in the concussion protocol but has already passed some of the testing since exiting Wednesday's 26-13 loss to the Rams, Rob Demovsky of ESPN.com reports.",
+        "note": "Packers head coach Matt LaFleur said Monday that Watson remains in the concussion protocol but already has passed some of the testing since exiting Wednesday's 26-13 loss to the Rams, Rob Demovsky of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
@@ -1638,6 +1646,14 @@
     ],
     "KC": [
       {
+        "name": "Jalen Royals",
+        "pos": "WR2",
+        "status": "QUESTIONABLE",
+        "note": "Royals (ankle) remained sidelined for Tuesday's practice, Pete Sweeney of The Kansas City Star reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
         "name": "Omarr Norman-Lott",
         "pos": "IDL",
         "status": "QUESTIONABLE",
@@ -1658,14 +1674,6 @@
         "injury": "Ankle",
         "impact": 0.3,
         "impact_source": "manual"
-      },
-      {
-        "name": "Jalen Royals",
-        "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "Royals (ankle) did not participate in Monday's practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
       },
       {
         "name": "Trey Smith",
@@ -1829,7 +1837,7 @@
         "name": "Justin Herbert",
         "pos": "QB1",
         "status": "QUESTIONABLE",
-        "note": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of boltbeat.com reports.",
+        "note": "Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of Bolt Beat reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 1.5,
@@ -1917,15 +1925,24 @@
     ],
     "LAR": [
       {
-        "name": "Steve Avila",
-        "pos": "OG",
+        "name": "Tyler Higbee",
+        "pos": "TE1",
         "status": "QUESTIONABLE",
-        "note": "Avila (hamstring) is expected to practice next week, Sarah Barshop of ESPN.com reports.",
+        "note": "Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chiefs, Stu Jackson of the Rams' official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
-        "injury": "Hamstring",
-        "impact": 0.3,
-        "impact_source": "manual"
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Kyren Williams",
+        "pos": "RB1",
+        "status": "QUESTIONABLE",
+        "note": "Head coach Sean McVay said that Williams (toe) will be listed as a limited participant in Tuesday's practice, but is expected to play Thursday against the Chiefs, Stu Jackson of the Rams' official site reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.5,
+        "impact_source": "madden"
       },
       {
         "name": "Kam Curl",
@@ -1942,26 +1959,6 @@
         "pos": "EDGE1",
         "status": "QUESTIONABLE",
         "note": "Garrett (knee) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.5,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Tyler Higbee",
-        "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Higbee (chest) was limited in Monday's practice, Sarah Barshop of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Kyren Williams",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Williams (toe) was deemed a limited participant in Monday's practice, Adam Caplan of SiriusXM NFL Radio reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.5,
@@ -2174,6 +2171,24 @@
     ],
     "MIA": [
       {
+        "name": "Ronnie Harrison Jr.",
+        "pos": "LB",
+        "status": "IR",
+        "note": "The Dolphins placed Harrison (wrist) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Malik Washington",
+        "pos": "WR2",
+        "status": "IR",
+        "note": "The Dolphins placed Washington (knee) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
         "name": "Jared Wayne",
         "pos": "WR2",
         "status": "QUESTIONABLE",
@@ -2206,16 +2221,6 @@
         "note": "Head coach Jeff Hafley said Monday that he's \"not sure\" whether Willis (groin/core) will be ready to return from IR when he's eligible to do so following Week 13 action, according to C. Isaiah Smalls II of the Miami Herald.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Malik Washington",
-        "pos": "WR2",
-        "status": "OUT",
-        "note": "Washington sustained a torn ACL during Sunday's loss to the Jets and is out for the season, according to Ian Rapoport of NFL Network reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
       },
       {
         "name": "Jordan Phillips",
@@ -2484,6 +2489,16 @@
     ],
     "NO": [
       {
+        "name": "Tyler Shough",
+        "pos": "QB1",
+        "status": "OUT",
+        "note": "Shough sustained a separated right shoulder in Sunday's 19-9 loss to the Bengals and is facing a projected recovery timeline of roughly six weeks, Adam Schefter of ESPN reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 1.0,
+        "impact_source": "madden"
+      },
+      {
         "name": "Asim Richards",
         "pos": "RT",
         "status": "QUESTIONABLE",
@@ -2510,16 +2525,6 @@
         "on": true,
         "impact": 0.2,
         "impact_source": "pff"
-      },
-      {
-        "name": "Tyler Shough",
-        "pos": "QB1",
-        "status": "QUESTIONABLE",
-        "note": "Saints head coach Kellen Moore said Monday that Shough is still being evaluated after sustaining a right shoulder injury during Sunday's 19-9 loss to the Bengals, Matthew Paras of The New Orleans Times-Picayune reports. \"We should know in the next day or so,\" Moore said.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 1.0,
-        "impact_source": "madden"
       },
       {
         "name": "Christen Miller",
@@ -2894,6 +2899,16 @@
     ],
     "PIT": [
       {
+        "name": "Derrick Harmon",
+        "pos": "IDL",
+        "status": "IR",
+        "note": "The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
         "name": "Cole Holcomb",
         "pos": "LB",
         "status": "QUESTIONABLE",
@@ -2943,6 +2958,14 @@
       }
     ],
     "SEA": [
+      {
+        "name": "Drew Lock",
+        "pos": "DEPTH",
+        "status": "IR",
+        "note": "The Seahawks placed Lock on injured reserve Tuesday due to right elbow tendinitis, John Boyle of the team's official site reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
       {
         "name": "Jarran Reed",
         "pos": "IDL",
@@ -3049,7 +3072,7 @@
         "name": "Deebo Samuel Sr.",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Coach Kyle Shanahan noted Monday that Samuel (shoulder), who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN reports.",
+        "note": "Coach Kyle Shanahan noted Monday that Samuel, who is dealing with a shoulder issue, will be evaluated as the coming week goes on, Nick Wagoner of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -3366,6 +3389,14 @@
     ],
     "WSH": [
       {
+        "name": "Treylon Burks",
+        "pos": "WR2",
+        "status": "QUESTIONABLE",
+        "note": "Commanders head coach Dan Quinn said Monday that he's not concerned about Burks' availability for Sunday's game at Tennessee, but noted that the wideout will \"be limited, for sure\" to begin Week 13 prep while he recovers from a hip injury, Zach Selby of the team's official site r",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
         "name": "Amik Robertson",
         "pos": "CB1",
         "status": "QUESTIONABLE",
@@ -3379,7 +3410,7 @@
         "name": "Dyami Brown",
         "pos": "WR2",
         "status": "IR",
-        "note": "Brown (calf) could return for the end of the 2026 season, Tashan Reed of The Washington Post reported Monday.",
+        "note": "Brown (calf) could return before the end of the 2026 season, Tashan Reed of The Washington Post reported Monday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3395,7 +3426,7 @@
         "name": "Antonio Williams",
         "pos": "WR2",
         "status": "DOUBTFUL",
-        "note": "Williams is expected to have surgery on his meniscus in the coming days, Ian Rapoport of NFL Network reports.",
+        "note": "Williams is expected to undergo surgery on his meniscus in the coming days, and the Commanders are hopeful that he'll be able to return after missing \"just a few weeks,\" Ian Rapoport of NFL Network reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -3505,5 +3536,5 @@
       }
     ]
   },
-  "stamp": "2026-12-01a"
+  "stamp": "2026-12-02a"
 }
