@@ -57,3 +57,10 @@ Pulled 2026-12-02 10:05 AM ET (America/New_York). Stamp `injury_pulled=2026-12-0
 - ESPN API timestamp 2026-12-02T15:05:39Z.
 
 Sources: ESPN injuries API; nfl.com/injuries/league/2026/reg12; club injury reports; Week 12 scoreboard.
+
+## 2026-12-02b FINAL (Week 13 TNF KC@LAR)
+
+- Official Wed Game Status (chiefs.com reg-13 table + nfl.com Week 13 report), pulled ~4:20 PM ET. LAR statuses from the nfl.com article (therams.com Game Status still UNSPECIFIED at pull).
+- KC: Trey Smith RG (manual 0.5), Jaylon Moore RT (manual 0.35), Jalen Royals WR (manual 0.1), Norman-Lott DT (manual 0.1) OUT; Ezeudu OG (manual 0.15), Peter Woods DT (manual 0.2) Q. Term -2.12 to -2.97.
+- LAR: Shelton C OUT (manual 0.4); Garrett, K. Williams, Curl, Higbee no game status (off). Term -4.32 to -3.80.
+- B$ LAR -1.48 raw (-1.5) vs DK LAR +2.5 / 42.5 (open LAR -3.5 / 47.5). Shadow DVOA blend -5.03. Valuation data/injury-valuation/weeks/2026-W13-kc-lar.json. KC/LAR rows TNF-protected. Other clubs on 2026-12-02a WORKING-WED ESPN tags.

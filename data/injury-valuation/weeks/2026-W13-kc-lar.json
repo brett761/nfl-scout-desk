@@ -1,0 +1,35 @@
+{
+  "week": 13, "season": 2026, "game": "KC@LAR", "window": "TNF", "stamp": "2026-12-02b", "phase": "FINAL",
+  "sources": ["https://www.chiefs.com/team/injury-report/week/reg-13", "https://www.therams.com/team/injury-report/week/reg-13", "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season", "https://www.nfl.com/injuries/league/2026/reg13"],
+  "pulled_et": "2026-12-02 4:20 PM ET",
+  "raw": "data/injury-valuation/weeks/2026-W13-kc-lar-official-raw.md",
+  "official": {
+    "KC": [
+      {"name": "Trey Smith", "pos": "RG", "injury": "Ankle", "practice": "DNP/DNP/DNP", "status": "OUT", "p_play": 0, "on": true, "impact_source": "manual", "replacement": "Mike Caliendo (Madden 65) or Joshua Ezeudu (67, Q)", "replacement_quality": "well below average", "range": [0.35, 0.65], "desk_impact": 0.5, "valuation": "Madden 93 RG, one of the best guards in the league; drop to a 65-67 backup is the largest non-QB gap on either side. Was Q 0.25 madden (0.09 live). Auto cap 0.25 undersells; manual 0.5. Market already credited about 1 pt to 'KC G Smith questionable' per public line-move logs."},
+      {"name": "Jaylon Moore", "pos": "RT", "injury": "Ankle", "practice": "LP/LP/LP", "status": "OUT", "p_play": 0, "on": true, "impact_source": "manual", "replacement": "Joshua Ezeudu (67, Q) / Fred Johnson (65)", "replacement_quality": "below average", "range": [0.2, 0.45], "desk_impact": 0.35, "valuation": "Starting RT Madden 72; Simmons (LT, 80) already on IR. Was Q manual 0.3. Now Out, manual 0.35 (slightly up because the swing tackle is also Q)."},
+      {"name": "Jalen Royals", "pos": "WR", "injury": "Ankle", "practice": "DNP x3", "status": "OUT", "p_play": 0, "on": true, "impact_source": "manual", "replacement": "Rice 86 / Downs 81 / Worthy 79 all healthy", "replacement_quality": "fine", "range": [0.05, 0.15], "desk_impact": 0.1, "valuation": "WR4-5 Madden 71. Auto 0.25 overstates a depth receiver; manual 0.1."},
+      {"name": "Omarr Norman-Lott", "pos": "DT", "injury": "NIR (Personal) / Knee", "practice": "DNP/LP/DNP", "status": "OUT", "p_play": 0, "on": true, "impact_source": "manual", "range": [0.05, 0.15], "desk_impact": 0.1, "valuation": "Rotational DT Madden 71; Tonga (FP) and Jones healthy. Standing manual 0.1, now full Out."},
+      {"name": "Joshua Ezeudu", "pos": "OG/OT", "injury": "Foot", "practice": "LP/LP/LP", "status": "QUESTIONABLE", "p_play": 0.7, "on": true, "impact_source": "manual", "range": [0.0, 0.1], "desk_impact": 0.15, "valuation": "Backup OL (Madden 67) who is the likely fill-in for Smith or Moore. Matters only through the OL cascade. Manual 0.15 x Q 0.35 = 0.05 expected. Added from the official sheet (not on the working list)."},
+      {"name": "Peter Woods", "pos": "DT", "injury": "Neck / Ankle", "practice": "FP/LP/LP", "status": "QUESTIONABLE", "p_play": 0.75, "on": true, "impact_source": "manual", "range": [0.03, 0.1], "desk_impact": 0.2, "valuation": "Rookie DT Madden 75, rotation starter. Manual 0.2 x Q 0.35 = 0.07 expected. Added from the official sheet."},
+      {"name": "Mahomes, Kelce, Rice, Walker III, Bolton, Gray, Tonga", "status": "none", "on": false, "valuation": "Full practice all week, no game status. Walker III return (groin) is a positive the market already moved on."},
+      {"name": "IR rows (Sneed, Simmons, Wiley, B. Smith, Thornton, Holiday, McDonald, VanSumeren)", "status": "IR", "on": true, "valuation": "Unchanged."}
+    ],
+    "LAR": [
+      {"name": "Coleman Shelton", "pos": "C", "injury": "Hamstring", "practice": "DNP/DNP", "status": "OUT", "p_play": 0, "on": true, "impact_source": "manual", "replacement": "Justin Dedich (67) / depth; McMahon on IR", "replacement_quality": "below average", "range": [0.3, 0.5], "desk_impact": 0.4, "valuation": "Unchanged from the W12 FINAL valuation (manual 0.4)."},
+      {"name": "Myles Garrett", "pos": "EDGE", "practice": "LP/LP", "status": "none", "on": false, "valuation": "No game status on the official Wed sheet -> plays. Was Q 0.5 (0.18 live). Off (+0.18 to LAR)."},
+      {"name": "Kyren Williams", "pos": "RB", "practice": "LP/LP", "status": "none", "on": false, "valuation": "No game status -> plays. Was Q 0.5 (0.18 live). Off (+0.18)."},
+      {"name": "Kam Curl", "pos": "S", "practice": "LP/LP", "status": "none", "on": false, "valuation": "No game status -> off (+0.09)."},
+      {"name": "Tyler Higbee", "pos": "TE", "practice": "LP/LP", "status": "none", "on": false, "valuation": "No game status -> off (+0.07)."},
+      {"name": "Stafford (right elbow), Avila, Parkinson, McCollough, T. Davis", "status": "none", "on": false, "valuation": "Full practice (Avila LP then FP), no status. Not priced."},
+      {"name": "IR rows (Nacua, Adams, Watson, P. Ford, McMahon, Murray, Grupe K, others)", "status": "IR", "on": true, "valuation": "Unchanged."}
+    ]
+  },
+  "unit_effects": {
+    "KC_OL": "Trey Smith (RG) and Jaylon Moore (RT) out with Simmons (LT) on IR: three of the opening-day OL starters gone and the swing fill-in (Ezeudu) is Q. Faces a LAR front ranked No. 1 in defensive EPA with Garrett active. Manuals carry it (0.85 + 0.05 expected vs about 0.2 live before); no separate interaction add to avoid double counting.",
+    "LAR_offense": "Nacua and Adams on IR (already priced); Higbee, K. Williams cleared with no status. Shelton out with McMahon IR leaves the interior thin, as in Week 12."
+  },
+  "team_injury_term": {"KC": {"before": -2.12, "after": -2.97}, "LAR": {"before": -4.32, "after": -3.80}},
+  "net_injury_swing_toward_LAR": 1.37,
+  "b_line_home_spread": {"before_raw": -0.11, "after_raw": -1.48, "published": -1.5, "street_dk": 2.5, "ou_dk": 42.5, "open_dk": -3.5, "open_ou_dk": 47.5, "shadow_dvoa_blend_before": -3.66, "shadow_dvoa_blend": -5.03, "b_total": 42.3},
+  "confidence": "Moderate"
+}

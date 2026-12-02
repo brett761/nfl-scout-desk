@@ -1,14 +1,15 @@
 {
-  "pulled": "2026-12-02a",
-  "pulled_et": "2026-12-02 10:05 AM ET (America/New_York)",
-  "phase": "WORKING-WED",
+  "pulled": "2026-12-02b",
+  "pulled_et": "2026-12-02 4:20 PM ET (America/New_York)",
+  "phase": "FINAL",
   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-    "https://www.nfl.com/injuries/",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=12&year=2026",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=13&year=2026"
+    "https://www.chiefs.com/team/injury-report/week/reg-13",
+    "https://www.therams.com/team/injury-report/week/reg-13",
+    "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
+    "https://www.nfl.com/injuries/league/2026/reg13",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries"
   ],
-  "note": "WORKING-WED 2026-12-02a (Wednesday AM ESPN refresh; Week 13 open, TNF KC@LAR Thu 12/3, byes BAL/IND/LV/NYJ; official sheet Wed ~4pm ET not yet out) | prior: WORKING-TUE 2026-12-01a (Tuesday ESPN refresh; Week 12 fully FINAL incl. MNF CAR@TB, no protects; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR Thu 12/3; official sheet Wed ~4pm ET) | prior: WORKING-MON 2026-11-30a (Monday ESPN refresh; Week 12 MNF CAR@TB tonight, CAR/TB weekly sheet protected; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR) | prior: WORKING-SUN 2026-11-29a (Sunday AM ESPN refresh; FINAL teams GB/LAR/CHI/DET/PHI/DAL/KC/BUF/DEN/PIT held verbatim from 2026-11-28a) | prior: WORKING-SAT 2026-11-28a (after Friday FINAL 2026-11-27b) (Week 12 Sunday/SNF/MNF card; prior seed 2026-11-27b FINAL; Saturday ESPN moves applied; DEN/PIT Black Friday rows held verbatim). ESPN injuries API after the official ~4 PM ET Friday report; club injury reports (<club>.com/team/injury-report, curl ~4:32 PM ET) override ESPN where it differed. Wed GB@LAR + Thanksgiving CHI@DET/PHI@DAL/KC@BUF FINAL; Black Friday DEN@PIT in progress at pull - DEN/PIT soft-protect held.  Gaps: nfl.com reg12 Game Status blank for Sunday clubs at pull; club Friday Game Status UNSPECIFIED at pull for CLE/LV (SNF), SF/SEA, LAC, BAL/HOU partial (HOU 5 posted), CIN partial (4 posted)/NO, WSH partial (1 posted), NYJ partial (4 posted); CAR/TB (MNF) on a Thu-Sat schedule, Saturday report. ESPN Friday tags followed as-is for those. SNF LV@CLE / MNF CAR@TB: Friday designations used; refresh Saturday/Monday if status moves. Finished clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
+  "note": "FINAL 2026-12-02b Week 13 TNF KC@LAR after official Wed Game Status (chiefs.com reg-13 table + nfl.com Week 13 report; therams.com Game Status UNSPECIFIED at pull, LAR from nfl.com article). KC OUT: Trey Smith RG (manual 0.5), Jaylon Moore RT (manual 0.35), Jalen Royals WR (manual 0.1), Norman-Lott DT (manual 0.1); Q: Ezeudu OG (manual 0.15), Peter Woods DT (manual 0.2). LAR OUT: Shelton C (manual 0.4); Higbee, Kyren Williams, Curl, Garrett no game status -> off. KC/LAR rows TNF-protected: later ESPN reseeds must not soften them. Other clubs unchanged from 2026-12-02a WORKING-WED (ESPN tags as-is). Doubtful 1.0. Standing manuals preserved. | prior: WORKING-WED 2026-12-02a (Wednesday AM ESPN refresh; Week 13 open, TNF KC@LAR Thu 12/3, byes BAL/IND/LV/NYJ; official sheet Wed ~4pm ET not yet out) | prior: WORKING-TUE 2026-12-01a (Tuesday ESPN refresh; Week 12 fully FINAL incl. MNF CAR@TB, no protects; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR Thu 12/3; official sheet Wed ~4pm ET) | prior: WORKING-MON 2026-11-30a (Monday ESPN refresh; Week 12 MNF CAR@TB tonight, CAR/TB weekly sheet protected; Week 13 open, byes BAL/IND/LV/NYJ, TNF KC@LAR) | prior: WORKING-SUN 2026-11-29a (Sunday AM ESPN refresh; FINAL teams GB/LAR/CHI/DET/PHI/DAL/KC/BUF/",
   "espn_timestamp": "2026-12-02T15:05:39Z",
   "teams": {
     "ARI": [
@@ -458,7 +459,7 @@
         "name": "Dorian Strong",
         "pos": "DEPTH",
         "status": "NFI",
-        "note": "FINAL TNF. Neck \u2014 reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
+        "note": "FINAL TNF. Neck — reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872932",
         "on": true
       }
@@ -687,7 +688,7 @@
         "on": true,
         "impact": 0.25,
         "impact_source": "manual",
-        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone \u2014 fills missing auto at tier cap."
+        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone — fills missing auto at tier cap."
       },
       {
         "name": "Noah Sewell",
@@ -870,7 +871,7 @@
         "name": "Kendrick Green",
         "pos": "OG",
         "status": "IR",
-        "note": "ir Explicit impact 0 \u2014 depth IR; no pos_base fallthrough.",
+        "note": "ir Explicit impact 0 — depth IR; no pos_base fallthrough.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0,
@@ -1648,42 +1649,46 @@
       {
         "name": "Jalen Royals",
         "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "Royals (ankle) remained sidelined for Tuesday's practice, Pete Sweeney of The Kansas City Star reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "status": "OUT",
+        "note": "Official Wed FINAL Out (DNP x3). WR Madden 71, depth behind Rice 86/Downs 81/Worthy 79 (all healthy). Small drop-off; manual 0.1 vs auto 0.25.",
+        "source": "https://www.chiefs.com/team/injury-report/week/reg-13",
+        "on": true,
+        "injury": "Ankle",
+        "impact": 0.1,
+        "impact_source": "manual"
       },
       {
         "name": "Omarr Norman-Lott",
         "pos": "IDL",
-        "status": "QUESTIONABLE",
-        "note": "Norman-Lott (knee) has been ruled out ahead of Thursday night's game against the Bills.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL Out (DNP/LP/DNP). Rotational DT, Madden 71; Tonga full. Standing manual 0.1.",
+        "source": "https://www.chiefs.com/team/injury-report/week/reg-13",
         "on": true,
-        "injury": "Knee",
+        "injury": "NIR (Personal) / Knee",
         "impact": 0.1,
         "impact_source": "manual"
       },
       {
         "name": "Jaylon Moore",
         "pos": "RT",
-        "status": "QUESTIONABLE",
-        "note": "Moore (ankle) was a limited participant at practice Monday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL Out (LP/LP/LP). Starting RT (Madden 72) with Simmons (LT) on IR: two OL starters plus Simmons gone. Replacement Ezeudu (67, Q) / Fred Johnson (65). Manual 0.35 (was 0.3 Q).",
+        "source": "https://www.chiefs.com/team/injury-report/week/reg-13",
         "on": true,
         "injury": "Ankle",
-        "impact": 0.3,
+        "impact": 0.35,
         "impact_source": "manual"
       },
       {
         "name": "Trey Smith",
         "pos": "OG",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Andy Reid said Smith sustained an ankle sprain during Thursday's 13-10 loss in Buffalo, Charles Goldman of AtoZSports.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL Out (DNP/DNP/DNP). Starting RG, Madden 93 (elite). Replacement Mike Caliendo (65) or Joshua Ezeudu (67, himself Q). Faces LAR interior of Kobie Turner (85)/Braden Fiske (79) with Garrett (no status) on the edge. Manual 0.5 vs auto cap 0.25.",
+        "source": "https://www.chiefs.com/team/injury-report/week/reg-13",
         "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
+        "impact": 0.5,
+        "impact_source": "manual",
+        "injury": "Ankle"
       },
       {
         "name": "Ben VanSumeren",
@@ -1753,6 +1758,28 @@
         "status": "IR",
         "note": "Holiday (undisclosed) was placed on injured reserve by the Chiefs on Sunday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Joshua Ezeudu",
+        "pos": "OG",
+        "status": "QUESTIONABLE",
+        "injury": "Foot",
+        "impact": 0.15,
+        "impact_source": "manual",
+        "note": "Official Wed FINAL Questionable (LP/LP/LP). Backup OL (Madden 67) who matters as the Smith/Moore fill-in. P(play) ~0.7; manual 0.15 x Q 0.35 = 0.05 expected.",
+        "source": "https://www.chiefs.com/team/injury-report/week/reg-13",
+        "on": true
+      },
+      {
+        "name": "Peter Woods",
+        "pos": "IDL",
+        "status": "QUESTIONABLE",
+        "injury": "Neck / Ankle",
+        "impact": 0.2,
+        "impact_source": "manual",
+        "note": "Official Wed FINAL Questionable (FP/LP/LP). Rookie DT Madden 75, rotation starter next to Chris Jones. P(play) ~0.75; manual 0.2 x Q 0.35 = 0.07 expected.",
+        "source": "https://www.chiefs.com/team/injury-report/week/reg-13",
         "on": true
       }
     ],
@@ -1925,51 +1952,11 @@
     ],
     "LAR": [
       {
-        "name": "Tyler Higbee",
-        "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Sean McVay said that Higbee (chest) will remain a limited participant in practice Tuesday but is expected to play Thursday versus the Chiefs, Stu Jackson of the Rams' official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Kyren Williams",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Sean McVay said that Williams (toe) will be listed as a limited participant in Tuesday's practice, but is expected to play Thursday against the Chiefs, Stu Jackson of the Rams' official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.5,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Kam Curl",
-        "pos": "S",
-        "status": "QUESTIONABLE",
-        "note": "Curl (toe) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Myles Garrett",
-        "pos": "EDGE1",
-        "status": "QUESTIONABLE",
-        "note": "Garrett (knee) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.5,
-        "impact_source": "madden"
-      },
-      {
         "name": "Coleman Shelton",
         "pos": "C",
         "status": "OUT",
-        "note": "Official FINAL Out (DNP x3). Was Doubtful (already 1.0). Starting C Madden 81; backup C McMahon on IR, so the snap goes to a guard/depth (Dedich 67). Manual 0.4 vs auto 0.2.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Official Wed FINAL Out (DNP/DNP). Starting C Madden 81; McMahon (C) on IR so snaps go to depth (Dedich 67). Standing manual 0.4.",
+        "source": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season",
         "on": true,
         "injury": "Hamstring",
         "impact": 0.4,
@@ -3536,5 +3523,5 @@
       }
     ]
   },
-  "stamp": "2026-12-02a"
+  "stamp": "2026-12-02b"
 }
