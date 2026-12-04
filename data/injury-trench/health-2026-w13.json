@@ -2,7 +2,7 @@
  "schema": 1,
  "season": 2026,
  "week": 13,
- "generated_et": "2026-12-04 10:13 AM ET",
+ "generated_et": "2026-12-04 4:25 PM ET",
  "frozen": false,
  "shadow": true,
  "in_b_line": false,
@@ -71,8 +71,58 @@
    "espn_id": "401873104",
    "game_id": "2026_13_PHI_ARI",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Bam Knight",
+     "pos_desk": "RB1",
+     "pos_nfl": "RB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.305,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
+    {
+     "name": "Carson Beck",
+     "pos_desk": "DEPTH",
+     "pos_nfl": "QB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.25,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.45,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.45,
+      "manual": true
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.45
+    },
     {
      "name": "Harrison Wallace III",
      "pos_desk": "WR2",
@@ -124,6 +174,31 @@
      "pts": 0.2
     },
     {
+     "name": "Max Melton",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.385,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.09
+    },
+    {
      "name": "Zaven Collins",
      "pos_desk": "LB",
      "pos_nfl": "LB",
@@ -149,54 +224,29 @@
      "pts": 0.047
     },
     {
-     "name": "Bam Knight",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "DOUBTFUL",
+     "name": "Eku Leota",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.305,
+     "share": 0.0975,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
-      "value": 0.2,
-      "mult": 1.0,
+      "value": null,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.2,
+      "pts": 0.09,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.2
-    },
-    {
-     "name": "Carson Beck",
-     "pos_desk": "DEPTH",
-     "pos_nfl": "QB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "DOUBTFUL",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.25,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.45,
-      "mult": 1.0,
-      "on": true,
-      "pts": 0.45,
-      "manual": true
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.45
+     "p_sits": 0.27,
+     "pos_value": 0.7,
+     "w_snap": 0.0,
+     "pts": 0.0
     },
     {
      "name": "Jon Gaines II",
@@ -550,13 +600,13 @@
     }
    ],
    "live": {
-    "front_seven": 1.02,
+    "front_seven": 1.11,
     "ol": 0.52,
-    "other": 2.44,
-    "before_cap": 3.98,
+    "other": 2.53,
+    "before_cap": 4.16,
     "cap": 6.0,
     "capped": false,
-    "total": 3.98
+    "total": 4.16
    },
    "proposed": {
     "front_seven": {
@@ -579,11 +629,11 @@
      "capped": false,
      "total": 0.0
     },
-    "other": 2.44,
-    "before_cap": 2.487,
+    "other": 2.53,
+    "before_cap": 2.577,
     "cap": 6.0,
     "capped": false,
-    "total": 2.487
+    "total": 2.577
    },
    "index": {
     "f7_rush_epa_delta": 0.0001,
@@ -610,7 +660,7 @@
    "espn_id": "401873098",
    "game_id": "2026_13_DET_ATL",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "Zachariah Branch",
@@ -643,7 +693,7 @@
      "pos_nfl": "WR",
      "group": null,
      "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -652,15 +702,115 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.07,
+      "pts": 0.2,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.07
+     "pts": 0.2
+    },
+    {
+     "name": "Divine Deablo",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "DOUBTFUL",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.1325,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Billy Bowman Jr.",
+     "pos_desk": "CB1",
+     "pos_nfl": "DB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.105,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
+    },
+    {
+     "name": "Michael Penix Jr.",
+     "pos_desk": "QB1",
+     "pos_nfl": "QB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 1.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 1.5,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.52,
+      "manual": true
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.52
+    },
+    {
+     "name": "Cameron Thomas",
+     "pos_desk": "EDGE1",
+     "pos_nfl": "DE",
+     "group": "EDGE",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.685,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.7,
+     "w_snap": 0.75,
+     "pts": 0.142
     },
     {
      "name": "DeMarcco Hellams",
@@ -711,31 +861,6 @@
      "pos_value": 0.8,
      "w_snap": 1.0,
      "pts": 0.216
-    },
-    {
-     "name": "Billy Bowman Jr.",
-     "pos_desk": "CB1",
-     "pos_nfl": "DB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.105,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
     },
     {
      "name": "Delarrin Turner-Yell",
@@ -964,24 +1089,24 @@
     }
    ],
    "live": {
-    "front_seven": 0.85,
+    "front_seven": 1.12,
     "ol": 0.57,
-    "other": 1.04,
-    "before_cap": 2.46,
+    "other": 1.85,
+    "before_cap": 3.54,
     "cap": 6.0,
     "capped": false,
-    "total": 2.46
+    "total": 3.54
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.0,
+     "rows": 0.142,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.142,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.142
     },
     "ol": {
      "rows": 0.216,
@@ -993,28 +1118,28 @@
      "capped": false,
      "total": 0.216
     },
-    "other": 1.04,
-    "before_cap": 1.256,
+    "other": 1.85,
+    "before_cap": 2.208,
     "cap": 6.0,
     "capped": false,
-    "total": 1.256
+    "total": 2.208
    },
    "index": {
-    "f7_rush_epa_delta": 0.0,
-    "f7_pass_epa_delta": 0.0,
+    "f7_rush_epa_delta": 0.0022,
+    "f7_pass_epa_delta": 0.0049,
     "ol_rush_epa_delta": -0.0014,
     "ol_pass_epa_delta": -0.0057,
-    "f7_points_epa_form": 0.0,
+    "f7_points_epa_form": 0.238,
     "ol_points_epa_form": 0.245,
     "run_d_base": -0.0288,
-    "RDA": -0.0288,
+    "RDA": -0.0266,
     "pass_d_base": 0.0679,
-    "PDA": 0.0679,
+    "PDA": 0.0728,
     "run_o_base": -0.0034,
     "ORA": -0.0048,
     "pass_o_base": -0.0912,
     "OPA": -0.0969,
-    "F7HI": 0.0,
+    "F7HI": 0.142,
     "OLHI": 0.216
    }
   },
@@ -1024,33 +1149,8 @@
    "espn_id": "401873105",
    "game_id": "2026_13_BUF_NE",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
-    {
-     "name": "James Cook III",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.58,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.5,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.17,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.17
-    },
     {
      "name": "T.J. Sanders",
      "pos_desk": "IDL",
@@ -1205,11 +1305,11 @@
    "live": {
     "front_seven": 0.09,
     "ol": 0.25,
-    "other": 0.99,
-    "before_cap": 1.33,
+    "other": 0.82,
+    "before_cap": 1.16,
     "cap": 6.0,
     "capped": false,
-    "total": 1.33
+    "total": 1.16
    },
    "proposed": {
     "front_seven": {
@@ -1232,11 +1332,11 @@
      "capped": false,
      "total": 0.0
     },
-    "other": 0.99,
-    "before_cap": 0.99,
+    "other": 0.82,
+    "before_cap": 0.82,
     "cap": 6.0,
     "capped": false,
-    "total": 0.99
+    "total": 0.82
    },
    "index": {
     "f7_rush_epa_delta": 0.0,
@@ -1263,10 +1363,10 @@
    "espn_id": "401873106",
    "game_id": "2026_13_CAR_MIN",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
-     "name": "Tommy Tremble",
+     "name": "Feleipe Franks",
      "pos_desk": "TE1",
      "pos_nfl": "TE",
      "group": null,
@@ -1276,7 +1376,7 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.7,
+     "share": 0.0225,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
@@ -1291,17 +1391,17 @@
      "pts": 0.09
     },
     {
-     "name": "Darren Waller",
-     "pos_desk": "TE1",
-     "pos_nfl": "TE",
-     "group": null,
-     "unit": "OTHER",
+     "name": "Rasheed Walker",
+     "pos_desk": "RT",
+     "pos_nfl": "T",
+     "group": "T",
+     "unit": "OL",
      "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.555,
+     "share": 0.9775,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
@@ -1310,10 +1410,10 @@
       "pts": 0.07,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.07
+     "p_sits": 0.27,
+     "pos_value": 1.0,
+     "w_snap": 1.0,
+     "pts": 0.27
     },
     {
      "name": "Bobby Okereke",
@@ -1339,6 +1439,31 @@
      "pos_value": 0.7,
      "w_snap": 0.0,
      "pts": 0.0
+    },
+    {
+     "name": "Monroe Freeling",
+     "pos_desk": "RT",
+     "pos_nfl": "T",
+     "group": "T",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 1.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.5,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.17,
+      "manual": true
+     },
+     "p_sits": 0.27,
+     "pos_value": 1.0,
+     "w_snap": 1.0,
+     "pts": 0.27
     },
     {
      "name": "Xavier Legette",
@@ -1618,12 +1743,12 @@
    ],
    "live": {
     "front_seven": 1.09,
-    "ol": 0.45,
-    "other": 1.56,
-    "before_cap": 3.1,
+    "ol": 0.69,
+    "other": 1.49,
+    "before_cap": 3.27,
     "cap": 6.0,
     "capped": false,
-    "total": 3.1
+    "total": 3.27
    },
    "proposed": {
     "front_seven": {
@@ -1637,38 +1762,38 @@
      "total": 0.0
     },
     "ol": {
-     "rows": 0.0,
+     "rows": 0.54,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.54,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.54
     },
-    "other": 1.56,
-    "before_cap": 1.56,
+    "other": 1.49,
+    "before_cap": 2.03,
     "cap": 6.0,
     "capped": false,
-    "total": 1.56
+    "total": 2.03
    },
    "index": {
     "f7_rush_epa_delta": 0.0,
     "f7_pass_epa_delta": 0.0,
-    "ol_rush_epa_delta": -0.0,
-    "ol_pass_epa_delta": -0.0,
+    "ol_rush_epa_delta": -0.0027,
+    "ol_pass_epa_delta": -0.0167,
     "f7_points_epa_form": 0.0,
-    "ol_points_epa_form": 0.0,
+    "ol_points_epa_form": 0.69,
     "run_d_base": -0.0333,
     "RDA": -0.0333,
     "pass_d_base": 0.044,
     "PDA": 0.044,
     "run_o_base": -0.0114,
-    "ORA": -0.0114,
+    "ORA": -0.0141,
     "pass_o_base": 0.0527,
-    "OPA": 0.0527,
+    "OPA": 0.036,
     "F7HI": 0.0,
-    "OLHI": 0.0
+    "OLHI": 0.54
    }
   },
   "CHI": {
@@ -1677,7 +1802,7 @@
    "espn_id": "401873100",
    "game_id": "2026_13_JAX_CHI",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "Kyler Gordon",
@@ -1705,29 +1830,29 @@
      "pts": 0.16
     },
     {
-     "name": "Elijah Hicks",
-     "pos_desk": "S",
-     "pos_nfl": "DB",
-     "group": null,
-     "unit": "OTHER",
+     "name": "Darnell Wright",
+     "pos_desk": "RT",
+     "pos_nfl": "OL",
+     "group": "IOL",
+     "unit": "OL",
      "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.0725,
+     "share": 1.0,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
-      "value": 0.15,
+      "value": 0.5,
       "mult": 0.35,
       "on": true,
-      "pts": 0.05,
-      "manual": true
+      "pts": 0.17,
+      "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.05
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 1.0,
+     "pts": 0.216
     },
     {
      "name": "Hayden Large",
@@ -1735,7 +1860,7 @@
      "pos_nfl": "TE",
      "group": null,
      "unit": "OTHER",
-     "status": "IR",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -1744,15 +1869,15 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.25,
+      "pts": 0.09,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.25
+     "pts": 0.09
     },
     {
      "name": "Coby Bryant",
@@ -1957,12 +2082,12 @@
    ],
    "live": {
     "front_seven": 0.75,
-    "ol": 0.25,
-    "other": 1.36,
-    "before_cap": 2.36,
+    "ol": 0.42,
+    "other": 1.15,
+    "before_cap": 2.32,
     "cap": 6.0,
     "capped": false,
-    "total": 2.36
+    "total": 2.32
    },
    "proposed": {
     "front_seven": {
@@ -1976,38 +2101,38 @@
      "total": 0.0
     },
     "ol": {
-     "rows": 0.0,
+     "rows": 0.216,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.216,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.216
     },
-    "other": 1.36,
-    "before_cap": 1.36,
+    "other": 1.15,
+    "before_cap": 1.366,
     "cap": 6.0,
     "capped": false,
-    "total": 1.36
+    "total": 1.366
    },
    "index": {
     "f7_rush_epa_delta": 0.0,
     "f7_pass_epa_delta": 0.0,
-    "ol_rush_epa_delta": -0.0,
-    "ol_pass_epa_delta": -0.0,
+    "ol_rush_epa_delta": -0.0014,
+    "ol_pass_epa_delta": -0.0057,
     "f7_points_epa_form": 0.0,
-    "ol_points_epa_form": 0.0,
+    "ol_points_epa_form": 0.245,
     "run_d_base": -0.0436,
     "RDA": -0.0436,
     "pass_d_base": -0.0233,
     "PDA": -0.0233,
     "run_o_base": -0.0286,
-    "ORA": -0.0286,
+    "ORA": -0.0299,
     "pass_o_base": 0.0596,
-    "OPA": 0.0596,
+    "OPA": 0.0539,
     "F7HI": 0.0,
-    "OLHI": 0.0
+    "OLHI": 0.216
    }
   },
   "CIN": {
@@ -2016,7 +2141,7 @@
    "espn_id": "401873097",
    "game_id": "2026_13_CIN_CLE",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "Tee Higgins",
@@ -2042,6 +2167,56 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.09
+    },
+    {
+     "name": "Demetrius Knight Jr.",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.805,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.7,
+     "w_snap": 1.0,
+     "pts": 0.189
+    },
+    {
+     "name": "Joe Burrow",
+     "pos_desk": "QB1",
+     "pos_nfl": "QB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.9875,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.75,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.26,
+      "manual": true
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.26
     },
     {
      "name": "Oren Burks",
@@ -2195,24 +2370,24 @@
     }
    ],
    "live": {
-    "front_seven": 0.45,
+    "front_seven": 0.52,
     "ol": 0.0,
-    "other": 1.04,
-    "before_cap": 1.49,
+    "other": 1.3,
+    "before_cap": 1.82,
     "cap": 6.0,
     "capped": false,
-    "total": 1.49
+    "total": 1.82
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.0,
+     "rows": 0.189,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.189,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.189
     },
     "ol": {
      "rows": 0.0,
@@ -2224,28 +2399,28 @@
      "capped": false,
      "total": 0.0
     },
-    "other": 1.04,
-    "before_cap": 1.04,
+    "other": 1.3,
+    "before_cap": 1.489,
     "cap": 6.0,
     "capped": false,
-    "total": 1.04
+    "total": 1.489
    },
    "index": {
-    "f7_rush_epa_delta": 0.0,
-    "f7_pass_epa_delta": 0.0,
+    "f7_rush_epa_delta": 0.0003,
+    "f7_pass_epa_delta": 0.0065,
     "ol_rush_epa_delta": -0.0,
     "ol_pass_epa_delta": -0.0,
-    "f7_points_epa_form": 0.0,
+    "f7_points_epa_form": 0.247,
     "ol_points_epa_form": 0.0,
     "run_d_base": -0.0177,
-    "RDA": -0.0177,
+    "RDA": -0.0174,
     "pass_d_base": 0.026,
-    "PDA": 0.026,
+    "PDA": 0.0325,
     "run_o_base": -0.0473,
     "ORA": -0.0473,
     "pass_o_base": 0.1935,
     "OPA": 0.1935,
-    "F7HI": 0.0,
+    "F7HI": 0.189,
     "OLHI": 0.0
    }
   },
@@ -2255,83 +2430,8 @@
    "espn_id": "401873097",
    "game_id": "2026_13_CIN_CLE",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
-    {
-     "name": "Jerry Jeudy",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.6075,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.07
-    },
-    {
-     "name": "Mason Graham",
-     "pos_desk": "IDL",
-     "pos_nfl": "DT",
-     "group": "DL",
-     "unit": "F7",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.7025,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.9,
-     "w_snap": 0.75,
-     "pts": 0.182
-    },
-    {
-     "name": "KC Concepcion",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.835,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
     {
      "name": "Harold Fannin Jr.",
      "pos_desk": "TE1",
@@ -2347,31 +2447,6 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
-    {
-     "name": "Malachi Corley",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.205,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
       "mult": 0.35,
       "on": true,
       "pts": 0.09,
@@ -2408,6 +2483,56 @@
      "pts": 0.07
     },
     {
+     "name": "Malachi Corley",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.205,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
+    },
+    {
+     "name": "Derek Barnett",
+     "pos_desk": "EDGE1",
+     "pos_nfl": "DE",
+     "group": "EDGE",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.3275,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
      "name": "Deshaun Watson",
      "pos_desk": "QB1",
      "pos_nfl": "QB",
@@ -2431,31 +2556,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.25
-    },
-    {
-     "name": "Derek Barnett",
-     "pos_desk": "EDGE1",
-     "pos_nfl": "DE",
-     "group": "EDGE",
-     "unit": "F7",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.3275,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.7,
-     "w_snap": 0.0,
-     "pts": 0.0
     },
     {
      "name": "Raheim Sanders",
@@ -2609,24 +2709,24 @@
     }
    ],
    "live": {
-    "front_seven": 0.41,
+    "front_seven": 0.45,
     "ol": 0.35,
     "other": 1.11,
-    "before_cap": 1.87,
+    "before_cap": 1.91,
     "cap": 6.0,
     "capped": false,
-    "total": 1.87
+    "total": 1.91
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.182,
+     "rows": 0.0,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.182,
+     "before_cap": 0.0,
      "cap": 3.5,
      "capped": false,
-     "total": 0.182
+     "total": 0.0
     },
     "ol": {
      "rows": 0.0,
@@ -2639,27 +2739,27 @@
      "total": 0.0
     },
     "other": 1.11,
-    "before_cap": 1.292,
+    "before_cap": 1.11,
     "cap": 6.0,
     "capped": false,
-    "total": 1.292
+    "total": 1.11
    },
    "index": {
-    "f7_rush_epa_delta": 0.0085,
-    "f7_pass_epa_delta": 0.0049,
+    "f7_rush_epa_delta": 0.0,
+    "f7_pass_epa_delta": 0.0,
     "ol_rush_epa_delta": -0.0,
     "ol_pass_epa_delta": -0.0,
-    "f7_points_epa_form": 0.401,
+    "f7_points_epa_form": 0.0,
     "ol_points_epa_form": 0.0,
     "run_d_base": -0.0253,
-    "RDA": -0.0168,
+    "RDA": -0.0253,
     "pass_d_base": 0.0086,
-    "PDA": 0.0134,
+    "PDA": 0.0086,
     "run_o_base": -0.0935,
     "ORA": -0.0935,
     "pass_o_base": 0.0071,
     "OPA": 0.0071,
-    "F7HI": 0.182,
+    "F7HI": 0.0,
     "OLHI": 0.0
    }
   },
@@ -2669,8 +2769,33 @@
    "espn_id": "401873108",
    "game_id": "2026_13_DAL_SEA",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "KaVontae Turpin",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.08,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
     {
      "name": "Tyler Booker",
      "pos_desk": "OG",
@@ -2822,6 +2947,31 @@
      "pts": 0.1
     },
     {
+     "name": "LT Overton",
+     "pos_desk": "IDL",
+     "pos_nfl": "DT",
+     "group": "DL",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.2575,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.9,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
      "name": "T.J. Bass",
      "pos_desk": "OG",
      "pos_nfl": "G",
@@ -2948,13 +3098,13 @@
     }
    ],
    "live": {
-    "front_seven": 0.29,
+    "front_seven": 0.38,
     "ol": 0.32,
-    "other": 1.08,
-    "before_cap": 1.69,
+    "other": 1.28,
+    "before_cap": 1.98,
     "cap": 6.0,
     "capped": false,
-    "total": 1.69
+    "total": 1.98
    },
    "proposed": {
     "front_seven": {
@@ -2977,11 +3127,11 @@
      "capped": false,
      "total": 0.162
     },
-    "other": 1.08,
-    "before_cap": 1.424,
+    "other": 1.28,
+    "before_cap": 1.624,
     "cap": 6.0,
     "capped": false,
-    "total": 1.424
+    "total": 1.624
    },
    "index": {
     "f7_rush_epa_delta": 0.0085,
@@ -3008,7 +3158,7 @@
    "espn_id": "401873103",
    "game_id": "2026_13_MIA_DEN",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "RJ Harvey",
@@ -3272,8 +3422,83 @@
    "espn_id": "401873098",
    "game_id": "2026_13_DET_ATL",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Isiah Pacheco",
+     "pos_desk": "RB1",
+     "pos_nfl": "RB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.07
+    },
+    {
+     "name": "Ennis Rakestraw Jr.",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.1125,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.15,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.15,
+      "manual": true
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.15
+    },
+    {
+     "name": "Malcolm Rodriguez",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.655,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.75,
+     "pts": 0.525
+    },
     {
      "name": "Derrick Moore",
      "pos_desk": "EDGE1",
@@ -3298,56 +3523,6 @@
      "pos_value": 0.7,
      "w_snap": 0.75,
      "pts": 0.142
-    },
-    {
-     "name": "Malcolm Rodriguez",
-     "pos_desk": "LB",
-     "pos_nfl": "LB",
-     "group": "LB",
-     "unit": "F7",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.655,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.7,
-     "w_snap": 0.75,
-     "pts": 0.142
-    },
-    {
-     "name": "Isiah Pacheco",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "IR",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.0,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 1.0,
-      "on": true,
-      "pts": 0.2,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.2
     },
     {
      "name": "Brian Branch",
@@ -3375,6 +3550,31 @@
      "pts": 0.09
     },
     {
+     "name": "Tate Ratledge",
+     "pos_desk": "OG",
+     "pos_nfl": "OL",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.96,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 1.0,
+     "pts": 0.216
+    },
+    {
      "name": "DJ Wonnum",
      "pos_desk": "LB",
      "pos_nfl": "LB",
@@ -3398,31 +3598,6 @@
      "pos_value": 0.7,
      "w_snap": 0.0,
      "pts": 0.0
-    },
-    {
-     "name": "Ennis Rakestraw Jr.",
-     "pos_desk": "CB1",
-     "pos_nfl": "CB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.1125,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.15,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.05,
-      "manual": true
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.05
     },
     {
      "name": "Jack Campbell",
@@ -3651,58 +3826,58 @@
     }
    ],
    "live": {
-    "front_seven": 1.58,
-    "ol": 0.45,
-    "other": 1.09,
-    "before_cap": 3.12,
+    "front_seven": 1.74,
+    "ol": 0.52,
+    "other": 1.06,
+    "before_cap": 3.32,
     "cap": 6.0,
     "capped": false,
-    "total": 3.12
+    "total": 3.32
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.684,
-     "starters_out": 0,
+     "rows": 1.067,
+     "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.684,
+     "before_cap": 1.067,
      "cap": 3.5,
      "capped": false,
-     "total": 0.684
+     "total": 1.067
     },
     "ol": {
-     "rows": 0.0,
+     "rows": 0.216,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.216,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.216
     },
-    "other": 1.09,
-    "before_cap": 1.774,
+    "other": 1.06,
+    "before_cap": 2.343,
     "cap": 6.0,
     "capped": false,
-    "total": 1.774
+    "total": 2.343
    },
    "index": {
-    "f7_rush_epa_delta": 0.0157,
-    "f7_pass_epa_delta": 0.0217,
-    "ol_rush_epa_delta": -0.0,
-    "ol_pass_epa_delta": -0.0,
-    "f7_points_epa_form": 1.211,
-    "ol_points_epa_form": 0.0,
+    "f7_rush_epa_delta": 0.0162,
+    "f7_pass_epa_delta": 0.0349,
+    "ol_rush_epa_delta": -0.0014,
+    "ol_pass_epa_delta": -0.0057,
+    "f7_points_epa_form": 1.712,
+    "ol_points_epa_form": 0.245,
     "run_d_base": -0.0498,
-    "RDA": -0.0342,
+    "RDA": -0.0336,
     "pass_d_base": 0.0874,
-    "PDA": 0.1091,
+    "PDA": 0.1223,
     "run_o_base": 0.0204,
-    "ORA": 0.0204,
+    "ORA": 0.0191,
     "pass_o_base": 0.1559,
-    "OPA": 0.1559,
-    "F7HI": 0.684,
-    "OLHI": 0.0
+    "OPA": 0.1503,
+    "F7HI": 1.067,
+    "OLHI": 0.216
    }
   },
   "GB": {
@@ -3711,8 +3886,33 @@
    "espn_id": "401873099",
    "game_id": "2026_13_GB_NO",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Christian Watson",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.67,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.09
+    },
     {
      "name": "Jonnu Smith",
      "pos_desk": "TE1",
@@ -3764,6 +3964,56 @@
      "pts": 0.09
     },
     {
+     "name": "Keisean Nixon",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.95,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.07
+    },
+    {
+     "name": "Javon Bullard",
+     "pos_desk": "S",
+     "pos_nfl": "S",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.5775,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.07
+    },
+    {
      "name": "Matthew Golden",
      "pos_desk": "WR2",
      "pos_nfl": "WR",
@@ -3789,37 +4039,12 @@
      "pts": 0.09
     },
     {
-     "name": "Christian Watson",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.67,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
-    {
      "name": "Jonathan Ford",
      "pos_desk": "IDL",
      "pos_nfl": "DL",
      "group": "DL",
      "unit": "F7",
-     "status": "IR",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -3828,15 +4053,65 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.25,
+      "pts": 0.09,
       "manual": false
      },
-     "p_sits": 1.0,
+     "p_sits": 0.27,
      "pos_value": 0.9,
      "w_snap": 0.0,
      "pts": 0.0
+    },
+    {
+     "name": "Kevin Zeitler",
+     "pos_desk": "OG",
+     "pos_nfl": "G",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.205,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Lukas Van Ness",
+     "pos_desk": "EDGE1",
+     "pos_nfl": "DE",
+     "group": "EDGE",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.5775,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.7,
+     "w_snap": 0.25,
+     "pts": 0.047
     },
     {
      "name": "Zaire Franklin",
@@ -4040,24 +4315,24 @@
     }
    ],
    "live": {
-    "front_seven": 0.97,
-    "ol": 0.5,
-    "other": 0.81,
-    "before_cap": 2.28,
+    "front_seven": 0.9,
+    "ol": 0.57,
+    "other": 0.95,
+    "before_cap": 2.42,
     "cap": 6.0,
     "capped": false,
-    "total": 2.28
+    "total": 2.42
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.0,
+     "rows": 0.047,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.047,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.047
     },
     "ol": {
      "rows": 0.0,
@@ -4069,28 +4344,28 @@
      "capped": false,
      "total": 0.0
     },
-    "other": 0.81,
-    "before_cap": 0.81,
+    "other": 0.95,
+    "before_cap": 0.997,
     "cap": 6.0,
     "capped": false,
-    "total": 0.81
+    "total": 0.997
    },
    "index": {
-    "f7_rush_epa_delta": 0.0,
-    "f7_pass_epa_delta": 0.0,
+    "f7_rush_epa_delta": 0.0007,
+    "f7_pass_epa_delta": 0.0016,
     "ol_rush_epa_delta": -0.0,
     "ol_pass_epa_delta": -0.0,
-    "f7_points_epa_form": 0.0,
+    "f7_points_epa_form": 0.079,
     "ol_points_epa_form": 0.0,
     "run_d_base": -0.0264,
-    "RDA": -0.0264,
+    "RDA": -0.0256,
     "pass_d_base": -0.0133,
-    "PDA": -0.0133,
+    "PDA": -0.0117,
     "run_o_base": -0.1178,
     "ORA": -0.1178,
     "pass_o_base": 0.0749,
     "OPA": 0.0749,
-    "F7HI": 0.0,
+    "F7HI": 0.047,
     "OLHI": 0.0
    }
   },
@@ -4100,10 +4375,10 @@
    "espn_id": "401873107",
    "game_id": "2026_13_HOU_PIT",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
-     "name": "Kayshon Boutte",
+     "name": "Marvin Harrison Jr.",
      "pos_desk": "WR2",
      "pos_nfl": "WR",
      "group": null,
@@ -4113,19 +4388,44 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.465,
+     "share": 0.1675,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
-      "value": 0.2,
+      "value": null,
       "mult": 0.35,
       "on": true,
-      "pts": 0.07,
+      "pts": 0.09,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.07
+     "pts": 0.09
+    },
+    {
+     "name": "Kayshon Boutte",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.465,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
     },
     {
      "name": "David Montgomery",
@@ -4153,37 +4453,12 @@
      "pts": 0.07
     },
     {
-     "name": "Marvin Harrison Jr.",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.1675,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
-    {
      "name": "Nikko Remigio",
      "pos_desk": "WR2",
      "pos_nfl": "WR",
      "group": null,
      "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -4192,15 +4467,15 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.09,
+      "pts": 0.25,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.09
+     "pts": 0.25
     },
     {
      "name": "Brevin Jordan",
@@ -4228,12 +4503,37 @@
      "pts": 0.09
     },
     {
+     "name": "Jake Hummel",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
      "name": "Danielle Hunter",
      "pos_desk": "EDGE1",
      "pos_nfl": "DE",
      "group": "EDGE",
      "unit": "F7",
-     "status": "DOUBTFUL",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -4276,6 +4576,56 @@
      "pos_value": 0.7,
      "w_snap": 0.25,
      "pts": 0.175
+    },
+    {
+     "name": "Jake Hansen",
+     "pos_desk": "DEPTH",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.5325,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.25,
+     "pts": 0.175
+    },
+    {
+     "name": "Tank Dell",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.4075,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.07
     },
     {
      "name": "Jaylin Noel",
@@ -4454,24 +4804,24 @@
     }
    ],
    "live": {
-    "front_seven": 1.25,
+    "front_seven": 1.7,
     "ol": 0.0,
-    "other": 1.56,
-    "before_cap": 2.81,
+    "other": 1.92,
+    "before_cap": 3.62,
     "cap": 6.0,
     "capped": false,
-    "total": 2.81
+    "total": 3.62
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.875,
+     "rows": 1.05,
      "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.875,
+     "before_cap": 1.05,
      "cap": 3.5,
      "capped": false,
-     "total": 0.875
+     "total": 1.05
     },
     "ol": {
      "rows": 0.0,
@@ -4483,28 +4833,28 @@
      "capped": false,
      "total": 0.0
     },
-    "other": 1.56,
-    "before_cap": 2.435,
+    "other": 1.92,
+    "before_cap": 2.97,
     "cap": 6.0,
     "capped": false,
-    "total": 2.435
+    "total": 2.97
    },
    "index": {
-    "f7_rush_epa_delta": 0.0013,
-    "f7_pass_epa_delta": 0.03,
+    "f7_rush_epa_delta": 0.0015,
+    "f7_pass_epa_delta": 0.036,
     "ol_rush_epa_delta": -0.0,
     "ol_pass_epa_delta": -0.0,
-    "f7_points_epa_form": 1.142,
+    "f7_points_epa_form": 1.371,
     "ol_points_epa_form": 0.0,
     "run_d_base": -0.0395,
-    "RDA": -0.0382,
+    "RDA": -0.038,
     "pass_d_base": 0.016,
-    "PDA": 0.046,
+    "PDA": 0.052,
     "run_o_base": -0.0731,
     "ORA": -0.0731,
     "pass_o_base": 0.1136,
     "OPA": 0.1136,
-    "F7HI": 0.875,
+    "F7HI": 1.05,
     "OLHI": 0.0
    }
   },
@@ -4514,40 +4864,15 @@
    "espn_id": "401873100",
    "game_id": "2026_13_JAX_CHI",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
-    {
-     "name": "Jakobi Meyers",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.715,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
     {
      "name": "Parker Washington",
      "pos_desk": "WR2",
      "pos_nfl": "WR",
      "group": null,
      "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -4556,40 +4881,15 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.25,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.09,
+      "pts": 0.25,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.09
-    },
-    {
-     "name": "Bhayshul Tuten",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.4975,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
+     "pts": 0.25
     },
     {
      "name": "Brenton Strange",
@@ -4597,7 +4897,7 @@
      "pos_nfl": "TE",
      "group": null,
      "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -4606,15 +4906,65 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.07,
+      "pts": 0.2,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.07
+     "pts": 0.2
+    },
+    {
+     "name": "Wyatt Milum",
+     "pos_desk": "OG",
+     "pos_nfl": "OL",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.315,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.8,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "pos_desk": "RB1",
+     "pos_nfl": "RB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.4975,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
     },
     {
      "name": "Kaevon Merriweather",
@@ -4642,31 +4992,6 @@
      "pts": 0.09
     },
     {
-     "name": "Wyatt Milum",
-     "pos_desk": "OG",
-     "pos_nfl": "OL",
-     "group": "IOL",
-     "unit": "OL",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.315,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.8,
-     "w_snap": 0.0,
-     "pts": 0.0
-    },
-    {
      "name": "B.J. Green II",
      "pos_desk": "EDGE1",
      "pos_nfl": "DL",
@@ -4690,31 +5015,6 @@
      "pos_value": 0.9,
      "w_snap": 0.0,
      "pts": 0.0
-    },
-    {
-     "name": "Quintin Morris",
-     "pos_desk": "TE1",
-     "pos_nfl": "TE",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.135,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
     },
     {
      "name": "Jarrian Jones",
@@ -4747,7 +5047,7 @@
      "pos_nfl": "S",
      "group": null,
      "unit": "OTHER",
-     "status": "IR",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -4756,15 +5056,15 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.25,
+      "pts": 0.09,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.25
+     "pts": 0.09
     },
     {
      "name": "Walker Little",
@@ -4797,7 +5097,7 @@
      "pos_nfl": "OL",
      "group": "IOL",
      "unit": "OL",
-     "status": "IR",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -4806,12 +5106,12 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.25,
+      "pts": 0.09,
       "manual": false
      },
-     "p_sits": 1.0,
+     "p_sits": 0.27,
      "pos_value": 0.8,
      "w_snap": 0.0,
      "pts": 0.0
@@ -4920,11 +5220,11 @@
    "live": {
     "front_seven": 0.5,
     "ol": 0.74,
-    "other": 1.47,
-    "before_cap": 2.71,
+    "other": 1.58,
+    "before_cap": 2.82,
     "cap": 6.0,
     "capped": false,
-    "total": 2.71
+    "total": 2.82
    },
    "proposed": {
     "front_seven": {
@@ -4947,11 +5247,11 @@
      "capped": false,
      "total": 0.8
     },
-    "other": 1.47,
-    "before_cap": 2.27,
+    "other": 1.58,
+    "before_cap": 2.38,
     "cap": 6.0,
     "capped": false,
-    "total": 2.27
+    "total": 2.38
    },
    "index": {
     "f7_rush_epa_delta": 0.0,
@@ -4978,7 +5278,7 @@
    "espn_id": "401873096",
    "game_id": "2026_13_KC_LA",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "Joshua Ezeudu",
@@ -5392,32 +5692,157 @@
    "espn_id": "401873101",
    "game_id": "2026_13_LAC_TB",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
-     "name": "Akheem Mesidor",
-     "pos_desk": "LB",
-     "pos_nfl": "LB",
-     "group": "LB",
-     "unit": "F7",
+     "name": "Justin Herbert",
+     "pos_desk": "QB1",
+     "pos_nfl": "QB",
+     "group": null,
+     "unit": "OTHER",
      "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.5425,
+     "share": 0.9475,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.85,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.3,
+      "manual": true
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.3
+    },
+    {
+     "name": "Logan Taylor",
+     "pos_desk": "OG",
+     "pos_nfl": "G",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 1.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.8,
+     "w_snap": 1.0,
+     "pts": 0.8
+    },
+    {
+     "name": "Brenen Thompson",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
+    },
+    {
+     "name": "Kimani Vidal",
+     "pos_desk": "RB1",
+     "pos_nfl": "RB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.385,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.07,
+      "pts": 0.2,
       "manual": false
      },
-     "p_sits": 0.27,
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
+    {
+     "name": "Derius Davis",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.115,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
+    },
+    {
+     "name": "Daiyan Henley",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.6175,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": 1.0,
      "pos_value": 0.7,
-     "w_snap": 0.25,
-     "pts": 0.047
+     "w_snap": 0.75,
+     "pts": 0.525
     },
     {
      "name": "Tarheeb Still",
@@ -5431,31 +5856,6 @@
      "practice_days": {},
      "practice_source": "none yet",
      "share": 0.7475,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.07
-    },
-    {
-     "name": "Keaton Mitchell",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.205,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
@@ -5495,31 +5895,6 @@
      "pts": 0.07
     },
     {
-     "name": "Kimani Vidal",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "DOUBTFUL",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.385,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 1.0,
-      "on": true,
-      "pts": 0.2,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.2
-    },
-    {
      "name": "Tre' Harris",
      "pos_desk": "WR2",
      "pos_nfl": "WR",
@@ -5545,42 +5920,17 @@
      "pts": 0.07
     },
     {
-     "name": "Justin Herbert",
-     "pos_desk": "QB1",
-     "pos_nfl": "QB",
-     "group": null,
-     "unit": "OTHER",
+     "name": "Travis Burke",
+     "pos_desk": "RT",
+     "pos_nfl": "T",
+     "group": "T",
+     "unit": "OL",
      "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.9475,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 1.5,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.52,
-      "manual": true
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.52
-    },
-    {
-     "name": "Brenen Thompson",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.0,
+     "share": 1.0,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
@@ -5589,13 +5939,13 @@
       "pts": 0.09,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
+     "p_sits": 0.27,
+     "pos_value": 1.0,
+     "w_snap": 1.0,
+     "pts": 0.27
     },
     {
-     "name": "Daiyan Henley",
+     "name": "Bud Dupree",
      "pos_desk": "LB",
      "pos_nfl": "LB",
      "group": "LB",
@@ -5605,32 +5955,7 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.6175,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.7,
-     "w_snap": 0.75,
-     "pts": 0.142
-    },
-    {
-     "name": "Derius Davis",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.115,
+     "share": 0.0125,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
@@ -5639,10 +5964,10 @@
       "pts": 0.09,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
+     "p_sits": 0.27,
+     "pos_value": 0.7,
+     "w_snap": 0.0,
+     "pts": 0.0
     },
     {
      "name": "Rashawn Slater",
@@ -5921,58 +6246,58 @@
     }
    ],
    "live": {
-    "front_seven": 0.34,
-    "ol": 0.95,
-    "other": 2.83,
-    "before_cap": 4.12,
+    "front_seven": 0.49,
+    "ol": 1.29,
+    "other": 2.86,
+    "before_cap": 4.64,
     "cap": 6.0,
     "capped": false,
-    "total": 4.12
+    "total": 4.64
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.189,
-     "starters_out": 0,
+     "rows": 0.525,
+     "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.189,
+     "before_cap": 0.525,
      "cap": 3.5,
      "capped": false,
-     "total": 0.189
+     "total": 0.525
     },
     "ol": {
-     "rows": 0.0,
-     "starters_out": 0,
+     "rows": 1.07,
+     "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 1.07,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 1.07
     },
-    "other": 2.83,
-    "before_cap": 3.019,
+    "other": 2.86,
+    "before_cap": 4.455,
     "cap": 6.0,
     "capped": false,
-    "total": 3.019
+    "total": 4.455
    },
    "index": {
-    "f7_rush_epa_delta": 0.0003,
-    "f7_pass_epa_delta": 0.0065,
-    "ol_rush_epa_delta": -0.0,
-    "ol_pass_epa_delta": -0.0,
-    "f7_points_epa_form": 0.247,
-    "ol_points_epa_form": 0.0,
+    "f7_rush_epa_delta": 0.0008,
+    "f7_pass_epa_delta": 0.018,
+    "ol_rush_epa_delta": -0.0063,
+    "ol_pass_epa_delta": -0.0294,
+    "f7_points_epa_form": 0.685,
+    "ol_points_epa_form": 1.252,
     "run_d_base": -0.0149,
-    "RDA": -0.0147,
+    "RDA": -0.0142,
     "pass_d_base": 0.0715,
-    "PDA": 0.0779,
+    "PDA": 0.0895,
     "run_o_base": -0.0806,
-    "ORA": -0.0806,
+    "ORA": -0.087,
     "pass_o_base": -0.0945,
-    "OPA": -0.0945,
-    "F7HI": 0.189,
-    "OLHI": 0.0
+    "OPA": -0.1238,
+    "F7HI": 0.525,
+    "OLHI": 1.07
    }
   },
   "LAR": {
@@ -5981,7 +6306,7 @@
    "espn_id": "401873096",
    "game_id": "2026_13_KC_LA",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "Matthew Stafford",
@@ -6420,8 +6745,108 @@
    "espn_id": "401873103",
    "game_id": "2026_13_MIA_DEN",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Malik Willis",
+     "pos_desk": "QB1",
+     "pos_nfl": "QB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "IR",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.5,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 1.5,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 1.5
+    },
+    {
+     "name": "Jared Wayne",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0275,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
+    },
+    {
+     "name": "Bradley Pinion",
+     "pos_desk": "DEPTH",
+     "pos_nfl": "P",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
+    {
+     "name": "Austin Jackson",
+     "pos_desk": "RT",
+     "pos_nfl": "T",
+     "group": "T",
+     "unit": "OL",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 1.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 1.0,
+     "w_snap": 1.0,
+     "pts": 1.0
+    },
     {
      "name": "Greg Dulcich",
      "pos_desk": "TE1",
@@ -6446,31 +6871,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.07
-    },
-    {
-     "name": "Austin Jackson",
-     "pos_desk": "RT",
-     "pos_nfl": "T",
-     "group": "T",
-     "unit": "OL",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 1.0,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 1.0,
-     "w_snap": 1.0,
-     "pts": 0.27
     },
     {
      "name": "Jason Marshall Jr.",
@@ -6598,9 +6998,9 @@
      "pts": 0.189
     },
     {
-     "name": "Jared Wayne",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
+     "name": "Jaylin Simpson",
+     "pos_desk": "S",
+     "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
      "status": "QUESTIONABLE",
@@ -6608,7 +7008,7 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.0275,
+     "share": 0.0075,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
@@ -6621,6 +7021,81 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.09
+    },
+    {
+     "name": "Dante Trader Jr.",
+     "pos_desk": "S",
+     "pos_nfl": "S",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.745,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.07
+    },
+    {
+     "name": "Zayne Anderson",
+     "pos_desk": "S",
+     "pos_nfl": "S",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.26,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.09
+    },
+    {
+     "name": "Aaron Brewer",
+     "pos_desk": "C",
+     "pos_nfl": "OL",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.75,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.5,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.17,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 1.0,
+     "pts": 0.216
     },
     {
      "name": "Ronnie Harrison Jr.",
@@ -6671,56 +7146,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.2
-    },
-    {
-     "name": "Bradley Pinion",
-     "pos_desk": "DEPTH",
-     "pos_nfl": "P",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.0,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.07
-    },
-    {
-     "name": "Malik Willis",
-     "pos_desk": "QB1",
-     "pos_nfl": "QB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "IR",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.5,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 1.0,
-      "on": true,
-      "pts": 1.5,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 1.5
     },
     {
      "name": "Jordan Phillips",
@@ -6875,12 +7300,12 @@
    ],
    "live": {
     "front_seven": 1.51,
-    "ol": 0.07,
-    "other": 2.41,
-    "before_cap": 3.99,
+    "ol": 0.37,
+    "other": 2.95,
+    "before_cap": 4.83,
     "cap": 6.0,
     "capped": false,
-    "total": 3.99
+    "total": 4.83
    },
    "proposed": {
     "front_seven": {
@@ -6894,38 +7319,38 @@
      "total": 0.639
     },
     "ol": {
-     "rows": 0.27,
-     "starters_out": 0,
+     "rows": 1.216,
+     "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.27,
+     "before_cap": 1.216,
      "cap": 3.5,
      "capped": false,
-     "total": 0.27
+     "total": 1.216
     },
-    "other": 2.41,
-    "before_cap": 3.319,
+    "other": 2.95,
+    "before_cap": 4.805,
     "cap": 6.0,
     "capped": false,
-    "total": 3.319
+    "total": 4.805
    },
    "index": {
     "f7_rush_epa_delta": 0.0213,
     "f7_pass_epa_delta": 0.0185,
-    "ol_rush_epa_delta": -0.0014,
-    "ol_pass_epa_delta": -0.0084,
+    "ol_rush_epa_delta": -0.0063,
+    "ol_pass_epa_delta": -0.0367,
     "f7_points_epa_form": 1.237,
-    "ol_points_epa_form": 0.345,
+    "ol_points_epa_form": 1.522,
     "run_d_base": -0.0251,
     "RDA": -0.0038,
     "pass_d_base": 0.1079,
     "PDA": 0.1264,
     "run_o_base": -0.0667,
-    "ORA": -0.0681,
+    "ORA": -0.0731,
     "pass_o_base": -0.0362,
-    "OPA": -0.0445,
+    "OPA": -0.0728,
     "F7HI": 0.639,
-    "OLHI": 0.27
+    "OLHI": 1.216
    }
   },
   "MIN": {
@@ -6934,32 +7359,57 @@
    "espn_id": "401873106",
    "game_id": "2026_13_CAR_MIN",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
-     "name": "Myles Price",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
+     "name": "Isaiah Rodgers",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.32,
+     "share": 0.535,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
-      "value": null,
-      "mult": 0.35,
+      "value": 0.25,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.09,
+      "pts": 0.25,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.09
+     "pts": 0.25
+    },
+    {
+     "name": "Blake Cashman",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.695,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.75,
+     "pts": 0.525
     },
     {
      "name": "Jordan Addison",
@@ -6987,9 +7437,9 @@
      "pts": 0.09
     },
     {
-     "name": "Isaiah Rodgers",
-     "pos_desk": "CB1",
-     "pos_nfl": "CB",
+     "name": "Myles Price",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
      "group": null,
      "unit": "OTHER",
      "status": "QUESTIONABLE",
@@ -6997,10 +7447,10 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.535,
+     "share": 0.32,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
-      "value": 0.25,
+      "value": null,
       "mult": 0.35,
       "on": true,
       "pts": 0.09,
@@ -7010,31 +7460,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.09
-    },
-    {
-     "name": "Blake Cashman",
-     "pos_desk": "LB",
-     "pos_nfl": "LB",
-     "group": "LB",
-     "unit": "F7",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.695,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.7,
-     "w_snap": 0.75,
-     "pts": 0.142
     },
     {
      "name": "Christian Darrisaw",
@@ -7213,24 +7638,24 @@
     }
    ],
    "live": {
-    "front_seven": 0.34,
+    "front_seven": 0.5,
     "ol": 0.54,
-    "other": 0.92,
-    "before_cap": 1.8,
+    "other": 1.08,
+    "before_cap": 2.12,
     "cap": 6.0,
     "capped": false,
-    "total": 1.8
+    "total": 2.12
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.142,
-     "starters_out": 0,
+     "rows": 0.525,
+     "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.142,
+     "before_cap": 0.525,
      "cap": 3.5,
      "capped": false,
-     "total": 0.142
+     "total": 0.525
     },
     "ol": {
      "rows": 0.27,
@@ -7242,28 +7667,28 @@
      "capped": false,
      "total": 0.27
     },
-    "other": 0.92,
-    "before_cap": 1.332,
+    "other": 1.08,
+    "before_cap": 1.875,
     "cap": 6.0,
     "capped": false,
-    "total": 1.332
+    "total": 1.875
    },
    "index": {
-    "f7_rush_epa_delta": 0.0002,
-    "f7_pass_epa_delta": 0.0049,
+    "f7_rush_epa_delta": 0.0008,
+    "f7_pass_epa_delta": 0.018,
     "ol_rush_epa_delta": -0.0014,
     "ol_pass_epa_delta": -0.0084,
-    "f7_points_epa_form": 0.185,
+    "f7_points_epa_form": 0.685,
     "ol_points_epa_form": 0.345,
     "run_d_base": -0.0554,
-    "RDA": -0.0552,
+    "RDA": -0.0546,
     "pass_d_base": -0.0429,
-    "PDA": -0.0381,
+    "PDA": -0.0249,
     "run_o_base": -0.071,
     "ORA": -0.0723,
     "pass_o_base": -0.0441,
     "OPA": -0.0525,
-    "F7HI": 0.142,
+    "F7HI": 0.525,
     "OLHI": 0.27
    }
   },
@@ -7273,10 +7698,10 @@
    "espn_id": "401873105",
    "game_id": "2026_13_BUF_NE",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
-     "name": "Carlton Davis III",
+     "name": "Charles Woods",
      "pos_desk": "CB1",
      "pos_nfl": "CB",
      "group": null,
@@ -7286,7 +7711,32 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.375,
+     "share": 0.265,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.09
+    },
+    {
+     "name": "Romeo Doubs",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.25,
@@ -7301,17 +7751,67 @@
      "pts": 0.09
     },
     {
-     "name": "Mack Hollins",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
+     "name": "Christian Barmore",
+     "pos_desk": "IDL",
+     "pos_nfl": "DT",
+     "group": "DL",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.44,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.9,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Carlton Davis III",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.375,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
+    },
+    {
+     "name": "Jared Wilson",
+     "pos_desk": "C",
+     "pos_nfl": "OL",
+     "group": "IOL",
+     "unit": "OL",
      "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.4,
+     "share": 0.975,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
@@ -7320,10 +7820,10 @@
       "pts": 0.09,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 1.0,
+     "pts": 0.216
     },
     {
      "name": "A.J. Brown",
@@ -7376,37 +7876,12 @@
      "pts": 0.189
     },
     {
-     "name": "Christian Barmore",
-     "pos_desk": "IDL",
-     "pos_nfl": "DT",
-     "group": "DL",
-     "unit": "F7",
+     "name": "Alijah Vera-Tucker",
+     "pos_desk": "OG",
+     "pos_nfl": "G",
+     "group": "IOL",
+     "unit": "OL",
      "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.44,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.9,
-     "w_snap": 0.0,
-     "pts": 0.0
-    },
-    {
-     "name": "Romeo Doubs",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "IR",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -7415,15 +7890,40 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.25,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.25,
+      "pts": 0.09,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.25
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Will Campbell",
+     "pos_desk": "RT",
+     "pos_nfl": "T",
+     "group": "T",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.9025,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 1.0,
+     "w_snap": 1.0,
+     "pts": 0.27
     },
     {
      "name": "TreVeyon Henderson",
@@ -7602,13 +8102,13 @@
     }
    ],
    "live": {
-    "front_seven": 0.66,
-    "ol": 0.5,
+    "front_seven": 0.79,
+    "ol": 0.77,
     "other": 2.93,
-    "before_cap": 4.09,
+    "before_cap": 4.49,
     "cap": 6.0,
     "capped": false,
-    "total": 4.09
+    "total": 4.49
    },
    "proposed": {
     "front_seven": {
@@ -7622,38 +8122,38 @@
      "total": 0.189
     },
     "ol": {
-     "rows": 0.0,
+     "rows": 0.486,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.486,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.486
     },
     "other": 2.93,
-    "before_cap": 3.119,
+    "before_cap": 3.605,
     "cap": 6.0,
     "capped": false,
-    "total": 3.119
+    "total": 3.605
    },
    "index": {
     "f7_rush_epa_delta": 0.0003,
     "f7_pass_epa_delta": 0.0065,
-    "ol_rush_epa_delta": -0.0,
-    "ol_pass_epa_delta": -0.0,
+    "ol_rush_epa_delta": -0.0027,
+    "ol_pass_epa_delta": -0.014,
     "f7_points_epa_form": 0.247,
-    "ol_points_epa_form": 0.0,
+    "ol_points_epa_form": 0.59,
     "run_d_base": -0.0339,
     "RDA": -0.0337,
     "pass_d_base": 0.0984,
     "PDA": 0.1049,
     "run_o_base": -0.0641,
-    "ORA": -0.0641,
+    "ORA": -0.0668,
     "pass_o_base": 0.0719,
-    "OPA": 0.0719,
+    "OPA": 0.0578,
     "F7HI": 0.189,
-    "OLHI": 0.0
+    "OLHI": 0.486
    }
   },
   "NO": {
@@ -7662,12 +8162,12 @@
    "espn_id": "401873099",
    "game_id": "2026_13_GB_NO",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
-     "name": "Noah Fant",
-     "pos_desk": "TE1",
-     "pos_nfl": "TE",
+     "name": "Martin Emerson Jr.",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
      "status": "QUESTIONABLE",
@@ -7675,32 +8175,7 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.5125,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.07
-    },
-    {
-     "name": "Juwan Johnson",
-     "pos_desk": "TE1",
-     "pos_nfl": "TE",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.5375,
+     "share": 0.6175,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
@@ -7738,56 +8213,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 1.0
-    },
-    {
-     "name": "Asim Richards",
-     "pos_desk": "RT",
-     "pos_nfl": "OL",
-     "group": "IOL",
-     "unit": "OL",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.4525,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.8,
-     "w_snap": 0.25,
-     "pts": 0.054
-    },
-    {
-     "name": "Taliese Fuaga",
-     "pos_desk": "RT",
-     "pos_nfl": "T",
-     "group": "T",
-     "unit": "OL",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.5,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.07,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 1.0,
-     "w_snap": 0.25,
-     "pts": 0.068
     },
     {
      "name": "Christen Miller",
@@ -7867,12 +8292,12 @@
    ],
    "live": {
     "front_seven": 0.4,
-    "ol": 0.16,
-    "other": 1.39,
-    "before_cap": 1.95,
+    "ol": 0.0,
+    "other": 1.32,
+    "before_cap": 1.72,
     "cap": 6.0,
     "capped": false,
-    "total": 1.95
+    "total": 1.72
    },
    "proposed": {
     "front_seven": {
@@ -7886,38 +8311,38 @@
      "total": 0.0
     },
     "ol": {
-     "rows": 0.122,
+     "rows": 0.0,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.122,
+     "before_cap": 0.0,
      "cap": 3.5,
      "capped": false,
-     "total": 0.122
+     "total": 0.0
     },
-    "other": 1.39,
-    "before_cap": 1.512,
+    "other": 1.32,
+    "before_cap": 1.32,
     "cap": 6.0,
     "capped": false,
-    "total": 1.512
+    "total": 1.32
    },
    "index": {
     "f7_rush_epa_delta": 0.0,
     "f7_pass_epa_delta": 0.0,
-    "ol_rush_epa_delta": -0.0007,
-    "ol_pass_epa_delta": -0.0035,
+    "ol_rush_epa_delta": -0.0,
+    "ol_pass_epa_delta": -0.0,
     "f7_points_epa_form": 0.0,
-    "ol_points_epa_form": 0.147,
+    "ol_points_epa_form": 0.0,
     "run_d_base": -0.0139,
     "RDA": -0.0139,
     "pass_d_base": 0.0586,
     "PDA": 0.0586,
     "run_o_base": -0.0933,
-    "ORA": -0.094,
+    "ORA": -0.0933,
     "pass_o_base": 0.0156,
-    "OPA": 0.0121,
+    "OPA": 0.0156,
     "F7HI": 0.0,
-    "OLHI": 0.122
+    "OLHI": 0.0
    }
   },
   "NYG": {
@@ -7926,8 +8351,83 @@
    "espn_id": "401873095",
    "game_id": "2026_13_SF_NYG",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Tyrone Tracy Jr.",
+     "pos_desk": "RB1",
+     "pos_nfl": "RB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "DOUBTFUL",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0375,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
+    {
+     "name": "Malik Nabers",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.77,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.09
+    },
+    {
+     "name": "Cam Skattebo",
+     "pos_desk": "RB1",
+     "pos_nfl": "RB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.5725,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.25
+    },
     {
      "name": "Francis Mauigoa",
      "pos_desk": "RT",
@@ -7959,7 +8459,32 @@
      "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
-     "status": "IR",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.09
+    },
+    {
+     "name": "Tavierre Thomas",
+     "pos_desk": "S",
+     "pos_nfl": "S",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -7977,131 +8502,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.25
-    },
-    {
-     "name": "Tyrone Tracy Jr.",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "IR",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.0375,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.2,
-      "mult": 1.0,
-      "on": true,
-      "pts": 0.2,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.2
-    },
-    {
-     "name": "Jameis Winston",
-     "pos_desk": "QB1",
-     "pos_nfl": "QB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.11,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.52,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.52
-    },
-    {
-     "name": "Cam Skattebo",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.5725,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
-    {
-     "name": "Malik Nabers",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.77,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
-    {
-     "name": "Tavierre Thomas",
-     "pos_desk": "S",
-     "pos_nfl": "S",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.0,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
     },
     {
      "name": "Abdul Carter",
@@ -8129,9 +8529,9 @@
      "pts": 0.189
     },
     {
-     "name": "Elijah Campbell",
-     "pos_desk": "S",
-     "pos_nfl": "DB",
+     "name": "Deonte Banks",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
      "status": "QUESTIONABLE",
@@ -8139,10 +8539,10 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.0,
+     "share": 0.99,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
-      "value": null,
+      "value": 0.25,
       "mult": 0.35,
       "on": true,
       "pts": 0.09,
@@ -8307,11 +8707,11 @@
    "live": {
     "front_seven": 1.09,
     "ol": 0.07,
-    "other": 2.28,
-    "before_cap": 3.44,
+    "other": 1.92,
+    "before_cap": 3.08,
     "cap": 6.0,
     "capped": false,
-    "total": 3.44
+    "total": 3.08
    },
    "proposed": {
     "front_seven": {
@@ -8334,11 +8734,11 @@
      "capped": false,
      "total": 0.216
     },
-    "other": 2.28,
-    "before_cap": 2.685,
+    "other": 1.92,
+    "before_cap": 2.325,
     "cap": 6.0,
     "capped": false,
-    "total": 2.685
+    "total": 2.325
    },
    "index": {
     "f7_rush_epa_delta": 0.0003,
@@ -8365,8 +8765,33 @@
    "espn_id": "401873104",
    "game_id": "2026_13_PHI_ARI",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "DeVonta Smith",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.2025,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.25,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.09
+    },
     {
      "name": "Tank Bigsby",
      "pos_desk": "RB1",
@@ -8416,56 +8841,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.07
-    },
-    {
-     "name": "DeVonta Smith",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.2025,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.25,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.09
-    },
-    {
-     "name": "Saquon Barkley",
-     "pos_desk": "RB1",
-     "pos_nfl": "RB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.425,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.5,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.17,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.17
     },
     {
      "name": "Dallas Goedert",
@@ -8566,6 +8941,81 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.09
+    },
+    {
+     "name": "Drew Kendall",
+     "pos_desk": "C",
+     "pos_nfl": "C",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 1.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 1.0,
+     "pts": 0.216
+    },
+    {
+     "name": "Smael Mondon Jr.",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0975,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.7,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Markel Bell",
+     "pos_desk": "RT",
+     "pos_nfl": "T",
+     "group": "T",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 1.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 1.0,
+     "w_snap": 1.0,
+     "pts": 0.27
     },
     {
      "name": "Arnold Ebiketie",
@@ -8794,13 +9244,13 @@
     }
    ],
    "live": {
-    "front_seven": 0.57,
-    "ol": 0.25,
-    "other": 3.0,
-    "before_cap": 3.82,
+    "front_seven": 0.66,
+    "ol": 0.43,
+    "other": 2.83,
+    "before_cap": 3.92,
     "cap": 6.0,
     "capped": false,
-    "total": 3.82
+    "total": 3.92
    },
    "proposed": {
     "front_seven": {
@@ -8814,38 +9264,38 @@
      "total": 0.572
     },
     "ol": {
-     "rows": 0.8,
+     "rows": 1.286,
      "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.8,
+     "before_cap": 1.286,
      "cap": 3.5,
      "capped": false,
-     "total": 0.8
+     "total": 1.286
     },
-    "other": 3.0,
-    "before_cap": 4.372,
+    "other": 2.83,
+    "before_cap": 4.688,
     "cap": 6.0,
     "capped": false,
-    "total": 4.372
+    "total": 4.688
    },
    "index": {
     "f7_rush_epa_delta": 0.0015,
     "f7_pass_epa_delta": 0.0196,
-    "ol_rush_epa_delta": -0.005,
-    "ol_pass_epa_delta": -0.021,
+    "ol_rush_epa_delta": -0.0077,
+    "ol_pass_epa_delta": -0.035,
     "f7_points_epa_form": 0.765,
-    "ol_points_epa_form": 0.907,
+    "ol_points_epa_form": 1.497,
     "run_d_base": -0.0074,
     "RDA": -0.0059,
     "pass_d_base": 0.0794,
     "PDA": 0.099,
     "run_o_base": -0.0778,
-    "ORA": -0.0828,
+    "ORA": -0.0855,
     "pass_o_base": -0.0676,
-    "OPA": -0.0886,
+    "OPA": -0.1027,
     "F7HI": 0.572,
-    "OLHI": 0.8
+    "OLHI": 1.286
    }
   },
   "PIT": {
@@ -8854,7 +9304,7 @@
    "espn_id": "401873107",
    "game_id": "2026_13_HOU_PIT",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "Michael Pittman Jr.",
@@ -8907,29 +9357,54 @@
      "pts": 0.07
     },
     {
-     "name": "DK Metcalf",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "name": "Jack Sawyer",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.82,
+     "share": 0.48,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.25,
+     "pts": 0.175
+    },
+    {
+     "name": "Brandin Echols",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0225,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.25,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.09,
+      "pts": 0.25,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.09
+     "pts": 0.25
     },
     {
      "name": "DeShon Elliott",
@@ -8987,7 +9462,7 @@
      "pos_nfl": "G",
      "group": "IOL",
      "unit": "OL",
-     "status": "IR",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -8996,12 +9471,12 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
       "pts": 0.0,
       "manual": true
      },
-     "p_sits": 1.0,
+     "p_sits": 0.27,
      "pos_value": 0.8,
      "w_snap": 0.0,
      "pts": 0.0
@@ -9058,24 +9533,24 @@
     }
    ],
    "live": {
-    "front_seven": 0.4,
+    "front_seven": 0.65,
     "ol": 0.2,
-    "other": 0.43,
-    "before_cap": 1.03,
+    "other": 0.59,
+    "before_cap": 1.44,
     "cap": 6.0,
     "capped": false,
-    "total": 1.03
+    "total": 1.44
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.0,
+     "rows": 0.175,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.175,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.175
     },
     "ol": {
      "rows": 0.2,
@@ -9087,28 +9562,28 @@
      "capped": false,
      "total": 0.2
     },
-    "other": 0.43,
-    "before_cap": 0.63,
+    "other": 0.59,
+    "before_cap": 0.965,
     "cap": 6.0,
     "capped": false,
-    "total": 0.63
+    "total": 0.965
    },
    "index": {
-    "f7_rush_epa_delta": 0.0,
-    "f7_pass_epa_delta": 0.0,
+    "f7_rush_epa_delta": 0.0003,
+    "f7_pass_epa_delta": 0.006,
     "ol_rush_epa_delta": -0.0013,
     "ol_pass_epa_delta": -0.0053,
-    "f7_points_epa_form": 0.0,
+    "f7_points_epa_form": 0.229,
     "ol_points_epa_form": 0.227,
     "run_d_base": -0.0734,
-    "RDA": -0.0734,
+    "RDA": -0.0731,
     "pass_d_base": 0.0236,
-    "PDA": 0.0236,
+    "PDA": 0.0296,
     "run_o_base": 0.0312,
     "ORA": 0.0299,
     "pass_o_base": -0.0412,
     "OPA": -0.0464,
-    "F7HI": 0.0,
+    "F7HI": 0.175,
     "OLHI": 0.2
    }
   },
@@ -9118,8 +9593,33 @@
    "espn_id": "401873108",
    "game_id": "2026_13_DAL_SEA",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Drew Lock",
+     "pos_desk": "DEPTH",
+     "pos_nfl": "QB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "IR",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.5,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
     {
      "name": "Uchenna Nwosu",
      "pos_desk": "LB",
@@ -9271,29 +9771,79 @@
      "pts": 0.07
     },
     {
-     "name": "Drew Lock",
-     "pos_desk": "DEPTH",
-     "pos_nfl": "QB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "IR",
+     "name": "Leonard Williams",
+     "pos_desk": "IDL",
+     "pos_nfl": "DT",
+     "group": "DL",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.5,
+     "share": 0.345,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.5,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.17,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.9,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Rylie Mills",
+     "pos_desk": "IDL",
+     "pos_nfl": "DT",
+     "group": "DL",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.3625,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.2,
+      "pts": 0.09,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.2
+     "p_sits": 0.27,
+     "pos_value": 0.9,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Anthony Bradford",
+     "pos_desk": "OG",
+     "pos_nfl": "G",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.75,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 1.0,
+     "pts": 0.216
     },
     {
      "name": "Chris Stoll",
@@ -9472,13 +10022,13 @@
     }
    ],
    "live": {
-    "front_seven": 0.4,
-    "ol": 0.26,
+    "front_seven": 0.66,
+    "ol": 0.35,
     "other": 1.56,
-    "before_cap": 2.22,
+    "before_cap": 2.57,
     "cap": 6.0,
     "capped": false,
-    "total": 2.22
+    "total": 2.57
    },
    "proposed": {
     "front_seven": {
@@ -9492,38 +10042,38 @@
      "total": 0.392
     },
     "ol": {
-     "rows": 0.27,
+     "rows": 0.486,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.27,
+     "before_cap": 0.486,
      "cap": 3.5,
      "capped": false,
-     "total": 0.27
+     "total": 0.486
     },
     "other": 1.56,
-    "before_cap": 2.222,
+    "before_cap": 2.438,
     "cap": 6.0,
     "capped": false,
-    "total": 2.222
+    "total": 2.438
    },
    "index": {
     "f7_rush_epa_delta": 0.0033,
     "f7_pass_epa_delta": 0.013,
-    "ol_rush_epa_delta": -0.0014,
-    "ol_pass_epa_delta": -0.0084,
+    "ol_rush_epa_delta": -0.0027,
+    "ol_pass_epa_delta": -0.014,
     "f7_points_epa_form": 0.566,
-    "ol_points_epa_form": 0.345,
+    "ol_points_epa_form": 0.59,
     "run_d_base": -0.0602,
     "RDA": -0.0569,
     "pass_d_base": -0.0456,
     "PDA": -0.0327,
     "run_o_base": -0.0973,
-    "ORA": -0.0987,
+    "ORA": -0.1,
     "pass_o_base": 0.0654,
-    "OPA": 0.057,
+    "OPA": 0.0513,
     "F7HI": 0.392,
-    "OLHI": 0.27
+    "OLHI": 0.486
    }
   },
   "SF": {
@@ -9532,8 +10082,58 @@
    "espn_id": "401873095",
    "game_id": "2026_13_SF_NYG",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Deebo Samuel Sr.",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.3,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
+    {
+     "name": "Mike Evans",
+     "pos_desk": "WR1",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.1075,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.5,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.17,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.17
+    },
     {
      "name": "Siran Neal",
      "pos_desk": "S",
@@ -9635,56 +10235,6 @@
      "pts": 0.09
     },
     {
-     "name": "Mike Evans",
-     "pos_desk": "WR1",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.1075,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.5,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.17,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.17
-    },
-    {
-     "name": "Brock Purdy",
-     "pos_desk": "QB1",
-     "pos_nfl": "QB",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.9525,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 1.5,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.52,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.52
-    },
-    {
      "name": "Ji'Ayir Brown",
      "pos_desk": "S",
      "pos_nfl": "S",
@@ -9710,29 +10260,29 @@
      "pts": 0.07
     },
     {
-     "name": "Deebo Samuel Sr.",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
-     "group": null,
-     "unit": "OTHER",
+     "name": "Dre Greenlaw",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
      "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.3,
+     "share": 0.69,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
-      "value": 0.2,
+      "value": 0.25,
       "mult": 0.35,
       "on": true,
-      "pts": 0.07,
+      "pts": 0.09,
       "manual": false
      },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.07
+     "p_sits": 0.27,
+     "pos_value": 0.7,
+     "w_snap": 0.75,
+     "pts": 0.142
     },
     {
      "name": "DeForest Buckner",
@@ -9758,6 +10308,56 @@
      "pos_value": 0.9,
      "w_snap": 0.25,
      "pts": 0.061
+    },
+    {
+     "name": "C.J. West",
+     "pos_desk": "IDL",
+     "pos_nfl": "DL",
+     "group": "DL",
+     "unit": "F7",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.07,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.9,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
+    {
+     "name": "Upton Stout",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
+     "group": null,
+     "unit": "OTHER",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.555,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.07,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.07
     },
     {
      "name": "De'Zhaun Stribling",
@@ -9935,31 +10535,6 @@
      "pts": 0.25
     },
     {
-     "name": "C.J. West",
-     "pos_desk": "IDL",
-     "pos_nfl": "DL",
-     "group": "DL",
-     "unit": "F7",
-     "status": "IR",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.07,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 1.0,
-      "on": true,
-      "pts": 0.25,
-      "manual": false
-     },
-     "p_sits": 1.0,
-     "pos_value": 0.9,
-     "w_snap": 0.0,
-     "pts": 0.0
-    },
-    {
      "name": "Gracen Halton",
      "pos_desk": "IDL",
      "pos_nfl": "DL",
@@ -10086,24 +10661,24 @@
     }
    ],
    "live": {
-    "front_seven": 1.04,
+    "front_seven": 0.97,
     "ol": 0.75,
-    "other": 2.62,
-    "before_cap": 4.41,
+    "other": 2.3,
+    "before_cap": 4.02,
     "cap": 6.0,
     "capped": false,
-    "total": 4.41
+    "total": 4.02
    },
    "proposed": {
     "front_seven": {
-     "rows": 0.061,
+     "rows": 0.203,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.061,
+     "before_cap": 0.203,
      "cap": 3.5,
      "capped": false,
-     "total": 0.061
+     "total": 0.203
     },
     "ol": {
      "rows": 1.6,
@@ -10115,28 +10690,28 @@
      "capped": false,
      "total": 1.6
     },
-    "other": 2.62,
-    "before_cap": 4.281,
+    "other": 2.3,
+    "before_cap": 4.103,
     "cap": 6.0,
     "capped": false,
-    "total": 4.281
+    "total": 4.103
    },
    "index": {
-    "f7_rush_epa_delta": 0.0028,
-    "f7_pass_epa_delta": 0.0016,
+    "f7_rush_epa_delta": 0.003,
+    "f7_pass_epa_delta": 0.0065,
     "ol_rush_epa_delta": -0.01,
     "ol_pass_epa_delta": -0.042,
-    "f7_points_epa_form": 0.134,
+    "f7_points_epa_form": 0.319,
     "ol_points_epa_form": 1.814,
     "run_d_base": -0.0707,
-    "RDA": -0.0679,
+    "RDA": -0.0677,
     "pass_d_base": 0.0155,
-    "PDA": 0.0171,
+    "PDA": 0.022,
     "run_o_base": 0.0187,
     "ORA": 0.0087,
     "pass_o_base": 0.238,
     "OPA": 0.196,
-    "F7HI": 0.061,
+    "F7HI": 0.203,
     "OLHI": 1.6
    }
   },
@@ -10146,40 +10721,15 @@
    "espn_id": "401873101",
    "game_id": "2026_13_LAC_TB",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
-    {
-     "name": "Antoine Winfield Jr.",
-     "pos_desk": "S",
-     "pos_nfl": "S",
-     "group": null,
-     "unit": "OTHER",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.36,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": 0.5,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.17,
-      "manual": false
-     },
-     "p_sits": null,
-     "pos_value": null,
-     "w_snap": null,
-     "pts": 0.17
-    },
     {
      "name": "Jalen McMillan",
      "pos_desk": "WR2",
      "pos_nfl": "WR",
      "group": null,
      "unit": "OTHER",
-     "status": "IR",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -10188,15 +10738,40 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.25,
+      "pts": 0.09,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.25
+     "pts": 0.09
+    },
+    {
+     "name": "Antoine Winfield Jr.",
+     "pos_desk": "S",
+     "pos_nfl": "S",
+     "group": null,
+     "unit": "OTHER",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.36,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.5,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.5,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.5
     },
     {
      "name": "Kenny Gainwell",
@@ -10229,7 +10804,7 @@
      "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
-     "status": "IR",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -10352,11 +10927,11 @@
    "live": {
     "front_seven": 0.5,
     "ol": 0.0,
-    "other": 1.12,
-    "before_cap": 1.62,
+    "other": 1.29,
+    "before_cap": 1.79,
     "cap": 6.0,
     "capped": false,
-    "total": 1.62
+    "total": 1.79
    },
    "proposed": {
     "front_seven": {
@@ -10379,11 +10954,11 @@
      "capped": false,
      "total": 0.0
     },
-    "other": 1.12,
-    "before_cap": 1.12,
+    "other": 1.29,
+    "before_cap": 1.29,
     "cap": 6.0,
     "capped": false,
-    "total": 1.12
+    "total": 1.29
    },
    "index": {
     "f7_rush_epa_delta": 0.0,
@@ -10410,7 +10985,7 @@
    "espn_id": "401873102",
    "game_id": "2026_13_WAS_TEN",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
     {
      "name": "Carnell Tate",
@@ -10438,9 +11013,9 @@
      "pts": 0.07
     },
     {
-     "name": "Chimere Dike",
-     "pos_desk": "WR2",
-     "pos_nfl": "WR",
+     "name": "Alontae Taylor",
+     "pos_desk": "CB1",
+     "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
      "status": "QUESTIONABLE",
@@ -10448,7 +11023,7 @@
      "practice": "unknown",
      "practice_days": {},
      "practice_source": "none yet",
-     "share": 0.69,
+     "share": 0.555,
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
@@ -10463,12 +11038,87 @@
      "pts": 0.07
     },
     {
+     "name": "Dan Moore Jr.",
+     "pos_desk": "RT",
+     "pos_nfl": "T",
+     "group": "T",
+     "unit": "OL",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.9025,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 1.0,
+     "w_snap": 1.0,
+     "pts": 1.0
+    },
+    {
+     "name": "Chandler Zavala",
+     "pos_desk": "OG",
+     "pos_nfl": "G",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.5,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.8,
+     "w_snap": 0.25,
+     "pts": 0.2
+    },
+    {
+     "name": "Chimere Dike",
+     "pos_desk": "WR2",
+     "pos_nfl": "WR",
+     "group": null,
+     "unit": "OTHER",
+     "status": "IR",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.69,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": 0.2,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.2,
+      "manual": false
+     },
+     "p_sits": null,
+     "pos_value": null,
+     "w_snap": null,
+     "pts": 0.2
+    },
+    {
      "name": "Jackson Slater",
      "pos_desk": "OG",
      "pos_nfl": "G",
      "group": "IOL",
      "unit": "OL",
-     "status": "IR",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -10543,7 +11193,7 @@
      "pos_nfl": "G",
      "group": "IOL",
      "unit": "OL",
-     "status": "IR",
+     "status": "QUESTIONABLE",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -10552,12 +11202,12 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 1.0,
+      "mult": 0.35,
       "on": true,
-      "pts": 0.25,
+      "pts": 0.09,
       "manual": false
      },
-     "p_sits": 1.0,
+     "p_sits": 0.27,
      "pos_value": 0.8,
      "w_snap": 0.0,
      "pts": 0.0
@@ -10840,12 +11490,12 @@
    ],
    "live": {
     "front_seven": 1.02,
-    "ol": 1.0,
-    "other": 1.38,
-    "before_cap": 3.4,
+    "ol": 1.29,
+    "other": 1.58,
+    "before_cap": 3.89,
     "cap": 6.0,
     "capped": false,
-    "total": 3.4
+    "total": 3.89
    },
    "proposed": {
     "front_seven": {
@@ -10859,38 +11509,38 @@
      "total": 0.061
     },
     "ol": {
-     "rows": 0.0,
-     "starters_out": 0,
+     "rows": 1.2,
+     "starters_out": 1,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 1.2,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 1.2
     },
-    "other": 1.38,
-    "before_cap": 1.441,
+    "other": 1.58,
+    "before_cap": 2.841,
     "cap": 6.0,
     "capped": false,
-    "total": 1.441
+    "total": 2.841
    },
    "index": {
     "f7_rush_epa_delta": 0.0028,
     "f7_pass_epa_delta": 0.0016,
-    "ol_rush_epa_delta": -0.0,
-    "ol_pass_epa_delta": -0.0,
+    "ol_rush_epa_delta": -0.0063,
+    "ol_pass_epa_delta": -0.0362,
     "f7_points_epa_form": 0.134,
-    "ol_points_epa_form": 0.0,
+    "ol_points_epa_form": 1.504,
     "run_d_base": -0.0269,
     "RDA": -0.0241,
     "pass_d_base": 0.1785,
     "PDA": 0.1801,
     "run_o_base": -0.0318,
-    "ORA": -0.0318,
+    "ORA": -0.0381,
     "pass_o_base": -0.0379,
-    "OPA": -0.0379,
+    "OPA": -0.0741,
     "F7HI": 0.061,
-    "OLHI": 0.0
+    "OLHI": 1.2
    }
   },
   "WSH": {
@@ -10899,15 +11549,40 @@
    "espn_id": "401873102",
    "game_id": "2026_13_WAS_TEN",
    "rows_source": "data/injury-2026.json",
-   "rows_pulled": "2026-12-04a",
+   "rows_pulled": "2026-12-04b",
    "rows": [
+    {
+     "name": "Ale Kaho",
+     "pos_desk": "LB",
+     "pos_nfl": "LB",
+     "group": "LB",
+     "unit": "F7",
+     "status": "OUT",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.0,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 1.0,
+      "on": true,
+      "pts": 0.25,
+      "manual": false
+     },
+     "p_sits": 1.0,
+     "pos_value": 0.7,
+     "w_snap": 0.0,
+     "pts": 0.0
+    },
     {
      "name": "Amik Robertson",
      "pos_desk": "CB1",
      "pos_nfl": "CB",
      "group": null,
      "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -10916,15 +11591,15 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": 0.2,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.07,
+      "pts": 0.2,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.07
+     "pts": 0.2
     },
     {
      "name": "Luke McCaffrey",
@@ -10932,7 +11607,7 @@
      "pos_nfl": "WR",
      "group": null,
      "unit": "OTHER",
-     "status": "QUESTIONABLE",
+     "status": "OUT",
      "nfl_final_status": "",
      "practice": "unknown",
      "practice_days": {},
@@ -10941,15 +11616,15 @@
      "share_source": "nflverse snap_counts trailing 4",
      "live": {
       "value": null,
-      "mult": 0.35,
+      "mult": 1.0,
       "on": true,
-      "pts": 0.09,
+      "pts": 0.25,
       "manual": false
      },
      "p_sits": null,
      "pos_value": null,
      "w_snap": null,
-     "pts": 0.09
+     "pts": 0.25
     },
     {
      "name": "Austin Ekeler",
@@ -11027,6 +11702,31 @@
      "pts": 0.25
     },
     {
+     "name": "Lucas Patrick",
+     "pos_desk": "OG",
+     "pos_nfl": "G",
+     "group": "IOL",
+     "unit": "OL",
+     "status": "QUESTIONABLE",
+     "nfl_final_status": "",
+     "practice": "unknown",
+     "practice_days": {},
+     "practice_source": "none yet",
+     "share": 0.61,
+     "share_source": "nflverse snap_counts trailing 4",
+     "live": {
+      "value": null,
+      "mult": 0.35,
+      "on": true,
+      "pts": 0.09,
+      "manual": false
+     },
+     "p_sits": 0.27,
+     "pos_value": 0.8,
+     "w_snap": 0.75,
+     "pts": 0.162
+    },
+    {
      "name": "Antonio Williams",
      "pos_desk": "WR2",
      "pos_nfl": "WR",
@@ -11050,31 +11750,6 @@
      "pos_value": null,
      "w_snap": null,
      "pts": 0.2
-    },
-    {
-     "name": "Ale Kaho",
-     "pos_desk": "LB",
-     "pos_nfl": "LB",
-     "group": "LB",
-     "unit": "F7",
-     "status": "QUESTIONABLE",
-     "nfl_final_status": "",
-     "practice": "unknown",
-     "practice_days": {},
-     "practice_source": "none yet",
-     "share": 0.0,
-     "share_source": "nflverse snap_counts trailing 4",
-     "live": {
-      "value": null,
-      "mult": 0.35,
-      "on": true,
-      "pts": 0.09,
-      "manual": false
-     },
-     "p_sits": 0.27,
-     "pos_value": 0.7,
-     "w_snap": 0.0,
-     "pts": 0.0
     },
     {
      "name": "Laremy Tunsil",
@@ -11328,13 +12003,13 @@
     }
    ],
    "live": {
-    "front_seven": 1.29,
-    "ol": 0.25,
-    "other": 1.89,
-    "before_cap": 3.43,
+    "front_seven": 1.45,
+    "ol": 0.34,
+    "other": 2.18,
+    "before_cap": 3.97,
     "cap": 6.0,
     "capped": false,
-    "total": 3.43
+    "total": 3.97
    },
    "proposed": {
     "front_seven": {
@@ -11348,38 +12023,38 @@
      "total": 0.0
     },
     "ol": {
-     "rows": 0.0,
+     "rows": 0.162,
      "starters_out": 0,
      "cluster": false,
      "cluster_bonus": 0.0,
-     "before_cap": 0.0,
+     "before_cap": 0.162,
      "cap": 3.5,
      "capped": false,
-     "total": 0.0
+     "total": 0.162
     },
-    "other": 1.89,
-    "before_cap": 1.89,
+    "other": 2.18,
+    "before_cap": 2.342,
     "cap": 6.0,
     "capped": false,
-    "total": 1.89
+    "total": 2.342
    },
    "index": {
     "f7_rush_epa_delta": 0.0,
     "f7_pass_epa_delta": 0.0,
-    "ol_rush_epa_delta": -0.0,
-    "ol_pass_epa_delta": -0.0,
+    "ol_rush_epa_delta": -0.001,
+    "ol_pass_epa_delta": -0.0043,
     "f7_points_epa_form": 0.0,
-    "ol_points_epa_form": 0.0,
+    "ol_points_epa_form": 0.184,
     "run_d_base": -0.0445,
     "RDA": -0.0445,
     "pass_d_base": 0.07,
     "PDA": 0.07,
     "run_o_base": -0.053,
-    "ORA": -0.053,
+    "ORA": -0.054,
     "pass_o_base": 0.032,
-    "OPA": 0.032,
+    "OPA": 0.0278,
     "F7HI": 0.0,
-    "OLHI": 0.0
+    "OLHI": 0.162
    }
   }
  }

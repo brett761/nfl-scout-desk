@@ -1,0 +1,530 @@
+{
+  "week": 13,
+  "season": 2026,
+  "window": "Sunday 1:00 / 4:05 / 4:25 ET; SNF HOU@PIT; MNF DAL@SEA (no Sunday international game)",
+  "phase": "FINAL",
+  "injury_pulled": "2026-12-04b",
+  "pulled_et": "2026-12-04 4:25 PM ET (America/New_York)",
+  "espn_timestamp": "2026-12-04T21:20:31Z",
+  "method": "skill nfl-injury-spread-valuation: base position value x quality x role, replacement drop-off, status probability (Out/Doubtful 1.0, Q 0.35 shaded by practice via manual impact), unit interactions; desk auto Madden-first prior compared with full valuation. ESPN tags followed as-is (Brett standing rule); official Friday club Game Status applied where ESPN differed.",
+  "sources": {
+    "espn": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries (timestamp 2026-12-04T21:20:31Z)",
+    "nfl_com": "https://www.nfl.com/injuries/league/2026/reg13 (Game Status populated only for MIN among Sunday clubs at pull ~4:20 PM ET)",
+    "club_reports": "<club>.com/team/injury-report via curl 2026-12-04 ~4:20 PM ET (home club page carries both teams); raw pages /workspace/nfl-w13-fri/*.html"
+  },
+  "source_gaps": [
+    "nfl.com reg13 Game Status blank for Sunday clubs except MIN at pull; club sites used.",
+    "Club Friday Game Status UNSPECIFIED at pull: ARI/PHI, SF, NO, DEN/MIA, WSH; CIN partial (3 posted). DAL/SEA (MNF) Thu-Sat schedule, Saturday report. ESPN Friday tags used as-is.",
+    "qb-depth-2026.json stale (built Oct 6): ARI lists Brissett (Slovis starts), ATL lists Tua as Penix backup (Dalton is), CIN backup unverified. Manuals set by hand for Penix/Burrow; Beck standing 0.45.",
+    "Name mismatch: club 'Jacob Hummel' = ESPN 'Jake Hummel' (HOU); override keyed to the ESPN name.",
+    "Brief said Burrow was cleared; the official CIN Friday report lists him QUESTIONABLE (LP Fri). Official status used."
+  ],
+  "material_flips_vs_2026_12_04a": {
+    "DET": [
+      "Ennis Rakestraw Jr.      CB1    QUESTIONABLE->OUT          imp 0.15->0.15 (manual)  pts -0.05->-0.15  delta -0.10",
+      "Isiah Pacheco            RB1    IR          ->QUESTIONABLE imp 0.2->0.2 (madden)  pts -0.20->-0.07  delta +0.13",
+      "Malcolm Rodriguez        LB     QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Tate Ratledge            OG     -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07"
+    ],
+    "ATL": [
+      "Billy Bowman Jr.         CB1    QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Cameron Thomas           EDGE1  -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Divine Deablo            LB     -           ->DOUBTFUL     imp None->0.2 (madden)  pts +0.00->-0.20  delta -0.20",
+      "Jahan Dotson             WR2    QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Michael Penix Jr.        QB1    -           ->QUESTIONABLE imp None->1.5 (manual)  pts +0.00->-0.53  delta -0.53"
+    ],
+    "JAX": [
+      "Bhayshul Tuten           RB1    QUESTIONABLE->OUT          imp 0.25->0.25 (madden)  pts -0.09->-0.25  delta -0.16",
+      "Brenton Strange          TE1    QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Caleb Ransaw             S      IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16",
+      "Jakobi Meyers            WR2    QUESTIONABLE->-            imp 0.25->None (None)  pts -0.09->+0.00  delta +0.09",
+      "Parker Washington        WR2    QUESTIONABLE->OUT          imp 0.25->0.25 (madden)  pts -0.09->-0.25  delta -0.16",
+      "Patrick Mekari           OG     IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16",
+      "Quintin Morris           TE1    QUESTIONABLE->-            imp None->None (None)  pts -0.09->+0.00  delta +0.09",
+      "Wyatt Milum              OG     QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16"
+    ],
+    "CHI": [
+      "Darnell Wright           RT     -           ->QUESTIONABLE imp None->0.5 (madden)  pts +0.00->-0.17  delta -0.17",
+      "Elijah Hicks             S      QUESTIONABLE->-            imp 0.15->None (None)  pts -0.05->+0.00  delta +0.05",
+      "Hayden Large             TE1    IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16"
+    ],
+    "CIN": [
+      "Demetrius Knight Jr.     LB     -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Joe Burrow               QB1    -           ->QUESTIONABLE imp None->0.75 (manual)  pts +0.00->-0.26  delta -0.26"
+    ],
+    "CLE": [
+      "Derek Barnett            EDGE1  QUESTIONABLE->OUT          imp 0.2->0.2 (pff)  pts -0.07->-0.20  delta -0.13",
+      "Jerry Jeudy              WR2    QUESTIONABLE->-            imp 0.2->None (None)  pts -0.07->+0.00  delta +0.07",
+      "KC Concepcion            WR2    QUESTIONABLE->-            imp None->None (None)  pts -0.09->+0.00  delta +0.09",
+      "Malachi Corley           WR2    QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Mason Graham             IDL    QUESTIONABLE->-            imp 0.25->None (None)  pts -0.09->+0.00  delta +0.09"
+    ],
+    "WSH": [
+      "Ale Kaho                 LB     QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Amik Robertson           CB1    QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Lucas Patrick            OG     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Luke McCaffrey           WR2    QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16"
+    ],
+    "TEN": [
+      "Alontae Taylor           CB1    -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Chandler Zavala          OG     -           ->OUT          imp None->None (None)  pts +0.00->-0.25  delta -0.25",
+      "Chimere Dike             WR2    QUESTIONABLE->IR           imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Dan Moore Jr.            RT     -           ->OUT          imp None->0.2 (madden)  pts +0.00->-0.20  delta -0.20",
+      "Fernando Carmona         OG     IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16"
+    ],
+    "GB": [
+      "Javon Bullard            S      -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Jonathan Ford            IDL    IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16",
+      "Keisean Nixon            CB1    -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Kevin Zeitler            OG     -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Lukas Van Ness           EDGE1  -           ->QUESTIONABLE imp None->0.25 (madden)  pts +0.00->-0.09  delta -0.09"
+    ],
+    "NO": [
+      "Asim Richards            RT     QUESTIONABLE->-            imp None->None (None)  pts -0.09->+0.00  delta +0.09",
+      "Juwan Johnson            TE1    QUESTIONABLE->-            imp 0.2->None (None)  pts -0.07->+0.00  delta +0.07",
+      "Martin Emerson Jr.       CB1    -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Noah Fant                TE1    QUESTIONABLE->-            imp 0.2->None (None)  pts -0.07->+0.00  delta +0.07",
+      "Taliese Fuaga            RT     QUESTIONABLE->-            imp 0.2->None (None)  pts -0.07->+0.00  delta +0.07"
+    ],
+    "SF": [
+      "Brock Purdy              QB1    QUESTIONABLE->-            imp 1.5->None (None)  pts -0.53->+0.00  delta +0.53",
+      "C.J. West                IDL    IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16",
+      "Deebo Samuel Sr.         WR2    QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Dre Greenlaw             LB     -           ->QUESTIONABLE imp None->0.25 (madden)  pts +0.00->-0.09  delta -0.09",
+      "Upton Stout              CB1    -           ->QUESTIONABLE imp None->0.2 (pff)  pts +0.00->-0.07  delta -0.07"
+    ],
+    "NYG": [
+      "Cam Skattebo             RB1    QUESTIONABLE->OUT          imp 0.25->0.25 (madden)  pts -0.09->-0.25  delta -0.16",
+      "Deonte Banks             CB1    -           ->QUESTIONABLE imp None->0.25 (madden)  pts +0.00->-0.09  delta -0.09",
+      "Elijah Campbell          S      QUESTIONABLE->-            imp None->None (None)  pts -0.09->+0.00  delta +0.09",
+      "Jameis Winston           QB1    QUESTIONABLE->-            imp None->None (None)  pts -0.53->+0.00  delta +0.53",
+      "Korie Black              CB1    IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16",
+      "Tavierre Thomas          S      QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16"
+    ],
+    "LAC": [
+      "Akheem Mesidor           LB     QUESTIONABLE->-            imp 0.2->None (None)  pts -0.07->+0.00  delta +0.07",
+      "Brenen Thompson          WR2    QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Bud Dupree               LB     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Daiyan Henley            LB     QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Derius Davis             WR2    QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Justin Herbert           QB1    QUESTIONABLE->QUESTIONABLE imp 1.5->0.85 (manual)  pts -0.53->-0.30  delta +0.23",
+      "Keaton Mitchell          RB1    QUESTIONABLE->-            imp 0.2->None (None)  pts -0.07->+0.00  delta +0.07",
+      "Logan Taylor             OG     -           ->OUT          imp None->None (None)  pts +0.00->-0.25  delta -0.25",
+      "Travis Burke             RT     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09"
+    ],
+    "TB": [
+      "Antoine Winfield Jr.     S      QUESTIONABLE->OUT          imp 0.5->0.5 (madden)  pts -0.17->-0.50  delta -0.33",
+      "Jalen McMillan           WR2    IR          ->QUESTIONABLE imp None->None (None)  pts -0.25->-0.09  delta +0.16"
+    ],
+    "MIA": [
+      "Aaron Brewer             C      -           ->QUESTIONABLE imp None->0.5 (madden)  pts +0.00->-0.17  delta -0.17",
+      "Austin Jackson           RT     QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Bradley Pinion           DEPTH  QUESTIONABLE->OUT          imp None->None (None)  pts -0.07->-0.20  delta -0.13",
+      "Dante Trader Jr.         S      -           ->QUESTIONABLE imp None->0.2 (pff)  pts +0.00->-0.07  delta -0.07",
+      "Jared Wayne              WR2    QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Jaylin Simpson           S      -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Zayne Anderson           S      -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09"
+    ],
+    "PHI": [
+      "Drew Kendall             C      -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Markel Bell              RT     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Saquon Barkley           RB1    QUESTIONABLE->-            imp 0.5->None (None)  pts -0.17->+0.00  delta +0.17",
+      "Smael Mondon Jr.         LB     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09"
+    ],
+    "ARI": [
+      "Eku Leota                LB     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Max Melton               CB1    -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09"
+    ],
+    "CAR": [
+      "Darren Waller            TE1    QUESTIONABLE->-            imp 0.2->None (None)  pts -0.07->+0.00  delta +0.07",
+      "Feleipe Franks           TE1    -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Monroe Freeling          RT     -           ->QUESTIONABLE imp None->0.5 (manual)  pts +0.00->-0.17  delta -0.17",
+      "Rasheed Walker           RT     -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07",
+      "Tommy Tremble            TE1    QUESTIONABLE->-            imp None->None (None)  pts -0.09->+0.00  delta +0.09"
+    ],
+    "MIN": [
+      "Blake Cashman            LB     QUESTIONABLE->OUT          imp 0.25->0.25 (madden)  pts -0.09->-0.25  delta -0.16",
+      "Isaiah Rodgers           CB1    QUESTIONABLE->OUT          imp 0.25->0.25 (madden)  pts -0.09->-0.25  delta -0.16"
+    ],
+    "BUF": [
+      "James Cook III           RB1    QUESTIONABLE->-            imp 0.5->None (None)  pts -0.17->+0.00  delta +0.17"
+    ],
+    "NE": [
+      "Alijah Vera-Tucker       OG     -           ->QUESTIONABLE imp None->0.25 (madden)  pts +0.00->-0.09  delta -0.09",
+      "Carlton Davis III        CB1    QUESTIONABLE->OUT          imp 0.25->0.25 (madden)  pts -0.09->-0.25  delta -0.16",
+      "Charles Woods            CB1    -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Christian Barmore        IDL    QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Jared Wilson             C      -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Mack Hollins             WR2    QUESTIONABLE->-            imp None->None (None)  pts -0.09->+0.00  delta +0.09",
+      "Romeo Doubs              WR2    IR          ->QUESTIONABLE imp 0.25->0.25 (pff)  pts -0.25->-0.09  delta +0.16",
+      "Will Campbell            RT     -           ->QUESTIONABLE imp None->0.25 (madden)  pts +0.00->-0.09  delta -0.09"
+    ],
+    "HOU": [
+      "Jacob Hummel             LB     -           ->OUT          imp None->None (None)  pts +0.00->-0.25  delta -0.25",
+      "Jake Hansen              DEPTH  -           ->OUT          imp None->None (None)  pts +0.00->-0.20  delta -0.20",
+      "Jake Hummel              LB     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Kayshon Boutte           WR2    QUESTIONABLE->OUT          imp 0.2->0.2 (madden)  pts -0.07->-0.20  delta -0.13",
+      "Nikko Remigio            WR2    QUESTIONABLE->OUT          imp None->None (None)  pts -0.09->-0.25  delta -0.16",
+      "Tank Dell                WR2    -           ->QUESTIONABLE imp None->0.2 (madden)  pts +0.00->-0.07  delta -0.07"
+    ],
+    "PIT": [
+      "Brandin Echols           CB1    -           ->OUT          imp None->0.25 (pff)  pts +0.00->-0.25  delta -0.25",
+      "DK Metcalf               WR2    QUESTIONABLE->-            imp 0.25->None (None)  pts -0.09->+0.00  delta +0.09",
+      "Jack Sawyer              LB     -           ->OUT          imp None->None (None)  pts +0.00->-0.25  delta -0.25"
+    ],
+    "DAL": [
+      "KaVontae Turpin          WR2    -           ->OUT          imp None->0.2 (madden)  pts +0.00->-0.20  delta -0.20",
+      "LT Overton               IDL    -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09"
+    ],
+    "SEA": [
+      "Anthony Bradford         OG     -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09",
+      "Leonard Williams         IDL    -           ->QUESTIONABLE imp None->0.5 (madden)  pts +0.00->-0.17  delta -0.17",
+      "Rylie Mills              IDL    -           ->QUESTIONABLE imp None->None (None)  pts +0.00->-0.09  delta -0.09"
+    ]
+  },
+  "report_cards": {
+    "LAC QB Justin Herbert QUESTIONABLE (concussion; LP Wed, FP Thu, FP Fri)": {
+      "player": "Justin Herbert",
+      "position": "QB1",
+      "injury": "concussion",
+      "game_status": "QUESTIONABLE (club report Fri 12/4)",
+      "p_play": "~0.8 (two full practices; still needs independent neurologist clearance)",
+      "replacement": "DJ Uiagalelei (started W12)",
+      "replacement_quality": "no starter-grade Madden/PFF row; poor",
+      "desk_impact_auto": "standing W12 manual 1.5 (auto 0.26)",
+      "full_valuation": "full drop at desk QB cap 1.5 (true drop larger); P(miss) ~0.2 -> expected ~0.30, range 0.2-0.45; Moderate",
+      "manual": "0.85 (x Q 0.35 = 0.30)",
+      "effect": "LAC Herbert row -0.53 -> -0.30 (+0.23); LAC term -4.12 -> -4.64 overall because Logan Taylor, Derius Davis, Brenen Thompson, Daiyan Henley went OUT on the official report"
+    },
+    "CIN QB Joe Burrow QUESTIONABLE (ankle; LP Wed, FP Thu, LP Fri)": {
+      "player": "Joe Burrow",
+      "position": "QB1",
+      "injury": "ankle",
+      "game_status": "QUESTIONABLE (club report Fri 12/4; ESPN was Active at the 10:13 AM pull)",
+      "p_play": "~0.8-0.85 (Zac Taylor felt good about him playing)",
+      "replacement": "CIN backup QB (qb-depth lists Joe Flacco; stale Oct 6)",
+      "desk_impact_auto": "1.5 Madden at QB cap -> 0.53 at Q",
+      "full_valuation": "full drop at QB cap 1.5; P(miss) ~0.15-0.2 -> expected ~0.26, range 0.15-0.45; Moderate",
+      "manual": "0.75 (x Q 0.35 = 0.26)",
+      "effect": "CIN term -1.49 -> -1.82; B$ CIN@CLE 9.0 -> 8.73 (official CIN -9 -> -8.5)"
+    },
+    "ATL QB Michael Penix Jr. QUESTIONABLE (back; DNP Fri, MRI pending)": {
+      "player": "Michael Penix Jr.",
+      "position": "QB1",
+      "injury": "back",
+      "game_status": "QUESTIONABLE (new on report Friday)",
+      "p_play": "~0.55 (DNP Fri, MRI pending; status confirmed ~90 min before kick)",
+      "replacement": "Andy Dalton (Stefanski: Dalton, not Daniel Jones, starts if Penix sits)",
+      "replacement_quality": "veteran backup, age 38",
+      "desk_impact_auto": "0.2 (Madden-first vs stale listed backup Tua)",
+      "full_valuation": "full drop ~1.25-1.75, at desk QB cap 1.5; expected 0.5-0.7 given P(miss) above Q prior; desk 0.53 (range 0.35-0.9); Low-Moderate",
+      "manual": "1.5 (x Q 0.35 = 0.53)",
+      "effect": "ATL term -2.46 -> -3.54 (Penix -0.53 plus Deablo D, Bowman/Dotson OUT); B$ DET@ATL 10.44 -> 11.32 (official DET -10.5 -> -11.5). Street moved DET -5/-5.5 -> -6.5 on the same news."
+    },
+    "ARI QB Carson Beck OUT (back); Kedon Slovis starts": {
+      "replacement": "Kedon Slovis (ESPN/Cardinals site: will start)",
+      "desk_impact_auto": "retagged DEPTH by stale qb-depth (Brissett, now BAL)",
+      "full_valuation": "standing manual 0.45 kept (W12 Beck->Josh Johnson); Slovis has no Madden/PFF row, so no evidence to move it; Low confidence",
+      "manual": "0.45 (standing)",
+      "effect": "Doubtful -> Out at 1.0 both ways: no point change"
+    },
+    "SF QB Brock Purdy cleared (Shanahan: will start); Deebo Samuel OUT": {
+      "effect": "Purdy Q 1.5 (-0.53) dropped off; Samuel OUT -0.13; SF term -4.42 -> -4.03"
+    },
+    "NYG QB Jameis Winston cleared (FP Fri, no Friday status)": {
+      "effect": "Winston Q 1.5-scale row (-0.53) dropped off; Skattebo/T. Thomas OUT, Tracy D; NYG term -3.44 -> -3.08; B$ SF@NYG unchanged 6.5"
+    },
+    "HOU EDGE Danielle Hunter OUT (official; ESPN Doubtful)": {
+      "effect": "no point change (Doubtful already 1.0); Hummel/Hansen/Remigio/Boutte OUT add -0.6; HOU term -2.81 -> -3.62; B$ HOU@PIT PIT -2.5 -> -3"
+    },
+    "PIT DK Metcalf no designation; Pat Freiermuth Q (illness, FP Fri); Michael Pittman Jr. Q (foot, FP Fri)": {
+      "effect": "Metcalf Q row dropped (+0.09); Freiermuth/Pittman stay Q at auto (Pittman IR->Q flip already in 04a, official club Q confirms); Echols, Sawyer OUT (-0.5); PIT term -1.03 -> -1.44"
+    },
+    "BUF RB James Cook III cleared (illness, FP Fri)": {
+      "effect": "+0.17 BUF; BUF term -1.34 -> -1.16"
+    },
+    "PHI TE Dallas Goedert DOUBTFUL (ESPN; club report UNSPECIFIED)": {
+      "effect": "already Doubtful = 1.0 out at auto 0.25; no change. Barkley Q dropped (+0.17)"
+    },
+    "SEA (MNF) Kupp, Ernest Jones IV, DeMarcus Lawrence, Nwosu Q": {
+      "effect": "ESPN Q (Thursday LP) kept at auto; SEA on a Thu-Sat schedule, Saturday report pending. Leonard Williams Q added (-0.17). SEA term -2.24 -> -2.6. Jadarian Price IR->Q flip was already in 04a; left as ESPN has it (0.07 pts)."
+    },
+    "NO QB Tyler Shough OUT; Spencer Rattler starts": {
+      "effect": "already OUT at auto 1.0 since Wed; no change"
+    },
+    "NE QB Drake Maye OUT (fibula)": {
+      "effect": "already OUT at 1.5; no change. Barmore, C. Davis OUT; NE term -4.04 -> -4.44"
+    },
+    "TB S Antoine Winfield Jr. OUT (official)": {
+      "effect": "-0.33 TB (Q -> OUT at 0.5)"
+    }
+  },
+  "team_injury_terms_working_to_final": {
+    "DET": {
+      "working": -3.12,
+      "final": -3.32,
+      "delta": -0.2
+    },
+    "ATL": {
+      "working": -2.46,
+      "final": -3.54,
+      "delta": -1.08
+    },
+    "JAX": {
+      "working": -2.71,
+      "final": -2.82,
+      "delta": -0.11
+    },
+    "CHI": {
+      "working": -2.36,
+      "final": -2.33,
+      "delta": 0.03
+    },
+    "CIN": {
+      "working": -1.49,
+      "final": -1.82,
+      "delta": -0.33
+    },
+    "CLE": {
+      "working": -1.85,
+      "final": -1.91,
+      "delta": -0.06
+    },
+    "WSH": {
+      "working": -3.43,
+      "final": -3.97,
+      "delta": -0.54
+    },
+    "TEN": {
+      "working": -3.4,
+      "final": -3.89,
+      "delta": -0.49
+    },
+    "GB": {
+      "working": -2.28,
+      "final": -2.42,
+      "delta": -0.14
+    },
+    "NO": {
+      "working": -1.95,
+      "final": -1.72,
+      "delta": 0.23
+    },
+    "SF": {
+      "working": -4.42,
+      "final": -4.03,
+      "delta": 0.39
+    },
+    "NYG": {
+      "working": -3.44,
+      "final": -3.08,
+      "delta": 0.36
+    },
+    "LAC": {
+      "working": -4.12,
+      "final": -4.64,
+      "delta": -0.52
+    },
+    "TB": {
+      "working": -1.63,
+      "final": -1.79,
+      "delta": -0.16
+    },
+    "MIA": {
+      "working": -3.94,
+      "final": -4.79,
+      "delta": -0.85
+    },
+    "DEN": {
+      "working": -1.95,
+      "final": -1.95,
+      "delta": 0.0
+    },
+    "PHI": {
+      "working": -3.83,
+      "final": -3.92,
+      "delta": -0.09
+    },
+    "ARI": {
+      "working": -3.98,
+      "final": -4.16,
+      "delta": -0.18
+    },
+    "CAR": {
+      "working": -3.1,
+      "final": -3.28,
+      "delta": -0.18
+    },
+    "MIN": {
+      "working": -1.8,
+      "final": -2.12,
+      "delta": -0.32
+    },
+    "BUF": {
+      "working": -1.34,
+      "final": -1.16,
+      "delta": 0.18
+    },
+    "NE": {
+      "working": -4.04,
+      "final": -4.44,
+      "delta": -0.4
+    },
+    "HOU": {
+      "working": -2.81,
+      "final": -3.62,
+      "delta": -0.81
+    },
+    "PIT": {
+      "working": -1.03,
+      "final": -1.44,
+      "delta": -0.41
+    },
+    "DAL": {
+      "working": -1.7,
+      "final": -1.99,
+      "delta": -0.29
+    },
+    "SEA": {
+      "working": -2.24,
+      "final": -2.6,
+      "delta": -0.36
+    }
+  },
+  "b_lines_04a_to_04b": {
+    "DET@ATL": {
+      "raw_04a": 10.44,
+      "raw_04b": 11.32,
+      "official_04a": 10.5,
+      "official_04b": 11.5,
+      "shadow_04b": 8.69
+    },
+    "JAX@CHI": {
+      "raw_04a": 5.08,
+      "raw_04b": 4.94,
+      "official_04a": 5,
+      "official_04b": 5,
+      "shadow_04b": 0.86
+    },
+    "CIN@CLE": {
+      "raw_04a": 9,
+      "raw_04b": 8.73,
+      "official_04a": 9,
+      "official_04b": 8.5,
+      "shadow_04b": 6.19
+    },
+    "WSH@TEN": {
+      "raw_04a": 8.35,
+      "raw_04b": 8.3,
+      "official_04a": 8.5,
+      "official_04b": 8.5,
+      "shadow_04b": 7.06
+    },
+    "GB@NO": {
+      "raw_04a": 1.74,
+      "raw_04b": 1.37,
+      "official_04a": 1.5,
+      "official_04b": 1.5,
+      "shadow_04b": 1.94
+    },
+    "SF@NYG": {
+      "raw_04a": 6.54,
+      "raw_04b": 6.57,
+      "official_04a": 6.5,
+      "official_04b": 6.5,
+      "shadow_04b": 6.37
+    },
+    "LAC@TB": {
+      "raw_04a": -13.41,
+      "raw_04b": -13.77,
+      "official_04a": -13.5,
+      "official_04b": -14,
+      "shadow_04b": -10.39
+    },
+    "MIA@DEN": {
+      "raw_04a": -16.75,
+      "raw_04b": -17.6,
+      "official_04a": -17,
+      "official_04b": -17.5,
+      "shadow_04b": -18.19
+    },
+    "PHI@ARI": {
+      "raw_04a": 4.25,
+      "raw_04b": 4.34,
+      "official_04a": 4.5,
+      "official_04b": 4.5,
+      "shadow_04b": 2.44
+    },
+    "CAR@MIN": {
+      "raw_04a": -5.85,
+      "raw_04b": -5.71,
+      "official_04a": -6,
+      "official_04b": -5.5,
+      "shadow_04b": -6.36
+    },
+    "BUF@NE": {
+      "raw_04a": 5.36,
+      "raw_04b": 5.94,
+      "official_04a": 5.5,
+      "official_04b": 6,
+      "shadow_04b": 4.22
+    },
+    "HOU@PIT": {
+      "raw_04a": -2.44,
+      "raw_04b": -2.84,
+      "official_04a": -2.5,
+      "official_04b": -3,
+      "shadow_04b": -2.05
+    },
+    "DAL@SEA": {
+      "raw_04a": -6.89,
+      "raw_04b": -6.82,
+      "official_04a": -7,
+      "official_04b": -7,
+      "shadow_04b": -7.2
+    }
+  },
+  "manual_overrides_applied": [
+    "LAC Justin Herbert 1.5 -> 0.85 at Q (W13 FINAL)",
+    "CIN Joe Burrow auto 1.5 -> manual 0.75 at Q (W13 FINAL)",
+    "ATL Michael Penix Jr. auto 0.2 -> manual 1.5 at Q (W13 FINAL)",
+    "standing kept: ARI Beck 0.45, CAR Freeling 0.5 (now Q), CHI Gordon 0.45, BUF Benford 0.35, DAL Booker 0.35 / Ferguson 0.3, NE A.J. Brown 0.55, PIT Dunker 0"
+  ],
+  "official_overrides_applied": [
+    "DET Isiah Pacheco IR->QUESTIONABLE (official Fri)",
+    "TB Josh Hayes IR->OUT (official Fri)",
+    "TB Jalen McMillan IR->QUESTIONABLE (official Fri)",
+    "CHI Hayden Large IR->QUESTIONABLE (official Fri)",
+    "JAX Jakobi Meyers QUESTIONABLE->cleared (official Fri)",
+    "JAX Quintin Morris QUESTIONABLE->cleared (official Fri)",
+    "JAX Bhayshul Tuten QUESTIONABLE->OUT (official Fri)",
+    "JAX Patrick Mekari NEW QUESTIONABLE (official Fri)",
+    "JAX Caleb Ransaw IR->QUESTIONABLE (official Fri)",
+    "CLE Austin Barber QUESTIONABLE->cleared (official Fri)",
+    "CLE Mason Graham QUESTIONABLE->cleared (official Fri)",
+    "CLE Elgton Jenkins QUESTIONABLE->cleared (official Fri)",
+    "NYG Cam Skattebo QUESTIONABLE->OUT (official Fri)",
+    "NYG Tavierre Thomas QUESTIONABLE->OUT (official Fri)",
+    "NYG Tyrone Tracy Jr. IR->DOUBTFUL (official Fri)",
+    "NYG Korie Black IR->QUESTIONABLE (official Fri)",
+    "NYG Elijah Campbell QUESTIONABLE->cleared (official Fri)",
+    "NYG Jordan Stout QUESTIONABLE->cleared (official Fri)",
+    "NYG Jameis Winston QUESTIONABLE->cleared (official Fri)",
+    "GB Jonathan Ford IR->QUESTIONABLE (official Fri)",
+    "GB Chris McClellan QUESTIONABLE->cleared (official Fri)",
+    "GB Micah Parsons QUESTIONABLE->cleared (official Fri)",
+    "NE Romeo Doubs IR->QUESTIONABLE (official Fri)",
+    "PIT Gennings Dunker NEW QUESTIONABLE (official Fri)",
+    "HOU Kayshon Boutte QUESTIONABLE->OUT (official Fri)",
+    "HOU Jake Hansen NEW OUT (official Fri)",
+    "HOU Jake Hummel QUESTIONABLE->OUT (official Fri)",
+    "HOU Danielle Hunter DOUBTFUL->OUT (official Fri)",
+    "HOU Nikko Remigio QUESTIONABLE->OUT (official Fri)",
+    "HOU Tank Dell NEW QUESTIONABLE (official Fri)",
+    "TEN Fernando Carmona IR->QUESTIONABLE (official Fri)",
+    "TEN Jackson Slater IR->OUT (official Fri)"
+  ],
+  "overrides_note": "FINAL rules: stub-hold narrowed to bare 'inactive'; Friday-dated ESPN O/D/Q rows followed as-is; club Friday Game Status applied where ESPN differed (None = no status on club report -> cleared). Doubtful = 1.0 out. Season-long IR/PUP already in the number.",
+  "thursday_friday": "TNF KC@LAR FINAL (no ticket); not re-frozen.",
+  "locks": "data/postmortem/locks/2026-w13-sunday-freeze-summary.json"
+}
