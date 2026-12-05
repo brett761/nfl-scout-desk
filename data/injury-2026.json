@@ -1,15 +1,15 @@
 {
-  "pulled": "2026-12-04b",
-  "pulled_et": "2026-12-04 4:25 PM ET (America/New_York)",
-  "phase": "FINAL",
+  "pulled": "2026-12-05a",
+  "pulled_et": "2026-12-05 10:15 AM ET (America/New_York)",
+  "phase": "WORKING-SAT",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=12&year=2026",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=13&year=2026"
   ],
-  "note": "FINAL Friday Game Status 2026-12-04b (Week 13 Sunday/SNF/MNF card; prior seed 2026-12-04a WORKING-FRI). ESPN injuries API after the official ~4 PM ET Friday report; club injury reports (<club>.com/team/injury-report, curl ~4:20 PM ET) override ESPN where it differed. TNF KC@LAR FINAL (no protects). Byes BAL/IND/LV/NYJ. Gaps: nfl.com reg13 Game Status blank for Sunday clubs at pull except MIN; club Friday Game Status UNSPECIFIED at pull for ARI/PHI, SF, NO, DEN/MIA, WSH, CIN partial (3 posted: Burrow Q, Higgins Q, Knight Q); DAL/SEA (MNF) on a Thu-Sat schedule, Saturday report. ESPN Friday tags followed as-is for those. Finished clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
-  "espn_timestamp": "2026-12-04T21:20:31Z",
+  "note": "WORKING-SAT 2026-12-05a: Saturday AM ESPN refresh over Friday FINAL 2026-12-04b. PHI Goedert/Jones/Epps -> OUT, Bigsby IR->DOUBTFUL (official club Fri sheet; missed in 04b); SF Puni DOUBTFUL->QUESTIONABLE; DAL Camden Brown Q added. SEA/DAL official Saturday sheet not yet out (Sat column blank): rows held. TNF KC@LAR FINAL. No rumor moves; manuals preserved (Sills 0).",
+  "espn_timestamp": "2026-12-05T15:04:51Z",
   "teams": {
     "ARI": [
       {
@@ -513,7 +513,7 @@
         "name": "Dorian Strong",
         "pos": "DEPTH",
         "status": "NFI",
-        "note": "FINAL TNF. Neck \u2014 reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
+        "note": "FINAL TNF. Neck — reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872932",
         "on": true
       }
@@ -556,7 +556,7 @@
         "on": true,
         "impact": 0.5,
         "impact_source": "manual",
-        "valuation_note": "W6 FINAL valuation: third CAR tackle down (Moton OUT, Ekwonu OUT, Freeling DOUBTFUL) \u2014 unit interaction, depth tackles vs PHI front. Fills missing auto (no Madden/PFF row) plus cluster bump."
+        "valuation_note": "W6 FINAL valuation: third CAR tackle down (Moton OUT, Ekwonu OUT, Freeling DOUBTFUL) — unit interaction, depth tackles vs PHI front. Fills missing auto (no Madden/PFF row) plus cluster bump."
       },
       {
         "name": "Xavier Legette",
@@ -682,7 +682,7 @@
         "name": "Hayden Large",
         "pos": "TE1",
         "status": "QUESTIONABLE",
-        "note": "Hayden Large \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Large (abdomen) was a full participant in Wednesday's walkthrough practice.",
+        "note": "Hayden Large — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Large (abdomen) was a full participant in Wednesday's walkthrough practice.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -749,7 +749,7 @@
         "on": true,
         "impact": 0.25,
         "impact_source": "manual",
-        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone \u2014 fills missing auto at tier cap."
+        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone — fills missing auto at tier cap."
       },
       {
         "name": "Noah Sewell",
@@ -943,7 +943,7 @@
         "name": "Kendrick Green",
         "pos": "OG",
         "status": "IR",
-        "note": "ir Explicit impact 0 \u2014 depth IR; no pos_base fallthrough.",
+        "note": "ir Explicit impact 0 — depth IR; no pos_base fallthrough.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0,
@@ -1073,6 +1073,14 @@
         "note": "The Cowboys placed Davis (hip) on injured reserve Saturday, Adam Schefter of ESPN reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
+      },
+      {
+        "name": "Camden Brown",
+        "pos": "WR2",
+        "status": "QUESTIONABLE",
+        "note": "Brown (illness) listed questionable per ESPN Saturday; Cowboys official sheet DNP Fri, designation pending.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
       }
     ],
     "DEN": [
@@ -1150,7 +1158,7 @@
         "name": "Isiah Pacheco",
         "pos": "RB1",
         "status": "QUESTIONABLE",
-        "note": "Isiah Pacheco \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Pacheco (back) is listed as questionable for Sunday's game in Atlanta.",
+        "note": "Isiah Pacheco — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Pacheco (back) is listed as questionable for Sunday's game in Atlanta.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -1368,7 +1376,7 @@
         "name": "Jonathan Ford",
         "pos": "IDL",
         "status": "QUESTIONABLE",
-        "note": "Jonathan Ford \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. The Packers designated Ford (calf) to return from injured reserve Wednesday.",
+        "note": "Jonathan Ford — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. The Packers designated Ford (calf) to return from injured reserve Wednesday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1481,7 +1489,7 @@
         "name": "Kayshon Boutte",
         "pos": "WR2",
         "status": "OUT",
-        "note": "Kayshon Boutte \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Boutte (hip) remained sidelined at practice Thursday, Jonathan M. Alexander of the Houston Chronicle reports.",
+        "note": "Kayshon Boutte — official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Boutte (hip) remained sidelined at practice Thursday, Jonathan M. Alexander of the Houston Chronicle reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -1501,7 +1509,7 @@
         "name": "Nikko Remigio",
         "pos": "WR2",
         "status": "OUT",
-        "note": "Nikko Remigio \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Remigio (concussion) did not participate in Wednesday's practice.",
+        "note": "Nikko Remigio — official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Remigio (concussion) did not participate in Wednesday's practice.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1517,7 +1525,7 @@
         "name": "Jake Hummel",
         "pos": "LB",
         "status": "OUT",
-        "note": "Jake Hummel \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. questionable",
+        "note": "Jake Hummel — official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. questionable",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1525,7 +1533,7 @@
         "name": "Danielle Hunter",
         "pos": "EDGE1",
         "status": "OUT",
-        "note": "Danielle Hunter \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed DOUBTFUL at pull. Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports.",
+        "note": "Danielle Hunter — official Friday Game Status OUT (club injury report 12/4); ESPN showed DOUBTFUL at pull. Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.5,
@@ -1545,7 +1553,7 @@
         "name": "Jake Hansen",
         "pos": "DEPTH",
         "status": "OUT",
-        "note": "Jake Hansen \u2014 official Friday Game Status OUT (club injury report 12/4); not on ESPN list at pull.",
+        "note": "Jake Hansen — official Friday Game Status OUT (club injury report 12/4); not on ESPN list at pull.",
         "source": "official club injury report (NFL) 2026-12-04",
         "on": true
       },
@@ -1553,7 +1561,7 @@
         "name": "Tank Dell",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Tank Dell \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); not on ESPN list at pull.",
+        "note": "Tank Dell — official Friday Game Status QUESTIONABLE (club injury report 12/4); not on ESPN list at pull.",
         "source": "official club injury report (NFL) 2026-12-04",
         "on": true,
         "impact": 0.2,
@@ -1777,7 +1785,7 @@
         "name": "Bhayshul Tuten",
         "pos": "RB1",
         "status": "OUT",
-        "note": "Bhayshul Tuten \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports.",
+        "note": "Bhayshul Tuten — official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Tuten (ankle) wasn't spotted at Friday's practice, Ryan O'Halloran of The Florida Times-Union reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
@@ -1813,7 +1821,7 @@
         "name": "Caleb Ransaw",
         "pos": "S",
         "status": "QUESTIONABLE",
-        "note": "Caleb Ransaw \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. The Jaguars designated Ransaw (knee) to return from injured reserve Wednesday.",
+        "note": "Caleb Ransaw — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. The Jaguars designated Ransaw (knee) to return from injured reserve Wednesday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1831,7 +1839,7 @@
         "name": "Patrick Mekari",
         "pos": "OG",
         "status": "QUESTIONABLE",
-        "note": "Patrick Mekari \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); not on ESPN list at pull.",
+        "note": "Patrick Mekari — official Friday Game Status QUESTIONABLE (club injury report 12/4); not on ESPN list at pull.",
         "source": "official club injury report (NFL) 2026-12-04",
         "on": true
       },
@@ -2744,7 +2752,7 @@
         "name": "Romeo Doubs",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Romeo Doubs \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Coach Mike Vrabel said Friday that Doubs (shoulder) is questionable for Sunday's game against the Bills, Mark Daniels of MassLive.com reports.",
+        "note": "Romeo Doubs — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Coach Mike Vrabel said Friday that Doubs (shoulder) is questionable for Sunday's game against the Bills, Mark Daniels of MassLive.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
@@ -2936,7 +2944,7 @@
         "name": "Tyrone Tracy Jr.",
         "pos": "RB1",
         "status": "DOUBTFUL",
-        "note": "Tyrone Tracy Jr. \u2014 official Friday Game Status DOUBTFUL (club injury report 12/4); ESPN showed IR at pull. Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports.",
+        "note": "Tyrone Tracy Jr. — official Friday Game Status DOUBTFUL (club injury report 12/4); ESPN showed IR at pull. Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -2956,7 +2964,7 @@
         "name": "Cam Skattebo",
         "pos": "RB1",
         "status": "OUT",
-        "note": "Cam Skattebo \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN reports.",
+        "note": "Cam Skattebo — official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
@@ -2976,7 +2984,7 @@
         "name": "Korie Black",
         "pos": "CB1",
         "status": "QUESTIONABLE",
-        "note": "Korie Black \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Black (groin) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",
+        "note": "Korie Black — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Black (groin) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -2984,7 +2992,7 @@
         "name": "Tavierre Thomas",
         "pos": "S",
         "status": "OUT",
-        "note": "Tavierre Thomas \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Thomas (hamstring) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",
+        "note": "Tavierre Thomas — official Friday Game Status OUT (club injury report 12/4); ESPN showed QUESTIONABLE at pull. Thomas (hamstring) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3161,9 +3169,9 @@
       {
         "name": "Tank Bigsby",
         "pos": "RB1",
-        "status": "IR",
-        "note": "Bigsby (abdomen) was a limited participant in Thursday's practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "DOUBTFUL",
+        "note": "Bigsby (abdomen) officially DOUBTFUL for Sunday at Arizona (club Friday report, ESPN).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
         "impact": 0.2,
         "impact_source": "madden"
@@ -3181,9 +3189,9 @@
       {
         "name": "Dallas Goedert",
         "pos": "TE1",
-        "status": "DOUBTFUL",
-        "note": "Goedert (shoulder) wasn't on the field for Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Goedert (shoulder) officially OUT for Sunday at Arizona (club Friday report, ESPN).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
         "impact": 0.25,
         "impact_source": "madden"
@@ -3191,9 +3199,9 @@
       {
         "name": "Jonathan Jones",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Jones (ankle) didn't participate in Philadelphia's practice Wednesday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Jones (ankle) officially OUT for Sunday at Arizona (club Friday report, ESPN).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
         "injury": "Ankle"
       },
@@ -3210,9 +3218,9 @@
       {
         "name": "Marcus Epps",
         "pos": "S",
-        "status": "QUESTIONABLE",
-        "note": "Epps (foot) didn't participate in Philadelphia's practice Wednesday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Epps (foot) officially OUT for Sunday at Arizona (club Friday report, ESPN).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true
       },
       {
@@ -3386,7 +3394,7 @@
         "name": "Gennings Dunker",
         "pos": "OG",
         "status": "QUESTIONABLE",
-        "note": "Gennings Dunker \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); not on ESPN list at pull.",
+        "note": "Gennings Dunker — official Friday Game Status QUESTIONABLE (club injury report 12/4); not on ESPN list at pull.",
         "source": "official club injury report (NFL) 2026-12-04",
         "on": true,
         "impact": 0,
@@ -3685,9 +3693,9 @@
       {
         "name": "Dominick Puni",
         "pos": "OG",
-        "status": "DOUBTFUL",
-        "note": "Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "QUESTIONABLE",
+        "note": "Puni (knee) officially QUESTIONABLE for Sunday at the Giants (club Friday report, ESPN).",
+        "source": "https://www.49ers.com/team/injury-report",
         "on": true,
         "impact": 0.25,
         "impact_source": "madden"
@@ -3788,7 +3796,7 @@
         "name": "Jalen McMillan",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Jalen McMillan \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. McMillan (knee/calf) is listed as questionable for Sunday's game versus the Chargers.",
+        "note": "Jalen McMillan — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. McMillan (knee/calf) is listed as questionable for Sunday's game versus the Chargers.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3816,7 +3824,7 @@
         "name": "Josh Hayes",
         "pos": "CB1",
         "status": "OUT",
-        "note": "Josh Hayes \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed IR at pull. The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.",
+        "note": "Josh Hayes — official Friday Game Status OUT (club injury report 12/4); ESPN showed IR at pull. The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3908,7 +3916,7 @@
         "name": "Jackson Slater",
         "pos": "OG",
         "status": "OUT",
-        "note": "Jackson Slater \u2014 official Friday Game Status OUT (club injury report 12/4); ESPN showed IR at pull. The Titans designated Slater (foot) to return from injured reserve Wednesday, Terry McCormick of TitanInsider.com reports.",
+        "note": "Jackson Slater — official Friday Game Status OUT (club injury report 12/4); ESPN showed IR at pull. The Titans designated Slater (foot) to return from injured reserve Wednesday, Terry McCormick of TitanInsider.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3934,7 +3942,7 @@
         "name": "Fernando Carmona",
         "pos": "OG",
         "status": "QUESTIONABLE",
-        "note": "Fernando Carmona \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",
+        "note": "Fernando Carmona — official Friday Game Status QUESTIONABLE (club injury report 12/4); ESPN showed IR at pull. Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -4200,5 +4208,5 @@
       }
     ]
   },
-  "stamp": "2026-12-04b"
+  "stamp": "2026-12-05a"
 }
