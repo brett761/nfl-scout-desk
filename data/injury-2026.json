@@ -1,15 +1,17 @@
 {
-  "pulled": "2026-12-06a",
-  "pulled_et": "2026-12-06 10:10 AM ET (America/New_York)",
+  "pulled": "2026-12-06b",
+  "pulled_et": "2026-12-06 7:10 PM ET (America/New_York)",
   "phase": "WORKING-SUN",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=12&year=2026",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=13&year=2026"
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=13&year=2026",
+    "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
+    "https://www.steelers.com/news/steelers-inactives-for-week-13-vs-houston"
   ],
-  "note": "WORKING-SUN 2026-12-06a (Sunday AM ESPN refresh over 2026-12-05a; KC/LAR FINAL held verbatim; DAL@SEA MNF Monday) | prior: FINAL Friday Game Status 2026-12-04b (Week 13 Sunday/SNF/MNF card; prior seed 2026-12-04a WORKING-FRI). ESPN injuries API after the official ~4 PM ET Friday report; club injury reports (<club>.com/team/injury-report, curl ~4:20 PM ET) override ESPN where it differed. TNF KC@LAR FINAL (no protects). Byes BAL/IND/LV/NYJ. Gaps: nfl.com reg13 Game Status blank for Sunday clubs at pull except MIN; club Friday Game Status UNSPECIFIED at pull for ARI/PHI, SF, NO, DEN/MIA, WSH, CIN partial (3 posted: Burrow Q, Higgins Q, Knight Q); DAL/SEA (MNF) on a Thu-Sat schedule, Saturday report. ESPN Friday tags followed as-is for those. Finished clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
-  "espn_timestamp": "2026-12-06T15:10:01Z",
+  "note": "WORKING-SUN 2026-12-06b (Sunday ~7:15 PM ET pre-kick SNF inactives; prior seed 2026-12-06a WORKING-SUN). HOU@PIT SNF tonight 8:20 PM ET: applied official inactives / actives for HOU and PIT only; other clubs left at 2026-12-06a. HOU: Tank Dell Q->Active (cleared); Marvin Harrison Jr. Q->Active (cleared); Braden Smith added OUT (starting RT, official inactives, auto Madden 0.25); Boutte/Hansen/Hunter/Remigio OUT held; remaining IR/PUP held. Did not add depth-scratch inactives Wyatt Teller (backup G) or Blake Fisher (backup T) \u2014 no invented impacts. PIT: Pittman Q->Active (cleared); Freiermuth Q->Active (cleared); Dunker Q->Active (activated from IR Saturday, not on inactive list); Sawyer/Echols OUT held; remaining IR held. Did not add depth-scratch inactives (Wetjen, Allar 3rd QB, Heidenreich, Otomewo). Finished Week 13 Sunday clubs unchanged. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
+  "espn_timestamp": "2026-12-07T00:10:54Z",
   "teams": {
     "ARI": [
       {
@@ -1434,24 +1436,6 @@
     ],
     "HOU": [
       {
-        "name": "Tank Dell",
-        "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "Dell (shoulder) is expected to play Sunday night against the Steelers, Ian Rapoport of NFL Network reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Marvin Harrison Jr.",
-        "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "Harrison (hamstring) remains questionable for Sunday's game against the Steelers but is expected to play, Ian Rapoport of NFL Network reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "Jake Hummel",
         "pos": "LB",
         "status": "OUT",
@@ -1563,6 +1547,16 @@
         "source": "https://www.espn.com/nfl/injuries",
         "on": true,
         "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Braden Smith",
+        "pos": "RT",
+        "status": "OUT",
+        "note": "Smith is inactive for Sunday night at Pittsburgh (official Texans inactives, 2026-12-06 ~5:50 PM ET). Not on the Friday injury report; starting RT (Week 12 100% snaps, unofficial depth chart RT1). Auto Madden impact.",
+        "source": "https://www.houstontexans.com/news/texans-inactives-week-13-at-pittsburgh-steelers",
+        "on": true,
+        "impact": 0.25,
         "impact_source": "madden"
       }
     ],
@@ -3168,26 +3162,6 @@
     ],
     "PIT": [
       {
-        "name": "Michael Pittman Jr.",
-        "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "Pittman (foot) is expected to play in Sunday night's 8:20 pm ET game against the Texans, Ian Rapoport of NFL Network reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
-      },
-      {
-        "name": "Pat Freiermuth",
-        "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Freiermuth is expected to play Sunday night against the Texans, Ian Rapoport of NFL Network reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
         "name": "Jack Sawyer",
         "pos": "LB",
         "status": "OUT",
@@ -3224,16 +3198,6 @@
         "on": true,
         "impact": 0.2,
         "impact_source": "madden"
-      },
-      {
-        "name": "Gennings Dunker",
-        "pos": "OG",
-        "status": "QUESTIONABLE",
-        "note": "Gennings Dunker \u2014 official Friday Game Status QUESTIONABLE (club injury report 12/4); not on ESPN list at pull.",
-        "source": "official club injury report (NFL) 2026-12-04",
-        "on": true,
-        "impact": 0,
-        "impact_source": "manual"
       },
       {
         "name": "Mason McCormick",
@@ -3895,5 +3859,5 @@
       }
     ]
   },
-  "stamp": "2026-12-06a"
+  "stamp": "2026-12-06b"
 }
