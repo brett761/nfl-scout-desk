@@ -1,14 +1,14 @@
 {
   "season": 2026,
   "source_season": 2025,
-  "pulled": "2026-12-01",
+  "pulled": "2026-12-08",
   "source": "PFF+ Premium Stats CSV export (2025 REG), official download",
   "player_pool": 1994,
   "roster": {
-    "teams_as_of": "2026-12-01T10:49:10-05:00",
+    "teams_as_of": "2026-12-08T10:47:11-05:00",
     "map": "data/pff-roster-map-2026.json",
-    "moved": 293,
-    "dropped_no_2026_club": 113,
+    "moved": 291,
+    "dropped_no_2026_club": 119,
     "note": "2025 grades, counted for each player's current 2026 club (team_2025 shown on movers). Free agents, retired players and practice-squad players are left out; IR players stay in (debited through the injury sheet)."
   },
   "scoring": {
@@ -18,7 +18,7 @@
     "min_snaps": 200,
     "grade_per_point": 5.0,
     "cap": 1.5,
-    "league_grade": 70.98,
+    "league_grade": 70.92,
     "note": "Same 22 per club (11 OFF + 11 DEF by 2025 PFF grade, min snaps, on the 2026 roster). Surplus vs league mean of those 22. 5 grade \u2248 1 point, cap \u00b11.5. Does not rewrite the 2025 prior. Raw CSVs stay off the public desk."
   },
   "teams": {
@@ -172,14 +172,14 @@
           "snaps": 201
         }
       ],
-      "net": -0.92
+      "net": -0.9
     },
     "ATL": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 69.85,
-      "off_grade": 72.25,
+      "grade": 68.8,
+      "off_grade": 70.14,
       "def_grade": 67.45,
       "off": [
         {
@@ -207,13 +207,6 @@
           "snaps": 961
         },
         {
-          "name": "Daniel Jones",
-          "pos": "QB",
-          "grade": 71.7,
-          "snaps": 756,
-          "team_2025": "IND"
-        },
-        {
           "name": "Matthew Bergeron",
           "pos": "G",
           "grade": 70.8,
@@ -233,13 +226,6 @@
           "team_2025": "NE"
         },
         {
-          "name": "Tua Tagovailoa",
-          "pos": "QB",
-          "grade": 61.7,
-          "snaps": 776,
-          "team_2025": "MIA"
-        },
-        {
           "name": "Michael Penix Jr.",
           "pos": "QB",
           "grade": 59.3,
@@ -250,6 +236,20 @@
           "pos": "TE",
           "grade": 56.4,
           "snaps": 565
+        },
+        {
+          "name": "Jahan Dotson",
+          "pos": "WR",
+          "grade": 55.4,
+          "snaps": 599,
+          "team_2025": "PHI"
+        },
+        {
+          "name": "Olamide Zaccheaus",
+          "pos": "WR",
+          "grade": 54.8,
+          "snaps": 580,
+          "team_2025": "CHI"
         }
       ],
       "def": [
@@ -325,7 +325,7 @@
           "team_2025": "LAC"
         }
       ],
-      "net": -0.23
+      "net": -0.42
     },
     "BAL": {
       "n": 22,
@@ -477,7 +477,7 @@
           "snaps": 1029
         }
       ],
-      "net": 0.39
+      "net": 0.4
     },
     "BUF": {
       "n": 22,
@@ -626,7 +626,7 @@
           "team_2025": "ATL"
         }
       ],
-      "net": -0.33
+      "net": -0.32
     },
     "CAR": {
       "n": 22,
@@ -775,7 +775,7 @@
           "snaps": 244
         }
       ],
-      "net": -0.02
+      "net": -0.01
     },
     "CHI": {
       "n": 22,
@@ -925,7 +925,7 @@
           "snaps": 610
         }
       ],
-      "net": 0.29
+      "net": 0.31
     },
     "CIN": {
       "n": 22,
@@ -1073,7 +1073,7 @@
           "snaps": 498
         }
       ],
-      "net": -0.19
+      "net": -0.18
     },
     "CLE": {
       "n": 22,
@@ -1223,15 +1223,15 @@
           "snaps": 780
         }
       ],
-      "net": -0.94
+      "net": -0.93
     },
     "DAL": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 72.3,
+      "grade": 72.14,
       "off_grade": 74.85,
-      "def_grade": 69.74,
+      "def_grade": 69.42,
       "off": [
         {
           "name": "Dak Prescott",
@@ -1366,21 +1366,20 @@
           "snaps": 743
         },
         {
-          "name": "Von Miller",
-          "pos": "ED",
-          "grade": 64.5,
-          "snaps": 420,
-          "team_2025": "WSH"
+          "name": "Malik Hooker",
+          "pos": "S",
+          "grade": 61.0,
+          "snaps": 593
         }
       ],
-      "net": 0.26
+      "net": 0.24
     },
     "DEN": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 74.13,
-      "off_grade": 75.8,
+      "grade": 73.47,
+      "off_grade": 74.49,
       "def_grade": 72.45,
       "off": [
         {
@@ -1407,12 +1406,6 @@
           "pos": "T",
           "grade": 76.9,
           "snaps": 1129
-        },
-        {
-          "name": "J.K. Dobbins",
-          "pos": "HB",
-          "grade": 76.8,
-          "snaps": 341
         },
         {
           "name": "Courtland Sutton",
@@ -1449,6 +1442,12 @@
           "pos": "WR",
           "grade": 62.6,
           "snaps": 671
+        },
+        {
+          "name": "Ben Powers",
+          "pos": "G",
+          "grade": 62.4,
+          "snaps": 465
         }
       ],
       "def": [
@@ -1519,7 +1518,7 @@
           "snaps": 1089
         }
       ],
-      "net": 0.63
+      "net": 0.51
     },
     "DET": {
       "n": 22,
@@ -1669,7 +1668,7 @@
           "snaps": 446
         }
       ],
-      "net": 0.75
+      "net": 0.76
     },
     "GB": {
       "n": 22,
@@ -1818,7 +1817,7 @@
           "snaps": 724
         }
       ],
-      "net": 0.48
+      "net": 0.5
     },
     "HOU": {
       "n": 22,
@@ -1967,7 +1966,7 @@
           "team_2025": "TB"
         }
       ],
-      "net": 0.74
+      "net": 0.75
     },
     "IND": {
       "n": 21,
@@ -2111,14 +2110,14 @@
           "team_2025": "CIN"
         }
       ],
-      "net": -0.46
+      "net": -0.45
     },
     "JAX": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 73.7,
-      "off_grade": 73.62,
+      "grade": 74.24,
+      "off_grade": 74.69,
       "def_grade": 73.78,
       "off": [
         {
@@ -2144,6 +2143,13 @@
           "pos": "TE",
           "grade": 77.6,
           "snaps": 591
+        },
+        {
+          "name": "J.K. Dobbins",
+          "pos": "HB",
+          "grade": 76.8,
+          "snaps": 341,
+          "team_2025": "DEN"
         },
         {
           "name": "Chris Rodriguez Jr.",
@@ -2181,12 +2187,6 @@
           "pos": "WR",
           "grade": 65.5,
           "snaps": 740
-        },
-        {
-          "name": "Bhayshul Tuten",
-          "pos": "HB",
-          "grade": 65.0,
-          "snaps": 215
         }
       ],
       "def": [
@@ -2260,7 +2260,7 @@
           "team_2025": "ATL"
         }
       ],
-      "net": 0.54
+      "net": 0.66
     },
     "KC": {
       "n": 22,
@@ -2410,7 +2410,7 @@
           "snaps": 1021
         }
       ],
-      "net": 0.05
+      "net": 0.07
     },
     "LAC": {
       "n": 22,
@@ -2557,7 +2557,7 @@
           "snaps": 640
         }
       ],
-      "net": -0.04
+      "net": -0.03
     },
     "LAR": {
       "n": 22,
@@ -2857,7 +2857,7 @@
           "snaps": 607
         }
       ],
-      "net": -0.99
+      "net": -0.98
     },
     "MIA": {
       "n": 21,
@@ -3007,8 +3007,8 @@
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 71.05,
-      "off_grade": 72.14,
+      "grade": 70.75,
+      "off_grade": 71.54,
       "def_grade": 69.97,
       "off": [
         {
@@ -3057,13 +3057,6 @@
           "snaps": 400
         },
         {
-          "name": "Jauan Jennings",
-          "pos": "WR",
-          "grade": 68.3,
-          "snaps": 794,
-          "team_2025": "SF"
-        },
-        {
           "name": "Christian Darrisaw",
           "pos": "T",
           "grade": 65.8,
@@ -3080,6 +3073,12 @@
           "pos": "WR",
           "grade": 64.9,
           "snaps": 714
+        },
+        {
+          "name": "Will Fries",
+          "pos": "G",
+          "grade": 61.7,
+          "snaps": 989
         }
       ],
       "def": [
@@ -3153,7 +3152,7 @@
           "team_2025": "BAL"
         }
       ],
-      "net": 0.01
+      "net": -0.03
     },
     "NE": {
       "n": 22,
@@ -3304,7 +3303,7 @@
           "snaps": 949
         }
       ],
-      "net": 0.39
+      "net": 0.4
     },
     "NO": {
       "n": 22,
@@ -3453,15 +3452,15 @@
           "snaps": 695
         }
       ],
-      "net": -0.34
+      "net": -0.33
     },
     "NYG": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 67.61,
-      "off_grade": 70.82,
-      "def_grade": 64.41,
+      "grade": 67.35,
+      "off_grade": 69.62,
+      "def_grade": 65.07,
       "off": [
         {
           "name": "Andrew Thomas",
@@ -3486,12 +3485,6 @@
           "pos": "WR",
           "grade": 71.8,
           "snaps": 216
-        },
-        {
-          "name": "Devin Singletary",
-          "pos": "HB",
-          "grade": 71.1,
-          "snaps": 311
         },
         {
           "name": "Tyrone Tracy",
@@ -3530,6 +3523,12 @@
           "pos": "C",
           "grade": 60.8,
           "snaps": 788
+        },
+        {
+          "name": "Theo Johnson",
+          "pos": "TE",
+          "grade": 57.9,
+          "snaps": 872
         }
       ],
       "def": [
@@ -3566,6 +3565,13 @@
           "snaps": 494
         },
         {
+          "name": "Von Miller",
+          "pos": "ED",
+          "grade": 64.5,
+          "snaps": 420,
+          "team_2025": "WSH"
+        },
+        {
           "name": "Dru Phillips",
           "pos": "CB",
           "grade": 63.0,
@@ -3596,15 +3602,9 @@
           "grade": 57.6,
           "snaps": 295,
           "team_2025": "PIT"
-        },
-        {
-          "name": "Tyler Nubin",
-          "pos": "S",
-          "grade": 57.2,
-          "snaps": 811
         }
       ],
-      "net": -0.67
+      "net": -0.71
     },
     "NYJ": {
       "n": 22,
@@ -3759,7 +3759,7 @@
           "team_2025": "CIN"
         }
       ],
-      "net": -0.11
+      "net": -0.1
     },
     "PHI": {
       "n": 22,
@@ -3911,7 +3911,7 @@
           "team_2025": "SEA"
         }
       ],
-      "net": 0.0
+      "net": 0.01
     },
     "PIT": {
       "n": 22,
@@ -4061,7 +4061,7 @@
           "team_2025": "CHI"
         }
       ],
-      "net": 0.25
+      "net": 0.26
     },
     "SEA": {
       "n": 22,
@@ -4208,7 +4208,7 @@
           "snaps": 765
         }
       ],
-      "net": 1.18
+      "net": 1.19
     },
     "SF": {
       "n": 22,
@@ -4359,7 +4359,7 @@
           "snaps": 441
         }
       ],
-      "net": 0.52
+      "net": 0.54
     },
     "TB": {
       "n": 22,
@@ -4510,15 +4510,15 @@
           "team_2025": "MIA"
         }
       ],
-      "net": -0.38
+      "net": -0.37
     },
     "TEN": {
       "n": 22,
       "n_off": 11,
       "n_def": 11,
-      "grade": 66.67,
+      "grade": 66.66,
       "off_grade": 68.91,
-      "def_grade": 64.44,
+      "def_grade": 64.41,
       "off": [
         {
           "name": "Peter Skoronski",
@@ -4659,14 +4659,14 @@
           "team_2025": "NYJ"
         },
         {
-          "name": "Mohamoud Diabate",
-          "pos": "LB",
-          "grade": 59.9,
-          "snaps": 298,
-          "team_2025": "CLE"
+          "name": "Solomon Thomas",
+          "pos": "DI",
+          "grade": 59.6,
+          "snaps": 417,
+          "team_2025": "DAL"
         }
       ],
-      "net": -0.86
+      "net": -0.85
     },
     "WSH": {
       "n": 22,
@@ -4820,7 +4820,7 @@
           "snaps": 511
         }
       ],
-      "net": -0.03
+      "net": -0.02
     }
   },
   "missing": [
