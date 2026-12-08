@@ -2,6 +2,44 @@
 
 Beliefs about each input. Updated every Tuesday postmortem.
 
+## 2026-W13 (complete — MNF settled) — 2026-12-08
+
+**Headline:** Model MAE **10.62** (n=14, all locked; official rounded 10.68) vs market MAE **9.21**. Lost to the close by 1.41 and won **4/14** head-to-head. Model ATS at close 6-8-0. Signed bias in the home frame -6.46 (market -6.86); home teams 10–4. Fav-frame overprojection **+2.88** (market -1.36).
+- Best: HOU@PIT **0.04** (SNF; gap +5.5 confirmed), SF@NYG 3.27, DET@ATL 3.32, PHI@ARI 5.02, LAC@TB 5.77 (right side, too big).
+- Worst: CIN@CLE **25.73** (CIN −8.5 lost outright 10–27), JAX@CHI 22.94 (gap 7.9 falsified; JAX 4 TO), DAL@SEA 18.55 (MNF; SEA won by 26, DAL 3 TO; beat the close), WSH@TEN 15.30 (WSH −8.5 lost outright), MIA@DEN 13.40 (DEN won by 31; beat the close).
+- **All 14 games locked** (TNF, Sunday 11, SNF, MNF). But six Sunday locks (7:49 AM, injuries 12-05a) differ from the 10:59 AM pre-kick line-history snapshot; official changed for PHI@ARI (4→4.5) and SF@NYG (6.5→7.5). Graded on the lock files. Sensitivity: 10.62 vs 10.623.
+- **Ninth blind test:** old standing shrink won blind (9.917 vs 10.62), first time in five weeks. Fit-best grid 1.0/0 (10.211) and whole-model 0.6× (10.087) also beat live; 0.6× second straight blind win.
+- **Injury layer:** 8/14 (10.62 with vs 10.61 without); neither rule fired. Pool W2–W13 86/174.
+- **QB-absence terms:** NE Maye OUT (DeVito) hurt 3.28 in BUF@NE; LAC Herbert Q (played) hurt 2.85 in LAC@TB. Follows BAL/PHI 4/4 in W11–W12.
+- **HFA:** home 10–4, W2–W13 home margin +0.78 (n=168); back to Insufficient.
+- **Shadow (post-window):** W13 9.5 vs official 10.68; W5–W13 9.61 vs 10.1 (ATS 56-60-13 vs 63-62-4). KEEP TESTING.
+- **Tickets:** DET −5 W (CLV +1.5), WSH −3.5 L (CLV 0); advised ledger only, placement unconfirmed.
+- **No numeric weight edits.**
+
+### Belief deltas
+| Feature | Prior (W12) | Now | Label |
+|---|---|---|---|
+| Team-rating shrink (standing pick) | Fourth blind loss; net +2.5 against | Won W13 blind; net +1.8 against | Insufficient evidence |
+| Spread compression (fit-best 0.6×) | Won W12 blind | Second straight blind win | Emerging signal (up) |
+| pff_ytd | W12 prefers 0; 5–3 for dropping | W13 prefers 0; 6–3 | Emerging signal (decrease) |
+| Extreme \|gap\|≥8 | 3/18 | No W13 game; 3/18 | **Strong signal** |
+| Mid-gap (3–8) | 37/76 | 37/81 | Insufficient evidence |
+| QB-absence term with experienced backup | BAL, PHI 4/4 hurt | + NE (DeVito), LAC (Herbert Q played) | Emerging signal |
+| Injury layer | 8/15; pool 78/160 | 8/14; pool 86/174 | Emerging signal (Sandmoney 0.5×) |
+| Stacked injury clusters | 21/46 | 23/50 | Emerging signal |
+| HFA 2.0 | Emerging (+0.28, n=154) | +0.78, n=168 | Insufficient evidence (down) |
+| Q = 0.35 | 65% (W6–W12) | W13 75%; W6–W13 67% | Emerging signal (lean over-priced) |
+| Doubtful = 1.0 | 32/32 | 35/35 | Emerging signal |
+| DVOA blend shadow | KEEP TESTING | W13 9.5 vs 10.68; W5–W13 9.61 vs 10.1 | KEEP TESTING |
+| Lock snapshot | DEN@PIT unfrozen | All locked; 6 Sunday locks older than 10:59 AM snapshot | Strong (process) |
+| Numeric weights / baselines | No edits | **No edits** | Strong (process) |
+
+### What would change minds
+- **Spread compression / pff_ytd 0:** Emerging now (two straight blind wins for 0.6×). Needs the 2021–25 backtest before any Brett decision.
+- **QB-absence decay:** confirm if a replay of QB-out games with ≥2 backup starts shows a decayed term beats live by ≥0.3/game.
+- **HFA:** the first half of the W11 rule (home margin below +1.0 at n≥150) still holds (+0.78 at n=168), but the W13 home 10–4 week and the blind W13 preference for 2.0 cut the priority back to Insufficient; the backtest is still the other half.
+- **Injury 0.5×:** unchanged (neither rule fired in W12 or W13).
+
 ## 2026-W12 (complete — MNF settled) — 2026-12-01
 
 **Headline:** Model MAE **8.36** (n=16; official rounded 8.34) vs market MAE **8.25**. Lost to the close by 0.11 and won **8/16** head-to-head; on the 15 locked games 7.58 vs 7.03. Model ATS at close 11-4-1. Signed bias in the home frame +3.81 (market +1.50); home teams 8–8. Fav-frame overprojection **+1.81** (locked 15 +3.26 vs market -0.43).
