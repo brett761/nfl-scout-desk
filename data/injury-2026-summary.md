@@ -62,3 +62,10 @@ Pulled 2026-12-09 10:13 AM ET (America/New_York). Stamp `injury_pulled=2026-12-0
 - ESPN API timestamp 2026-12-09T15:12:27Z.
 
 Sources: ESPN injuries API; Week 13/14 scoreboard.
+
+## 2026-12-09b FINAL (Week 14 TNF MIN@NE)
+
+- Official Wed Game Status (vikings.com + patriots.com reg-14 tables + nfl.com Week 14 report), pulled ~4:25 PM ET. NE club table shows Douglas/DeVito UNSPECIFIED; nfl.com article lists only Maye for NE.
+- MIN: Van Ginkel EDGE OUT (manual 0.35), Isaiah Rodgers CB OUT (auto 0.25), Myles Price WR OUT (manual 0.05); Cashman LB Q, FP Wed (manual 0.15). Addison, Darrisaw, Demmings, Huber, Van Noy no status. Term -2.13 to -2.06.
+- NE: Drake Maye QB OUT (auto 1.5, DeVito starts); C. Davis III, Barmore, Elliss, Douglas no game status (off). Term -3.77 to -3.45.
+- Net 0.25 toward NE also switched off the MIN trap flag (schedNet 0.5 -> 0.25), so B$ raw stays NE +1.70 (official NE +1.5) vs consensus NE +4.5 / 39.5 (BetRivers, MGM +5). Shadow DVOA blend NE +0.48. B$ total 41.4. Valuation data/injury-valuation/weeks/2026-W14-min-ne.json. MIN/NE rows TNF-protected. Other clubs on 2026-12-09a WORKING-WED ESPN tags.
