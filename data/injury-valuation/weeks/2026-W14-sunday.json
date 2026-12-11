@@ -1,0 +1,408 @@
+{
+ "week": 14,
+ "season": 2026,
+ "window": "Sunday 1:00 / 4:05 / 4:25 ET; SNF BUF@GB; MNF PIT@JAX (no Sunday international game). TNF MIN@NE FINAL (MIN 10-9).",
+ "phase": "FINAL",
+ "injury_pulled": "2026-12-11b",
+ "pulled_et": "2026-12-11 4:32 PM ET (America/New_York)",
+ "espn_timestamp": "2026-12-11T21:26:27Z",
+ "method": "skill nfl-injury-spread-valuation: base position value x quality x role, replacement drop-off, status probability (Out/Doubtful 1.0, Q 0.35 shaded by practice via manual impact), unit interactions; desk auto Madden-first prior compared with full valuation. Official nfl.com Friday Game Status applied over ESPN where it differed; no rumor moves.",
+ "sources": {
+  "espn": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries (timestamp 2026-12-11T21:26:27Z)",
+  "nfl_com": "https://www.nfl.com/injuries/league/2026/reg14 (Friday Game Status posted at ~4:26 PM ET for every Sunday club except CIN, LAC, SEA, SF; PIT/JAX MNF Saturday report)",
+  "club_reports": "bengals.com / chargers.com / seahawks.com / 49ers.com /team/injury-report via curl ~4:28 PM ET: Fri column + Game Status UNSPECIFIED (not posted) at pull; raw /workspace/nfl-w14-fri/"
+ },
+ "source_gaps": [
+  "CIN Friday Game Status not posted at pull (club page shows Fri practice: Burrow FP, Higgins FP)",
+  "LAC, SEA, SF (and LV opponent table on chargers.com) Friday Game Status UNSPECIFIED at pull; LAR/LV posted on nfl.com",
+  "PIT/JAX (MNF) on Thu-Sat schedule; Saturday report",
+  "ESPN tags followed as-is for unposted clubs"
+ ],
+ "report_cards": {
+  "HOU OT Aireontae Ersery OUT + RT Trent Brown OUT": {
+   "player": "Aireontae Ersery / Trent Brown",
+   "position": "LT / RT",
+   "injury": "groin (Grade 2) / dislocated finger (surgery)",
+   "game_status": "OUT / OUT (nfl.com reg14 Fri; ESPN had both Doubtful)",
+   "p_play": "0 / 0",
+   "replacement": "HOU backup tackles on both edges",
+   "replacement_quality": "depth-grade, no starter Madden/PFF rows",
+   "desk_impact_auto": "Ersery None (pos base 0.25) + Brown 0.2 = 0.45",
+   "full_valuation": "two-bookend unit hit vs WSH front (Omenihu OUT softens) ~0.5-1.0; midpoint 0.70",
+   "manual": "Ersery 0.5 (HOU total 0.70; +0.25 vs auto)",
+   "line_effect": "HOU@WSH raw 4.15 -> 3.94 (official stays WSH +4 = HOU -4)",
+   "confidence": "Moderate"
+  },
+  "MIA QB Malik Willis QUESTIONABLE": {
+   "player": "Malik Willis",
+   "position": "QB1",
+   "injury": "groin",
+   "game_status": "QUESTIONABLE (nfl.com reg14 Fri, LP); ESPN still tags IR",
+   "p_play": "~0.55",
+   "replacement": "Kyle McCord (started W13, 15/25 in 41-10 loss at DEN)",
+   "replacement_quality": "rookie-grade",
+   "desk_impact_auto": "pos base 1.5 x Q 0.35 = 0.53 (11a had IR 1.5 full)",
+   "full_valuation": "drop 1.5-2.5, P(miss) ~0.45 -> expected 0.7-1.1; held at desk QB cap 1.5 (=0.53) per convention",
+   "manual": "1.5 (same number as auto; documented)",
+   "line_effect": "MIA term improves ~0.97 vs 11a (IR->Q); CHI@MIA official 16.5 -> 16",
+   "confidence": "Low-Moderate"
+  },
+  "LV TE Brock Bowers QUESTIONABLE": {
+   "player": "Brock Bowers",
+   "position": "TE1",
+   "injury": "ankle",
+   "game_status": "QUESTIONABLE (LP all week); Kubiak expects him to play",
+   "p_play": "~0.85",
+   "replacement": "LV TE2",
+   "desk_impact_auto": "0.5 x Q 0.35 = 0.18",
+   "full_valuation": "full drop ~0.5, P(miss) ~0.15 -> ~0.08 (0.05-0.2)",
+   "manual": "0.25 (=0.09)",
+   "line_effect": "LAC@LV raw -7.31 -> -7.45 (official LV -7.5 unchanged)",
+   "confidence": "Moderate"
+  },
+  "NO QB Tyler Shough OUT": {
+   "player": "Tyler Shough",
+   "position": "QB1",
+   "game_status": "OUT (since 12/7; nfl.com reg14 Fri OUT)",
+   "replacement": "Spencer Rattler (started W13, 12/24 vs GB)",
+   "desk_impact_auto": "0.75 madden",
+   "full_valuation": "Shough->Rattler ~0.5-1.0; market has priced it all week (CAR -2.5 open -> -5.5)",
+   "manual": "none (auto 0.75 held)",
+   "confidence": "Moderate"
+  },
+  "CIN QB Joe Burrow cleared": {
+   "player": "Joe Burrow",
+   "game_status": "no status expected (FP Thu/Fri; Taylor: good to go; ESPN Active). Club/nfl.com CIN game status not posted at pull",
+   "manual": "none (off the sheet)",
+   "line_effect": "none vs 11a (already cleared)",
+   "confidence": "Moderate-High"
+  },
+  "PHI CB room: Woolen/J. Jones/Ringo OUT, K. Moore Q, Mitchell cleared; Goedert OUT, Trotter OUT": {
+   "desk_impact_auto": "CB 0.2+0.25+0.25 + Moore 0.07 = 0.77; Goedert 0.25; Trotter 0.25",
+   "full_valuation": "one outside starter + two depth CBs out, slot Q; Mitchell back offsets; cluster ~0.6-1.0 -> auto inside range",
+   "manual": "none (auto held)",
+   "line_effect": "IND@PHI raw -4.09 -> -4.04 (official PHI -4)",
+   "confidence": "Moderate"
+  },
+  "SF WR Mike Evans Q / LAR EDGE Myles Garrett Q / DET RB Gibbs Q / GB RB Jacobs Q + interior OL Q x3": {
+   "full_valuation": "auto Q weights inside range for each (Evans back at practice Fri; Garrett 'good chance' per McVay; Gibbs LP; GB OL cluster all Q at 0.35 ~0.25 total)",
+   "manual": "none",
+   "confidence": "Low-Moderate (SF/LAR/LAC/SEA/CIN Friday Game Status not posted at pull; ESPN tags used)"
+  },
+  "BAL EDGE Trey Hendrickson OUT, BUF EDGE Greg Rousseau OUT, TB S Antoine Winfield Jr. OUT": {
+   "desk_impact_auto": "0.5 / 0.25 / 0.5 madden at OUT",
+   "full_valuation": "in range; no scheme or matchup bump with a clear mechanism",
+   "manual": "none",
+   "line_effect": "TB@BAL official 4.5 -> 4 (TB -4); BUF@GB 4 -> 3.5 (BUF -3.5)",
+   "confidence": "Moderate"
+  }
+ },
+ "team_injury_terms_working_to_final": {
+  "ATL": {
+   "working": -4.16,
+   "final": -4.14,
+   "delta": 0.02
+  },
+  "CLE": {
+   "working": -2.3,
+   "final": -1.79,
+   "delta": 0.51
+  },
+  "TEN": {
+   "working": -3.35,
+   "final": -3.59,
+   "delta": -0.24
+  },
+  "DET": {
+   "working": -3.71,
+   "final": -4.17,
+   "delta": -0.46
+  },
+  "CHI": {
+   "working": -2.49,
+   "final": -2.33,
+   "delta": 0.16
+  },
+  "MIA": {
+   "working": -4.74,
+   "final": -4.18,
+   "delta": 0.56
+  },
+  "DEN": {
+   "working": -1.75,
+   "final": -1.75,
+   "delta": 0.0
+  },
+  "NYJ": {
+   "working": -1.97,
+   "final": -1.94,
+   "delta": 0.03
+  },
+  "IND": {
+   "working": -2.08,
+   "final": -2.31,
+   "delta": -0.23
+  },
+  "PHI": {
+   "working": -4.01,
+   "final": -4.29,
+   "delta": -0.28
+  },
+  "HOU": {
+   "working": -3.3,
+   "final": -3.57,
+   "delta": -0.27
+  },
+  "WSH": {
+   "working": -3.48,
+   "final": -3.54,
+   "delta": -0.06
+  },
+  "NO": {
+   "working": -1.88,
+   "final": -2.24,
+   "delta": -0.36
+  },
+  "CAR": {
+   "working": -3.39,
+   "final": -3.33,
+   "delta": 0.06
+  },
+  "TB": {
+   "working": -1.2,
+   "final": -1.79,
+   "delta": -0.59
+  },
+  "BAL": {
+   "working": -5.06,
+   "final": -5.15,
+   "delta": -0.09
+  },
+  "LAC": {
+   "working": -3.57,
+   "final": -3.73,
+   "delta": -0.16
+  },
+  "LV": {
+   "working": -1.22,
+   "final": -1.24,
+   "delta": -0.02
+  },
+  "KC": {
+   "working": -1.93,
+   "final": -2,
+   "delta": -0.07
+  },
+  "CIN": {
+   "working": -1.4,
+   "final": -1.4,
+   "delta": 0.0
+  },
+  "LAR": {
+   "working": -4.05,
+   "final": -4.12,
+   "delta": -0.07
+  },
+  "SF": {
+   "working": -3.53,
+   "final": -3.69,
+   "delta": -0.16
+  },
+  "NYG": {
+   "working": -2.76,
+   "final": -2.2,
+   "delta": 0.56
+  },
+  "SEA": {
+   "working": -2.1,
+   "final": -2.37,
+   "delta": -0.27
+  },
+  "BUF": {
+   "working": -1.04,
+   "final": -1.2,
+   "delta": -0.16
+  },
+  "GB": {
+   "working": -2.82,
+   "final": -2.28,
+   "delta": 0.54
+  },
+  "PIT": {
+   "working": -1.46,
+   "final": -1.46,
+   "delta": 0.0
+  },
+  "JAX": {
+   "working": -2.28,
+   "final": -2.37,
+   "delta": -0.09
+  }
+ },
+ "b_lines_11a_to_11b": {
+  "ATL@CLE": {
+   "raw_11a": -8.3,
+   "raw_11b": -8.79,
+   "official_11a": -8.5,
+   "official_11b": -9,
+   "shadow_11b": -7.17
+  },
+  "TEN@DET": {
+   "raw_11a": -18.85,
+   "raw_11b": -18.63,
+   "official_11a": -19,
+   "official_11b": -18.5,
+   "shadow_11b": -17.67
+  },
+  "CHI@MIA": {
+   "raw_11a": 16.63,
+   "raw_11b": 16.23,
+   "official_11a": 16.5,
+   "official_11b": 16,
+   "shadow_11b": 15.92
+  },
+  "DEN@NYJ": {
+   "raw_11a": 3.24,
+   "raw_11b": 3.21,
+   "official_11a": 3,
+   "official_11b": 3,
+   "shadow_11b": 4.48
+  },
+  "IND@PHI": {
+   "raw_11a": -4.09,
+   "raw_11b": -4.04,
+   "official_11a": -4,
+   "official_11b": -4,
+   "shadow_11b": -2.5
+  },
+  "HOU@WSH": {
+   "raw_11a": 4.15,
+   "raw_11b": 3.94,
+   "official_11a": 4,
+   "official_11b": 4,
+   "shadow_11b": 3.57
+  },
+  "NO@CAR": {
+   "raw_11a": -6.71,
+   "raw_11b": -7.13,
+   "official_11a": -6.5,
+   "official_11b": -7,
+   "shadow_11b": -4.63
+  },
+  "TB@BAL": {
+   "raw_11a": 4.3,
+   "raw_11b": 3.8,
+   "official_11a": 4.5,
+   "official_11b": 4,
+   "shadow_11b": 0.83
+  },
+  "LAC@LV": {
+   "raw_11a": -7.31,
+   "raw_11b": -7.45,
+   "official_11a": -7.5,
+   "official_11b": -7.5,
+   "shadow_11b": -3.55
+  },
+  "KC@CIN": {
+   "raw_11a": -0.26,
+   "raw_11b": -0.33,
+   "official_11a": -0.5,
+   "official_11b": -0.5,
+   "shadow_11b": 0.4
+  },
+  "LAR@SF": {
+   "raw_11a": -3.85,
+   "raw_11b": -3.76,
+   "official_11a": -4,
+   "official_11b": -4,
+   "shadow_11b": -2.23
+  },
+  "NYG@SEA": {
+   "raw_11a": -11.78,
+   "raw_11b": -10.95,
+   "official_11a": -12,
+   "official_11b": -11,
+   "shadow_11b": -11.52
+  },
+  "BUF@GB": {
+   "raw_11a": 3.97,
+   "raw_11b": 3.27,
+   "official_11a": 4,
+   "official_11b": 3.5,
+   "shadow_11b": 1.98
+  },
+  "PIT@JAX": {
+   "raw_11a": -5.47,
+   "raw_11b": -5.38,
+   "official_11a": -5.5,
+   "official_11b": -5.5,
+   "shadow_11b": -5.99
+  }
+ },
+ "manual_overrides_applied": [
+  "HOU Aireontae Ersery None -> 0.5 at OUT (W14 FINAL)",
+  "LV Brock Bowers 0.5 -> 0.25 at Q (W14 FINAL)",
+  "MIA Malik Willis None -> 1.5 at Q (W14 FINAL; same points as auto pos base, documented)",
+  "standing: ATL Michael Penix Jr. 1.5 (IR), CHI Dayo Odeyingbo 0.25"
+ ],
+ "official_overrides_applied": [
+  "KC L'Jarius Sneed IR->OUT (official Fri)",
+  "HOU Kayshon Boutte QUESTIONABLE->OUT (official Fri)",
+  "HOU Trent Brown DOUBTFUL->OUT (official Fri)",
+  "HOU Aireontae Ersery DOUBTFUL->OUT (official Fri)",
+  "HOU Jake Hansen QUESTIONABLE->OUT (official Fri)",
+  "WSH Frankie Luvu QUESTIONABLE->cleared (official Fri)",
+  "WSH Amik Robertson QUESTIONABLE->cleared (official Fri)",
+  "NYJ Anez Cooper IR->QUESTIONABLE (official Fri)",
+  "NYJ Blake Freeland QUESTIONABLE->OUT (official Fri)",
+  "NYJ Marcelino McCrary-Ball NEW QUESTIONABLE (official Fri)",
+  "NYJ Harrison Phillips QUESTIONABLE->cleared (official Fri)",
+  "BAL Olaivavega Ioane NEW QUESTIONABLE (official Fri)",
+  "BAL Bilhal Kone IR->QUESTIONABLE (official Fri)",
+  "BAL Tyler Loop IR->QUESTIONABLE (official Fri)",
+  "IND Micheal Clemons IR->QUESTIONABLE (official Fri)",
+  "PHI Tank Bigsby IR->QUESTIONABLE (official Fri)",
+  "PHI Jihaad Campbell QUESTIONABLE->cleared (official Fri)",
+  "PHI Landon Dickerson QUESTIONABLE->cleared (official Fri)",
+  "PHI Marcus Epps QUESTIONABLE->cleared (official Fri)",
+  "PHI Jonathan Jones QUESTIONABLE->OUT (official Fri)",
+  "PHI Drew Kendall QUESTIONABLE->cleared (official Fri)",
+  "PHI Quinyon Mitchell QUESTIONABLE->cleared (official Fri)",
+  "PHI Kelee Ringo QUESTIONABLE->OUT (official Fri)",
+  "PHI Jeremiah Trotter Jr. QUESTIONABLE->OUT (official Fri)",
+  "PHI Riq Woolen QUESTIONABLE->OUT (official Fri)",
+  "PHI Byron Young QUESTIONABLE->cleared (official Fri)",
+  "ATL Samson Ebukam IR->QUESTIONABLE (official Fri)",
+  "NO CJ Donaldson IR->OUT (official Fri)",
+  "CAR Ikem Ekwonu OUT->QUESTIONABLE (official Fri)",
+  "CHI Josh Blackwell IR->OUT (official Fri)",
+  "CHI Hayden Large IR->QUESTIONABLE (official Fri)",
+  "MIA Trey Moore IR->DOUBTFUL (official Fri)",
+  "MIA Jared Wayne QUESTIONABLE->OUT (official Fri)",
+  "MIA Malik Willis IR->QUESTIONABLE (official Fri)",
+  "TEN Cor'Dale Flott QUESTIONABLE->cleared (official Fri)",
+  "TEN Jackson Slater IR->QUESTIONABLE (official Fri)",
+  "DET Joe Bachie QUESTIONABLE->OUT (official Fri)",
+  "DET Tyler Lacy QUESTIONABLE->OUT (official Fri)",
+  "DET Seth McLaughlin NEW QUESTIONABLE (official Fri)",
+  "DET Isiah Pacheco IR->QUESTIONABLE (official Fri)",
+  "LV Maxx Crosby QUESTIONABLE->cleared (official Fri)",
+  "LV Darrell Luter Jr. QUESTIONABLE->OUT (official Fri)",
+  "LV JJ Pegues QUESTIONABLE->OUT (official Fri)",
+  "NYG Korie Black IR->QUESTIONABLE (official Fri)",
+  "NYG Abdul Carter QUESTIONABLE->cleared (official Fri)",
+  "NYG Jermaine Eluemunor QUESTIONABLE->cleared (official Fri)",
+  "NYG Malik Nabers QUESTIONABLE->cleared (official Fri)",
+  "NYG Tyler Nubin QUESTIONABLE->cleared (official Fri)",
+  "NYG Cam Skattebo QUESTIONABLE->cleared (official Fri)",
+  "NYG Tyrone Tracy Jr. IR->QUESTIONABLE (official Fri)",
+  "LAR Omar Speights QUESTIONABLE->OUT (official Fri)",
+  "LAR Kyren Williams QUESTIONABLE->cleared (official Fri)",
+  "GB Jonathan Ford NEW QUESTIONABLE (official Fri)",
+  "GB Jacob Monk IR->QUESTIONABLE (official Fri)",
+  "GB Collin Oliver IR->OUT (official Fri)"
+ ],
+ "overrides_note": "FINAL rules: stub-hold narrowed to bare 'inactive'; Friday-dated ESPN O/D/Q rows followed as-is; nfl.com Friday Game Status applied where ESPN differed (None = no status -> cleared). Doubtful = 1.0 out. Season-long IR/PUP already in the number. MIN/NE TNF FINAL rows held as-is.",
+ "thursday_friday": "TNF MIN@NE FINAL MIN 10, NE 9 (NE +5 covered); locked Wed 2026-12-09b, not re-frozen.",
+ "locks": "data/postmortem/locks/2026-w14-sunday-freeze-summary.json"
+}
