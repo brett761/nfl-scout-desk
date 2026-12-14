@@ -1,14 +1,16 @@
 {
-  "pulled": "2026-12-13a",
-  "pulled_et": "2026-12-13 10:05 AM ET (America/New_York)",
+  "pulled": "2026-12-13b",
+  "pulled_et": "2026-12-13 7:15 PM ET (America/New_York)",
   "phase": "WORKING-SUN",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=13&year=2026",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=14&year=2026"
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=14&year=2026",
+    "https://www.buffalobills.com/news/buffalo-bills-inactives-at-packers-snf-week-14",
+    "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026"
   ],
-  "note": "FINAL Friday Game Status 2026-12-11b (Week 14 Sunday/SNF/MNF card; prior seed 2026-12-11a WORKING-FRI). ESPN injuries API after the official ~4 PM ET Friday report; nfl.com/injuries/league/2026/reg14 Friday Game Status (curl ~4:26 PM ET) overrides ESPN where it differed. TNF MIN@NE FINAL (MIN/NE held as-is). Byes ARI/DAL. Gaps: Friday Game Status not posted at pull for CIN, LAC, SEA, SF (club pages UNSPECIFIED); PIT/JAX (MNF) on a Thu-Sat schedule, Saturday report. ESPN Friday tags followed as-is for those. Finished clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
+  "note": "WORKING-SUN 2026-12-13b (Sunday ~7:15 PM ET pre-kick SNF inactives; prior seed 2026-12-13a WORKING-SUN). BUF@GB SNF tonight 8:20 PM ET: applied official inactives / actives for BUF and GB only; other clubs left at 2026-12-13a. GB: Josh Jacobs Q->Active (cleared; not on inactive list); Jacob Monk Q->Active (cleared); Jonathan Ford Q->Active (cleared, packers.com 'also is up'); Sean Rhyan Q->Active (cleared, packers.com 'is active'); Aaron Banks Q->OUT (inactive). Skyy Moore OUT held; remaining IR held. Did not add depth-scratch inactives Benjamin St-Juste, MarShawn Lloyd, Jager Burton, Donovan Jennings, Anthony Campbell \u2014 no invented impacts. BUF: Greg Rousseau OUT held; no other BUF injury designations; did not add depth-scratch inactives Skyler Bell, Jalon Kilgore, Jude Bowry, Landon Jackson. PIT@JAX MNF and finished Week 14 clubs unchanged. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves. | prior: FINAL Friday Game Status 2026-12-11b (Week 14 Sunday/SNF/MNF card; prior seed 2026-12-11a WORKING-FRI). ESPN injuries API after the official ~4 PM ET Friday report; nfl.com/injuries/league/2026/reg14 Friday Game Status (curl ~4:26 PM ET) overrides ESPN where it differed. TNF MIN@NE FINAL (MIN/NE held as-is). Byes ARI/DAL. Gaps: Friday Game Status not posted at pull for CIN, LAC, SEA, SF (club pages UNSPECIFIED); PIT/JAX (MNF) on a Thu-Sat schedule, Saturday report. ESPN Friday tags followed as-is for those. Finished clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
   "espn_timestamp": "2026-12-13T15:05:29Z",
   "teams": {
     "ARI": [
@@ -1243,47 +1245,11 @@
     ],
     "GB": [
       {
-        "name": "Josh Jacobs",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Jacobs (finger/ankle) is \"good to go\" for Sunday's matchup with the Bills, Tom Pelissero of Netflix reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Jacob Monk",
-        "pos": "C",
-        "status": "QUESTIONABLE",
-        "note": "The Packers activated Monk (quadriceps) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Bills.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Jonathan Ford",
-        "pos": "IDL",
-        "status": "QUESTIONABLE",
-        "note": "The Packers activated Ford (calf) from injured reserve Saturday, but he remains questionable for Sunday's game against the Bills.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Sean Rhyan",
-        "pos": "OG",
-        "status": "QUESTIONABLE",
-        "note": "Rhyan (ankle) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
-      },
-      {
         "name": "Aaron Banks",
         "pos": "OG",
-        "status": "QUESTIONABLE",
-        "note": "Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Aaron Banks is inactive for Sunday night vs Buffalo (official Packers inactives, packers.com 2026-12-13 5:50 PM ET); was QUESTIONABLE. Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",
+        "source": "https://www.packers.com/news/packers-bills-week-14-inactives-dec-13-2026",
         "on": true
       },
       {
