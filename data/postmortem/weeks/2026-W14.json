@@ -1,0 +1,3123 @@
+{
+ "season": 2026,
+ "week": 14,
+ "pulled": "2026-12-15T15:17:17Z",
+ "pulled_et": "2026-12-15 10:17 AM ET",
+ "summary": {
+  "games_final": 15,
+  "games_pending": 0,
+  "bye_teams_note": "15-game slate; byes ARI, DAL. TNF MIN@NE (Thu 12/10), Sunday 12 games, SNF BUF@GB, MNF PIT@JAX (Mon 12/14).",
+  "model_games_n": 15,
+  "model_mae": 10.694,
+  "official_rounded_mae": 10.633,
+  "market_mae": 10.467,
+  "locked_all_15": true,
+  "shadow_mae_grader": 10.47,
+  "model_beat_market_n": 8,
+  "model_signed_error_home_frame": -0.94,
+  "market_signed_error_home_frame": -2.13,
+  "fav_frame_overprojection": 1.98,
+  "market_fav_frame_overprojection": 2.13,
+  "model_vs_market": "Model n=15 (all locked) MAE 10.694 (official rounded 10.633); market 10.467. Beat market 8/15. |gap|\u22658: 0/1; 3\u20138: 2/3; <3: 6/11.",
+  "model_ats_at_close": "7-6-2",
+  "model_ats_note": "Official rounded vs DK close. DEN@NYJ (3 vs 3) and NO@CAR (\u22127 vs \u22127) had no side and are counted as pushes, as grade_shadow_blend.mjs does.",
+  "tickets": [
+   {
+    "game": "ATL@CLE",
+    "pick": "CLE -3.5",
+    "price": "+100 b365",
+    "stake": "$75",
+    "close": -3,
+    "result": "W",
+    "clv": "-0.5 vs close (close CLE -3)",
+    "pl": 75.0,
+    "source": "lock card_tickets \"2026-12-10 Thu card\" (advised; not in tickets-2026.json, ledger/actual.md empty, no W14 card file in football-bets) \u2014 placement unconfirmed"
+   },
+   {
+    "game": "HOU@WSH",
+    "pick": "HOU -3",
+    "price": "-110",
+    "stake": "$150",
+    "close": 3,
+    "result": "L",
+    "clv": "0.0 vs close (close HOU -3)",
+    "pl": -150.0,
+    "source": "lock card_tickets \"2026-12-10 Thu card\" (advised; not in tickets-2026.json, ledger/actual.md empty, no W14 card file in football-bets) \u2014 placement unconfirmed"
+   },
+   {
+    "game": "IND@PHI",
+    "pick": "PHI -2.5",
+    "price": "-107",
+    "stake": "$75",
+    "close": -3,
+    "result": "L",
+    "clv": "+0.5 vs close (close PHI -3)",
+    "pl": -75.0,
+    "source": "lock card_tickets \"2026-12-10 Thu card\" (advised; not in tickets-2026.json, ledger/actual.md empty, no W14 card file in football-bets) \u2014 placement unconfirmed"
+   },
+   {
+    "game": "LAC@LV",
+    "pick": "LV -2.5",
+    "price": "-118",
+    "stake": "$75",
+    "close": -3,
+    "result": "L",
+    "clv": "+0.5 vs close (close LV -3)",
+    "pl": -75.0,
+    "source": "lock card_tickets \"2026-12-10 Thu card\" (advised; not in tickets-2026.json, ledger/actual.md empty, no W14 card file in football-bets) \u2014 placement unconfirmed"
+   },
+   {
+    "game": "NO@CAR",
+    "pick": "CAR -5.5",
+    "price": "-108",
+    "stake": "$150",
+    "close": -7,
+    "result": "W",
+    "clv": "+1.5 vs close (close CAR -7)",
+    "pl": 138.89,
+    "source": "lock card_tickets \"2026-12-10 Thu card\" (advised; not in tickets-2026.json, ledger/actual.md empty, no W14 card file in football-bets) \u2014 placement unconfirmed"
+   }
+  ],
+  "optional_parlay": {
+   "game": "NO@CAR + HOU@WSH",
+   "pick": "CAR + HOU parlay (optional)",
+   "stake": "$50",
+   "result": "L (HOU lost)",
+   "pl": -50.0,
+   "source": "lock card_tickets \"2026-12-10 Thu card\" (advised; not in tickets-2026.json, ledger/actual.md empty, no W14 card file in football-bets) \u2014 placement unconfirmed"
+  },
+  "card_straights_record": "2-3",
+  "card_straights_pl_usd": -86.11,
+  "watches": [
+   {
+    "game": "KC@CIN",
+    "call": "dog WATCH CIN +3 at -110 or better",
+    "close": 1.5,
+    "result": "CIN won 30\u201320 outright \u2192 would have won"
+   },
+   {
+    "game": "LAR@SF",
+    "call": "dog WATCH LAR +7/+6.5",
+    "close": -4.5,
+    "result": "SF won 27\u201312 \u2192 would have lost (close never reached +6.5)"
+   },
+   {
+    "game": "PIT@JAX",
+    "call": "MNF dog WATCH PIT +7",
+    "close": -6,
+    "result": "JAX won 27\u20139 \u2192 would have lost"
+   },
+   {
+    "game": "TB@BAL",
+    "call": "dog WATCH TB +3",
+    "close": -2.5,
+    "result": "TB won 33\u201332 outright \u2192 would have won (close +2.5)"
+   },
+   {
+    "game": "NYG@SEA",
+    "call": "PASS: SEA -7.5",
+    "close": -9.5,
+    "result": "SEA won by 28 \u2192 would have won"
+   },
+   {
+    "game": "TEN@DET",
+    "call": "PASS: DET -9.5",
+    "close": -9.5,
+    "result": "DET won by 7 \u2192 pass correct"
+   },
+   {
+    "game": "BUF@GB",
+    "call": "SNF PASS",
+    "close": 2.5,
+    "result": "BUF won by 3 (BUF -2.5 would have covered)"
+   },
+   {
+    "game": "CHI@MIA",
+    "call": "PASS",
+    "close": 16.5,
+    "result": "CHI won by 6 (MIA +16.5 would have covered)"
+   },
+   {
+    "game": "DEN@NYJ",
+    "call": "PASS",
+    "close": 3,
+    "result": "DEN won by 2 (NYJ +3 would have covered)"
+   }
+  ],
+  "tickets_note": "tickets-2026.json has W1\u2013W4 only; ledger/actual.md is empty; no W14 card file in football-bets/cards. The five W14 straights come from the lock card_tickets (\"2026-12-10 Thu card\"); placement unconfirmed. P/L assumes the listed stakes and prices; the optional $50 CAR+HOU parlay lost if placed.",
+  "lock_to_close": "5 of 15 closes moved off the lock street: IND@PHI -2.5\u2192-3 (toward model -4.04); KC@CIN +2.5\u2192+1.5 (toward model -0.33); LAR@SF -5.5\u2192-4.5 (toward model -3.76); NO@CAR -5.5\u2192-7 (toward model -7.13); PIT@JAX -5.5\u2192-6 (away from/past model -5.72). Toward the model: 4/5.",
+  "cumulative": {
+   "model_n": 194,
+   "model_mae": 10.173,
+   "market_n": 208,
+   "market_mae_approx": 9.394
+  },
+  "shadow": {
+   "w14": {
+    "n": 15,
+    "mae_shadow": 10.47,
+    "mae_official": 10.63,
+    "mae_close": 10.47,
+    "shadow_minus_official": -0.16,
+    "ats_shadow": "8-6-1",
+    "ats_official": "7-6-2",
+    "by_gap_shadow": {
+     "<3": {
+      "record": "5-5-1",
+      "n": 11,
+      "pct": 50
+     },
+     "3-8": {
+      "record": "3-0-0",
+      "n": 3,
+      "pct": 100
+     },
+     "8+": {
+      "record": "0-1-0",
+      "n": 1,
+      "pct": 0
+     }
+    },
+    "by_gap_official": {
+     "<3": {
+      "record": "4-4-2",
+      "n": 10,
+      "pct": 50
+     },
+     "3-8": {
+      "record": "3-1-0",
+      "n": 4,
+      "pct": 75
+     },
+     "8+": {
+      "record": "0-1-0",
+      "n": 1,
+      "pct": 0
+     }
+    },
+    "sides_differ": {
+     "n": 3,
+     "shadow_record": "2-1-0",
+     "games": [
+      "W14 IND@PHI",
+      "W14 BUF@GB",
+      "W14 PIT@JAX"
+     ]
+    },
+    "shadow_closer": {
+     "closer": 7,
+     "farther": 6,
+     "same": 2
+    }
+   },
+   "cumulative_w5_w14": {
+    "n": 144,
+    "mae_shadow": 9.7,
+    "mae_official": 10.15,
+    "mae_close": 9.29,
+    "shadow_minus_official": -0.45,
+    "ats_shadow": "64-66-14",
+    "ats_official": "70-68-6",
+    "by_gap_shadow": {
+     "<3": {
+      "record": "38-40-14",
+      "n": 92,
+      "pct": 48.7
+     },
+     "3-8": {
+      "record": "24-24-0",
+      "n": 48,
+      "pct": 50
+     },
+     "8+": {
+      "record": "2-2-0",
+      "n": 4,
+      "pct": 50
+     }
+    },
+    "by_gap_official": {
+     "<3": {
+      "record": "30-27-5",
+      "n": 62,
+      "pct": 52.6
+     },
+     "3-8": {
+      "record": "35-32-1",
+      "n": 68,
+      "pct": 52.2
+     },
+     "8+": {
+      "record": "5-9-0",
+      "n": 14,
+      "pct": 35.7
+     }
+    },
+    "sides_differ": {
+     "n": 17,
+     "shadow_record": "8-9-0",
+     "games": [
+      "W5 TB@DAL",
+      "W5 CLE@NYJ",
+      "W5 DET@ARI",
+      "W6 CAR@PHI",
+      "W6 TEN@IND",
+      "W9 JAX@BAL",
+      "W9 DAL@IND",
+      "W9 NYJ@KC",
+      "W11 IND@HOU",
+      "W12 PHI@DAL",
+      "W12 NYJ@MIA",
+      "W12 WSH@ARI",
+      "W13 CIN@CLE",
+      "W13 PHI@ARI",
+      "W14 IND@PHI",
+      "W14 BUF@GB",
+      "W14 PIT@JAX"
+     ]
+    },
+    "shadow_closer": {
+     "closer": 84,
+     "farther": 50,
+     "same": 10
+    }
+   },
+   "window_w5_w8": {
+    "n": 57,
+    "mae_shadow": 10.7,
+    "mae_official": 11.58,
+    "mae_close": 9.51,
+    "ats_shadow": "16-36-5",
+    "ats_official": "21-34-2",
+    "gap8_shadow": "1-1",
+    "gap8_official": "3-7"
+   },
+   "tracking_window": {
+    "from_week": 5,
+    "decision_after_week": 8,
+    "weeks_graded": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14
+    ],
+    "decision_ready": true
+   },
+   "not_graded": [],
+   "sandmoney_pr5_backtest": {
+    "pr": "https://github.com/brett761/sandmoney-lines/pull/5",
+    "note": "2021-25 replica (results rating only; no PFF/Madden/injury history). Close = nflverse.",
+    "w5_18_mae": {
+     "b_line_replica": 10.32,
+     "blend_50_50": 10.16,
+     "narrowing_control": 10.27,
+     "market_close": 9.73
+    },
+    "w5_18_blend_vs_b": {
+     "delta": -0.16,
+     "ci95": [
+      -0.27,
+      -0.06
+     ]
+    },
+    "w5_8_blend_vs_b": {
+     "delta": -0.34,
+     "ci95": [
+      -0.59,
+      -0.1
+     ]
+    },
+    "w9_18_blend_vs_b": {
+     "delta": -0.09,
+     "ci95": [
+      -0.2,
+      0.03
+     ]
+    },
+    "blend_vs_narrowing_control": {
+     "delta": -0.11,
+     "ci95": [
+      -0.21,
+      -0.02
+     ],
+     "seasons_won": "4/5"
+    },
+    "out_of_sample_2024_25_w5_18_vs_b": {
+     "delta": -0.06,
+     "ci95": [
+      -0.23,
+      0.12
+     ],
+     "by_season": {
+      "2024": -0.12,
+      "2025": 0.01
+     }
+    },
+    "ats_w5_18": {
+     "b_line_replica": "508-507",
+     "blend_50_50": "517-498"
+    },
+    "caveat": "Frozen DVOA coefficients were fit on 2021-23; 2024-25 is the only out-of-sample stretch."
+   },
+   "flagged_sources": [
+    "Shadow uses the last pre-kick bs-line-history version; for LAC@LV (\u22123 vs lock \u22123.5) and LAR@SF (\u22122.5 vs lock \u22122) that is the Sun 10:54 AM ET snapshot, while official comes from the 7:49 AM lock file.",
+    "KC@CIN: repo nfl-2026.json kick 21:25Z vs ESPN 18:00Z (1 PM ET). No line-history version falls between them, so the shadow/official pick is unaffected."
+   ],
+   "source": "grade_shadow_blend.mjs run in a temp git worktree (/workspace/nfl-postmortem-w14/gradetmp) of the scratch clone with ESPN W14 finals patched into nfl-2026.json and closes from pull_closes.mjs --week 14 (identical to the ESPN summary DK pickcenter for 15/15).",
+   "call": "KEEP TESTING (window W5\u2013W8: error \u22120.88 vs official passes; ATS 16-36-5 vs 21-34-2 fails \"no worse\"; 8+ bucket 1-1 vs 3-7 not a loss). Post-window W14 shadow 10.47 vs official 10.63 (-0.16), ATS 8-6-1 vs 7-6-2; W5\u2013W14 -0.45 at n=144, ATS 64-66-14 vs 70-68-6. Owner approval needed for any promotion."
+  },
+  "tnf": {
+   "game": "MIN@NE",
+   "score": "MIN 10 \u2013 NE 9",
+   "actual_home_margin": -1,
+   "model_home_spread": 1.7,
+   "official": 1.5,
+   "model_abs_error": 0.7,
+   "close_spread": 4.5,
+   "market_abs_error": 3.5
+  },
+  "mnf": {
+   "game": "PIT@JAX",
+   "score": "PIT 9 \u2013 JAX 27",
+   "actual_home_margin": 18,
+   "model_home_spread": -5.72,
+   "official": -5.5,
+   "model_abs_error": 12.28,
+   "close_spread": -6.0,
+   "market_abs_error": 12.0
+  },
+  "snf": {
+   "game": "BUF@GB",
+   "score": "BUF 40 \u2013 GB 37",
+   "actual_home_margin": -3,
+   "model_home_spread": 3.09,
+   "official": 3,
+   "model_abs_error": 0.09,
+   "close_spread": 2.5,
+   "market_abs_error": 0.5
+  },
+  "lock_note": "Graded on repo lock files (all 15 games locked). TNF 12-09b (Wed 12/9 4:27 PM ET); Sunday 12 games 12-11b (Sun 12/13 7:49 AM ET); SNF 12-13b (7:11 PM ET); MNF 12-14a (Mon 12/14 7:07 PM ET). Seven Sunday games had a later pre-kick line-history version with a different raw B$ line (official changed: LAC@LV, NYG@SEA). Feature stacks copied from locks, not reconstructed. Closes: ESPN summary DraftKings pickcenter post-final; identical to pull_closes.mjs --week 14 (15/15)."
+ },
+ "rows": [
+  {
+   "game": "MIN@NE",
+   "espn_id": "401873109",
+   "window": "TNF",
+   "neutral": false,
+   "venue": "Gillette Stadium",
+   "away": "MIN",
+   "home": "NE",
+   "away_score": 10,
+   "home_score": 9,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": -1,
+   "espn_open_spread": -4.5,
+   "monday_open_street": null,
+   "close_spread": 4.5,
+   "open_total": 43.5,
+   "close_total": 39.5,
+   "street_at_lock": 4.5,
+   "lock_frozen_at": "2026-12-09T21:27:32.060Z",
+   "lock_frozen_at_et": "Dec 9, 2026, 4:27 PM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-min-ne.json",
+   "injury_pulled": "2026-12-09b",
+   "model_home_spread": 1.7,
+   "official_b_line": 1.5,
+   "model_projected_home_margin": -1.7,
+   "model_signed_error": -0.7,
+   "model_abs_error": 0.7,
+   "official_abs_error": 0.5,
+   "market_projected_home_margin": -4.5,
+   "market_signed_error": -3.5,
+   "market_abs_error": 3.5,
+   "model_vs_market_spread_gap": 2.8,
+   "shadow_dvoa_blend": {
+    "raw": 0.48,
+    "rounded": 0.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 0.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury (+ user adjust/context, none on default profile). 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-09b",
+    "injury_phase": "FINAL",
+    "away_MIN": {
+     "prior": 3.95,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.4,
+     "pff": -0.03,
+     "pff_pre": 0,
+     "pff_ytd": 0.05,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.06,
+     "eff": 2.31,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 3.95
+    },
+    "home_NE": {
+     "prior": 0.45,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.31,
+     "pff": 0.4,
+     "pff_pre": 0,
+     "pff_ytd": 0.65,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.45,
+     "eff": -1.64,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 0.45
+    },
+    "layers_home_minus_away": {
+     "prior": -3.5,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.09,
+     "pff": 0.43,
+     "pff_pre": 0,
+     "pff_ytd": 0.6,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.39
+    },
+    "rating_diff_home_minus_away": -3.95,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0,
+    "travel": 0.25,
+    "matchup": 0,
+    "gap": 1.7
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [],
+   "turnovers": {
+    "MIN": 3,
+    "NE": 2
+   },
+   "passing": {
+    "MIN": [
+     "Kirk Cousins 24/38"
+    ],
+    "NE": [
+     "Tommy DeVito 16/33"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 4,
+    "published_at": "2026-12-09T21:27:34.672Z",
+    "b_line": 1.7,
+    "official_b_line": 1.5,
+    "market_spread": 4.5,
+    "same_as_lock": true,
+    "abs_error_raw": 0.7,
+    "abs_error_official": 0.5
+   },
+   "model_ats_at_close": {
+    "result": "W",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "strong",
+   "turnovers_note": "MIN 3, NE 2",
+   "qb_note": "TNF: NE Tommy DeVito 16/33 (Maye OUT); MIN Cousins 24/38 (3 TO). MIN won 10\u20139."
+  },
+  {
+   "game": "ATL@CLE",
+   "espn_id": "401873110",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Huntington Bank Field",
+   "away": "ATL",
+   "home": "CLE",
+   "away_score": 13,
+   "home_score": 27,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 14,
+   "espn_open_spread": -1.5,
+   "monday_open_street": null,
+   "close_spread": -3.0,
+   "open_total": 40.5,
+   "close_total": 37.5,
+   "street_at_lock": -3,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-atl-cle.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -8.79,
+   "official_b_line": -9,
+   "model_projected_home_margin": 8.79,
+   "model_signed_error": -5.21,
+   "model_abs_error": 5.21,
+   "official_abs_error": 5,
+   "market_projected_home_margin": 3.0,
+   "market_signed_error": -11.0,
+   "market_abs_error": 11.0,
+   "model_vs_market_spread_gap": 5.79,
+   "shadow_dvoa_blend": {
+    "raw": -7.17,
+    "rounded": -7,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 7,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_ATL": {
+     "prior": -4.09,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.39,
+     "pff": -0.42,
+     "pff_pre": 0,
+     "pff_ytd": -0.12,
+     "sos": 0,
+     "return": 0,
+     "injury": -4.14,
+     "eff": -9.16,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -4.09
+    },
+    "home_CLE": {
+     "prior": 0.45,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.35,
+     "pff": -0.93,
+     "pff_pre": 0,
+     "pff_ytd": 0.1,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.79,
+     "eff": -2.52,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 0.45
+    },
+    "layers_home_minus_away": {
+     "prior": 4.54,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.04,
+     "pff": -0.51,
+     "pff_pre": 0,
+     "pff_ytd": 0.22,
+     "sos": 0,
+     "return": 0,
+     "injury": 2.35
+    },
+    "rating_diff_home_minus_away": 6.64,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0.14,
+    "travel": 0,
+    "matchup": 0,
+    "gap": -8.79
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card: CLE -3.5 +100 b365 $75 (B$ -8.5)"
+   ],
+   "turnovers": {
+    "ATL": 0,
+    "CLE": 1
+   },
+   "passing": {
+    "ATL": [
+     "Andy Dalton 23/41"
+    ],
+    "CLE": [
+     "Shedeur Sanders 30/33"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": -8.79,
+    "official_b_line": -9,
+    "market_spread": -3,
+    "same_as_lock": true,
+    "abs_error_raw": 5.21,
+    "abs_error_official": 5
+   },
+   "model_ats_at_close": {
+    "result": "W",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "strong",
+   "turnovers_note": "ATL 0, CLE 1",
+   "qb_note": "ATL Andy Dalton 23/41 (Penix IR); CLE Shedeur Sanders 30/33. CLE won 27\u201313."
+  },
+  {
+   "game": "CHI@MIA",
+   "espn_id": "401873111",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Hard Rock Stadium",
+   "away": "CHI",
+   "home": "MIA",
+   "away_score": 29,
+   "home_score": 23,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": -6,
+   "espn_open_spread": 5.5,
+   "monday_open_street": null,
+   "close_spread": 16.5,
+   "open_total": 46.5,
+   "close_total": 39.5,
+   "street_at_lock": 16.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-chi-mia.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": 16.23,
+   "official_b_line": 16,
+   "model_projected_home_margin": -16.23,
+   "model_signed_error": -10.23,
+   "model_abs_error": 10.23,
+   "official_abs_error": 10,
+   "market_projected_home_margin": -16.5,
+   "market_signed_error": -10.5,
+   "market_abs_error": 10.5,
+   "model_vs_market_spread_gap": 0.27,
+   "shadow_dvoa_blend": {
+    "raw": 15.92,
+    "rounded": 16,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 10,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_CHI": {
+     "prior": 5.1,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.42,
+     "pff": 0.31,
+     "pff_pre": 0,
+     "pff_ytd": -0.42,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.33,
+     "eff": 3.08,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 5.1
+    },
+    "home_MIA": {
+     "prior": -6.14,
+     "fa": 0,
+     "draft": 0,
+     "madden": -1.25,
+     "pff": -1.5,
+     "pff_pre": 0,
+     "pff_ytd": -2,
+     "sos": 0,
+     "return": 0,
+     "injury": -4.18,
+     "eff": -15.07,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -6.14
+    },
+    "layers_home_minus_away": {
+     "prior": -11.24,
+     "fa": 0,
+     "draft": 0,
+     "madden": -1.67,
+     "pff": -1.81,
+     "pff_pre": 0,
+     "pff_ytd": -1.58,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.85
+    },
+    "rating_diff_home_minus_away": -18.15,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": -0.08,
+    "travel": 0,
+    "matchup": 0,
+    "gap": 16.23
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card PASS"
+   ],
+   "turnovers": {
+    "CHI": 1,
+    "MIA": 0
+   },
+   "passing": {
+    "CHI": [
+     "Caleb Williams 13/25"
+    ],
+    "MIA": [
+     "Kyle McCord 24/44"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": 16.14,
+    "official_b_line": 16,
+    "market_spread": 16.5,
+    "same_as_lock": false,
+    "abs_error_raw": 10.14,
+    "abs_error_official": 10
+   },
+   "model_ats_at_close": {
+    "result": "W",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "miss",
+   "turnovers_note": "CHI 1, MIA 0",
+   "qb_note": "MIA Kyle McCord 24/44 (Willis Q at lock, did not play); CHI Caleb Williams 13/25. CHI won 29\u201323."
+  },
+  {
+   "game": "DEN@NYJ",
+   "espn_id": "401873112",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "MetLife Stadium",
+   "away": "DEN",
+   "home": "NYJ",
+   "away_score": 24,
+   "home_score": 22,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": -2,
+   "espn_open_spread": 5.5,
+   "monday_open_street": null,
+   "close_spread": 3.0,
+   "open_total": 40.5,
+   "close_total": 43.5,
+   "street_at_lock": 3,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-den-nyj.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": 3.21,
+   "official_b_line": 3,
+   "model_projected_home_margin": -3.21,
+   "model_signed_error": -1.21,
+   "model_abs_error": 1.21,
+   "official_abs_error": 1,
+   "market_projected_home_margin": -3.0,
+   "market_signed_error": -1.0,
+   "market_abs_error": 1.0,
+   "model_vs_market_spread_gap": -0.21,
+   "shadow_dvoa_blend": {
+    "raw": 4.48,
+    "rounded": 4.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 2.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_DEN": {
+     "prior": 3.13,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.47,
+     "pff": 0.51,
+     "pff_pre": 0,
+     "pff_ytd": 0.64,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.75,
+     "eff": 3,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 3.13
+    },
+    "home_NYJ": {
+     "prior": -1.13,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.38,
+     "pff": -0.1,
+     "pff_pre": 0,
+     "pff_ytd": 0.97,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.94,
+     "eff": -2.58,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -1.13
+    },
+    "layers_home_minus_away": {
+     "prior": -4.26,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.85,
+     "pff": -0.61,
+     "pff_pre": 0,
+     "pff_ytd": 0.33,
+     "sos": 0,
+     "return": 0,
+     "injury": -0.19
+    },
+    "rating_diff_home_minus_away": -5.58,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": -0.14,
+    "travel": 0.5,
+    "matchup": 0,
+    "gap": 3.21
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card PASS"
+   ],
+   "turnovers": {
+    "DEN": 1,
+    "NYJ": 0
+   },
+   "passing": {
+    "DEN": [
+     "Bo Nix 24/37"
+    ],
+    "NYJ": [
+     "Geno Smith 20/39"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 8,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": 3.12,
+    "official_b_line": 3,
+    "market_spread": 3,
+    "same_as_lock": false,
+    "abs_error_raw": 1.12,
+    "abs_error_official": 1
+   },
+   "model_ats_at_close": {
+    "result": "P",
+    "side": null,
+    "line": "official_b_line vs DK close (computed in postmortem)",
+    "note": "official equals close: no side (grader counts as push)"
+   },
+   "model_beat_market": false,
+   "model_tied_market": false,
+   "classification": "strong",
+   "turnovers_note": "DEN 1, NYJ 0",
+   "qb_note": "DEN Nix 24/37; NYJ Geno Smith 20/39. DEN won 24\u201322."
+  },
+  {
+   "game": "HOU@WSH",
+   "espn_id": "401873113",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Northwest Stadium",
+   "away": "HOU",
+   "home": "WSH",
+   "away_score": 19,
+   "home_score": 22,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 3,
+   "espn_open_spread": 2.5,
+   "monday_open_street": null,
+   "close_spread": 3.0,
+   "open_total": 44.5,
+   "close_total": 44.5,
+   "street_at_lock": 3,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-hou-wsh.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": 3.94,
+   "official_b_line": 4,
+   "model_projected_home_margin": -3.94,
+   "model_signed_error": -6.94,
+   "model_abs_error": 6.94,
+   "official_abs_error": 7,
+   "market_projected_home_margin": -3.0,
+   "market_signed_error": -6.0,
+   "market_abs_error": 6.0,
+   "model_vs_market_spread_gap": -0.94,
+   "shadow_dvoa_blend": {
+    "raw": 3.57,
+    "rounded": 3.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 6.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_HOU": {
+     "prior": 3.32,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.24,
+     "pff": 0.75,
+     "pff_pre": 0,
+     "pff_ytd": 1.98,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.57,
+     "eff": 2.72,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 3.32
+    },
+    "home_WSH": {
+     "prior": 0.34,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.21,
+     "pff": -0.02,
+     "pff_pre": 0,
+     "pff_ytd": -0.04,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.54,
+     "eff": -3.47,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 0.34
+    },
+    "layers_home_minus_away": {
+     "prior": -2.98,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.45,
+     "pff": -0.77,
+     "pff_pre": 0,
+     "pff_ytd": -2.02,
+     "sos": 0,
+     "return": 0,
+     "injury": 0.03
+    },
+    "rating_diff_home_minus_away": -6.19,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0,
+    "travel": 0.25,
+    "matchup": 0,
+    "gap": 3.94
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card: HOU -3 -110 $150 (B$ -5); optional $50 CAR+HOU parlay"
+   ],
+   "turnovers": {
+    "HOU": 1,
+    "WSH": 0
+   },
+   "passing": {
+    "HOU": [
+     "C.J. Stroud 32/50",
+     "Kai Kroeger 1/1"
+    ],
+    "WSH": [
+     "Jayden Daniels 12/17"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-13T12:49:38.463Z",
+    "b_line": 3.94,
+    "official_b_line": 4,
+    "market_spread": 3,
+    "same_as_lock": true,
+    "abs_error_raw": 6.94,
+    "abs_error_official": 7
+   },
+   "model_ats_at_close": {
+    "result": "L",
+    "side": "away",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": false,
+   "model_tied_market": false,
+   "classification": "partial",
+   "turnovers_note": "HOU 1, WSH 0",
+   "qb_note": "HOU Stroud 32/50; WSH Daniels 12/17. WSH won 22\u201319."
+  },
+  {
+   "game": "IND@PHI",
+   "espn_id": "401873114",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Lincoln Financial Field",
+   "away": "IND",
+   "home": "PHI",
+   "away_score": 27,
+   "home_score": 0,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": -27,
+   "espn_open_spread": -5.5,
+   "monday_open_street": null,
+   "close_spread": -3.0,
+   "open_total": 46.5,
+   "close_total": 41.5,
+   "street_at_lock": -2.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-ind-phi.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -4.04,
+   "official_b_line": -4,
+   "model_projected_home_margin": 4.04,
+   "model_signed_error": 31.04,
+   "model_abs_error": 31.04,
+   "official_abs_error": 31,
+   "market_projected_home_margin": 3.0,
+   "market_signed_error": 30.0,
+   "market_abs_error": 30.0,
+   "model_vs_market_spread_gap": 1.04,
+   "shadow_dvoa_blend": {
+    "raw": -2.5,
+    "rounded": -2.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 29.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_IND": {
+     "prior": -4.91,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.73,
+     "pff": -0.45,
+     "pff_pre": 0,
+     "pff_ytd": -2,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.31,
+     "eff": -10.4,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -4.91
+    },
+    "home_PHI": {
+     "prior": -3.09,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.03,
+     "pff": 0.01,
+     "pff_pre": 0,
+     "pff_ytd": -1.02,
+     "sos": 0,
+     "return": 0,
+     "injury": -4.29,
+     "eff": -8.36,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -3.09
+    },
+    "layers_home_minus_away": {
+     "prior": 1.82,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.76,
+     "pff": 0.46,
+     "pff_pre": 0,
+     "pff_ytd": 0.98,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.98
+    },
+    "rating_diff_home_minus_away": 2.04,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0,
+    "travel": 0,
+    "matchup": 0,
+    "gap": -4.04
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card: PHI -2.5 -107 $75 (B$ -5)"
+   ],
+   "turnovers": {
+    "IND": 1,
+    "PHI": 2
+   },
+   "passing": {
+    "IND": [
+     "Anthony Richardson Sr. 19/31"
+    ],
+    "PHI": [
+     "Joe Milton III 10/18",
+     "Tanner McKee 7/8"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": -4.17,
+    "official_b_line": -4,
+    "market_spread": -3,
+    "same_as_lock": false,
+    "abs_error_raw": 31.17,
+    "abs_error_official": 31
+   },
+   "model_ats_at_close": {
+    "result": "L",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": false,
+   "model_tied_market": false,
+   "classification": "catastrophe",
+   "turnovers_note": "IND 1, PHI 2",
+   "qb_note": "PHI Joe Milton III 10/18 then Tanner McKee 7/8 (Hurts IR; 2 TO); IND Richardson 19/31. IND won 27\u20130."
+  },
+  {
+   "game": "KC@CIN",
+   "espn_id": "401873119",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Paycor Stadium",
+   "away": "KC",
+   "home": "CIN",
+   "away_score": 20,
+   "home_score": 30,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 10,
+   "espn_open_spread": -1.5,
+   "monday_open_street": null,
+   "close_spread": 1.5,
+   "open_total": 48.5,
+   "close_total": 49.5,
+   "street_at_lock": 2.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-kc-cin.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -0.33,
+   "official_b_line": -0.5,
+   "model_projected_home_margin": 0.33,
+   "model_signed_error": -9.67,
+   "model_abs_error": 9.67,
+   "official_abs_error": 9.5,
+   "market_projected_home_margin": -1.5,
+   "market_signed_error": -11.5,
+   "market_abs_error": 11.5,
+   "model_vs_market_spread_gap": 1.83,
+   "shadow_dvoa_blend": {
+    "raw": 0.4,
+    "rounded": 0.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 10.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_KC": {
+     "prior": 6.57,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.58,
+     "pff": 0.07,
+     "pff_pre": 0,
+     "pff_ytd": 2,
+     "sos": 0,
+     "return": 0,
+     "injury": -2,
+     "eff": 7.22,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 6.57
+    },
+    "home_CIN": {
+     "prior": 5.01,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0,
+     "pff": -0.18,
+     "pff_pre": 0,
+     "pff_ytd": 2,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.4,
+     "eff": 5.43,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 5.01
+    },
+    "layers_home_minus_away": {
+     "prior": -1.56,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.58,
+     "pff": -0.25,
+     "pff_pre": 0,
+     "pff_ytd": 0,
+     "sos": 0,
+     "return": 0,
+     "injury": 0.6
+    },
+    "rating_diff_home_minus_away": -1.79,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0.12,
+    "travel": 0,
+    "matchup": 0,
+    "gap": -0.33
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card dog WATCH: CIN +3 at -110 or better (B$ CIN -0.5; Burrow Q Thu)"
+   ],
+   "turnovers": {
+    "KC": 3,
+    "CIN": 1
+   },
+   "passing": {
+    "KC": [
+     "Patrick Mahomes 19/34"
+    ],
+    "CIN": [
+     "Joe Burrow 20/31"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 11,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": -0.33,
+    "official_b_line": -0.5,
+    "market_spread": 2.5,
+    "same_as_lock": true,
+    "abs_error_raw": 9.67,
+    "abs_error_official": 9.5
+   },
+   "model_ats_at_close": {
+    "result": "W",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "partial",
+   "turnovers_note": "KC 3, CIN 1",
+   "qb_note": "KC Mahomes 19/34 (3 TO); CIN Burrow 20/31 (Q Thu, cleared). CIN won 30\u201320."
+  },
+  {
+   "game": "LAC@LV",
+   "espn_id": "401873118",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Allegiant Stadium",
+   "away": "LAC",
+   "home": "LV",
+   "away_score": 41,
+   "home_score": 18,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": -23,
+   "espn_open_spread": 5.5,
+   "monday_open_street": null,
+   "close_spread": -3.0,
+   "open_total": 43.5,
+   "close_total": 43.5,
+   "street_at_lock": -3,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-lac-lv.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -7.45,
+   "official_b_line": -7.5,
+   "model_projected_home_margin": 7.45,
+   "model_signed_error": 30.45,
+   "model_abs_error": 30.45,
+   "official_abs_error": 30.5,
+   "market_projected_home_margin": 3.0,
+   "market_signed_error": 26.0,
+   "market_abs_error": 26.0,
+   "model_vs_market_spread_gap": 4.45,
+   "shadow_dvoa_blend": {
+    "raw": -3.55,
+    "rounded": -3.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 26.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_LAC": {
+     "prior": -6.52,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.29,
+     "pff": -0.03,
+     "pff_pre": 0,
+     "pff_ytd": -2,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.73,
+     "eff": -12.57,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -6.52
+    },
+    "home_LV": {
+     "prior": -2.09,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.34,
+     "pff": -0.98,
+     "pff_pre": 0,
+     "pff_ytd": -2,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.24,
+     "eff": -6.65,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -2.09
+    },
+    "layers_home_minus_away": {
+     "prior": 4.43,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.05,
+     "pff": -0.95,
+     "pff_pre": 0,
+     "pff_ytd": 0,
+     "sos": 0,
+     "return": 0,
+     "injury": 2.49
+    },
+    "rating_diff_home_minus_away": 5.92,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": -0.22,
+    "travel": -0.25,
+    "matchup": 0,
+    "gap": -7.45
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card: LV -2.5 -118 $75 (B$ -7)"
+   ],
+   "turnovers": {
+    "LAC": 1,
+    "LV": 0
+   },
+   "passing": {
+    "LAC": [
+     "Justin Herbert 18/26"
+    ],
+    "LV": [
+     "Fernando Mendoza 17/33",
+     "Aidan O'Connell 6/12",
+     "Ashton Jeanty 1/1"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 9,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": -7.08,
+    "official_b_line": -7,
+    "market_spread": -3,
+    "same_as_lock": false,
+    "abs_error_raw": 30.08,
+    "abs_error_official": 30
+   },
+   "model_ats_at_close": {
+    "result": "L",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": false,
+   "model_tied_market": false,
+   "classification": "catastrophe",
+   "turnovers_note": "LAC 1, LV 0",
+   "qb_note": "LAC Herbert 18/26; LV Fernando Mendoza 17/33 + Aidan O'Connell 6/12. LAC won 41\u201318."
+  },
+  {
+   "game": "LAR@SF",
+   "espn_id": "401873120",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Levi's Stadium",
+   "away": "LAR",
+   "home": "SF",
+   "away_score": 12,
+   "home_score": 27,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 15,
+   "espn_open_spread": 1.5,
+   "monday_open_street": null,
+   "close_spread": -4.5,
+   "open_total": 49.5,
+   "close_total": 46.5,
+   "street_at_lock": -5.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-lar-sf.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -3.76,
+   "official_b_line": -4,
+   "model_projected_home_margin": 3.76,
+   "model_signed_error": -11.24,
+   "model_abs_error": 11.24,
+   "official_abs_error": 11,
+   "market_projected_home_margin": 4.5,
+   "market_signed_error": -10.5,
+   "market_abs_error": 10.5,
+   "model_vs_market_spread_gap": -0.74,
+   "shadow_dvoa_blend": {
+    "raw": -2.23,
+    "rounded": -2,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 13,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_LAR": {
+     "prior": 4.67,
+     "fa": 0,
+     "draft": 0,
+     "madden": 1.11,
+     "pff": 1.5,
+     "pff_pre": 0,
+     "pff_ytd": 2,
+     "sos": 0,
+     "return": 0,
+     "injury": -4.12,
+     "eff": 5.16,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 4.67
+    },
+    "home_SF": {
+     "prior": 7.21,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.96,
+     "pff": 0.54,
+     "pff_pre": 0,
+     "pff_ytd": 2,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.69,
+     "eff": 7.02,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 7.21
+    },
+    "layers_home_minus_away": {
+     "prior": 2.54,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.15,
+     "pff": -0.96,
+     "pff_pre": 0,
+     "pff_ytd": 0,
+     "sos": 0,
+     "return": 0,
+     "injury": 0.43
+    },
+    "rating_diff_home_minus_away": 1.86,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": -0.11,
+    "travel": 0,
+    "matchup": 0,
+    "gap": -3.76
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card dog WATCH: LAR +7/+6.5 -110 (B$ SF -5)"
+   ],
+   "turnovers": {
+    "LAR": 2,
+    "SF": 0
+   },
+   "passing": {
+    "LAR": [
+     "Matthew Stafford 20/34"
+    ],
+    "SF": [
+     "Brock Purdy 20/28"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": -4.1,
+    "official_b_line": -4,
+    "market_spread": -5.5,
+    "same_as_lock": false,
+    "abs_error_raw": 10.9,
+    "abs_error_official": 11
+   },
+   "model_ats_at_close": {
+    "result": "L",
+    "side": "away",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": false,
+   "model_tied_market": false,
+   "classification": "miss",
+   "turnovers_note": "LAR 2, SF 0",
+   "qb_note": "LAR Stafford 20/34 (2 TO); SF Purdy 20/28. SF won 27\u201312."
+  },
+  {
+   "game": "NO@CAR",
+   "espn_id": "401873115",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Bank of America Stadium",
+   "away": "NO",
+   "home": "CAR",
+   "away_score": 35,
+   "home_score": 52,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 17,
+   "espn_open_spread": -2.5,
+   "monday_open_street": null,
+   "close_spread": -7.0,
+   "open_total": 43.5,
+   "close_total": 45.5,
+   "street_at_lock": -5.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-no-car.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -7.13,
+   "official_b_line": -7,
+   "model_projected_home_margin": 7.13,
+   "model_signed_error": -9.87,
+   "model_abs_error": 9.87,
+   "official_abs_error": 10,
+   "market_projected_home_margin": 7.0,
+   "market_signed_error": -10.0,
+   "market_abs_error": 10.0,
+   "model_vs_market_spread_gap": 0.13,
+   "shadow_dvoa_blend": {
+    "raw": -4.63,
+    "rounded": -4.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 12.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_NO": {
+     "prior": -3.43,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.67,
+     "pff": -0.33,
+     "pff_pre": 0,
+     "pff_ytd": -0.71,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.24,
+     "eff": -7.38,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -3.43
+    },
+    "home_CAR": {
+     "prior": 0.1,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.06,
+     "pff": -0.01,
+     "pff_pre": 0,
+     "pff_ytd": 0.87,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.33,
+     "eff": -2.31,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 0.1
+    },
+    "layers_home_minus_away": {
+     "prior": 3.53,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.73,
+     "pff": 0.32,
+     "pff_pre": 0,
+     "pff_ytd": 1.58,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.09
+    },
+    "rating_diff_home_minus_away": 5.07,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0.06,
+    "travel": 0,
+    "matchup": 0,
+    "gap": -7.13
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card: CAR -5.5 -108 $150 (B$ -7.5); optional $50 CAR+HOU parlay"
+   ],
+   "turnovers": {
+    "NO": 2,
+    "CAR": 0
+   },
+   "passing": {
+    "NO": [
+     "Spencer Rattler 24/35"
+    ],
+    "CAR": [
+     "Bryce Young 23/30"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 8,
+    "published_at": "2026-12-13T12:49:38.463Z",
+    "b_line": -7.13,
+    "official_b_line": -7,
+    "market_spread": -5.5,
+    "same_as_lock": true,
+    "abs_error_raw": 9.87,
+    "abs_error_official": 10
+   },
+   "model_ats_at_close": {
+    "result": "P",
+    "side": null,
+    "line": "official_b_line vs DK close (computed in postmortem)",
+    "note": "official equals close: no side (grader counts as push)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "partial",
+   "turnovers_note": "NO 2, CAR 0",
+   "qb_note": "NO Spencer Rattler 24/35 (Shough OUT; 2 TO); CAR Young 23/30. CAR won 52\u201335."
+  },
+  {
+   "game": "NYG@SEA",
+   "espn_id": "401873121",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Lumen Field",
+   "away": "NYG",
+   "home": "SEA",
+   "away_score": 10,
+   "home_score": 38,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 28,
+   "espn_open_spread": -7.5,
+   "monday_open_street": null,
+   "close_spread": -9.5,
+   "open_total": 45.5,
+   "close_total": 39.5,
+   "street_at_lock": -9.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-nyg-sea.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -10.95,
+   "official_b_line": -11,
+   "model_projected_home_margin": 10.95,
+   "model_signed_error": -17.05,
+   "model_abs_error": 17.05,
+   "official_abs_error": 17,
+   "market_projected_home_margin": 9.5,
+   "market_signed_error": -18.5,
+   "market_abs_error": 18.5,
+   "model_vs_market_spread_gap": 1.45,
+   "shadow_dvoa_blend": {
+    "raw": -11.52,
+    "rounded": -11.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 16.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_NYG": {
+     "prior": 0.87,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.15,
+     "pff": -0.71,
+     "pff_pre": 0,
+     "pff_ytd": -0.74,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.2,
+     "eff": -2.63,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 0.87
+    },
+    "home_SEA": {
+     "prior": 4.81,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.36,
+     "pff": 1.19,
+     "pff_pre": 0,
+     "pff_ytd": 1.87,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.37,
+     "eff": 5.86,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 4.81
+    },
+    "layers_home_minus_away": {
+     "prior": 3.94,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.21,
+     "pff": 1.9,
+     "pff_pre": 0,
+     "pff_ytd": 2.61,
+     "sos": 0,
+     "return": 0,
+     "injury": -0.17
+    },
+    "rating_diff_home_minus_away": 8.49,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0.1,
+    "travel": 0.35,
+    "matchup": 0,
+    "gap": -10.95
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card PASS: SEA -7.5"
+   ],
+   "turnovers": {
+    "NYG": 2,
+    "SEA": 0
+   },
+   "passing": {
+    "NYG": [
+     "J.J. McCarthy 17/30",
+     "Jameis Winston 0/1"
+    ],
+    "SEA": [
+     "Sam Darnold 14/18",
+     "Jalen Milroe 0/1"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": -10.68,
+    "official_b_line": -10.5,
+    "market_spread": -9.5,
+    "same_as_lock": false,
+    "abs_error_raw": 17.32,
+    "abs_error_official": 17.5
+   },
+   "model_ats_at_close": {
+    "result": "W",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "miss",
+   "turnovers_note": "NYG 2, SEA 0",
+   "qb_note": "NYG J.J. McCarthy 17/30 (Dart IR; 2 TO); SEA Darnold 14/18. SEA won 38\u201310."
+  },
+  {
+   "game": "TB@BAL",
+   "espn_id": "401873116",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "M&T Bank Stadium",
+   "away": "TB",
+   "home": "BAL",
+   "away_score": 33,
+   "home_score": 32,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": -1,
+   "espn_open_spread": -6.0,
+   "monday_open_street": null,
+   "close_spread": -2.5,
+   "open_total": 48.5,
+   "close_total": 43.5,
+   "street_at_lock": -2.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-tb-bal.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": 3.8,
+   "official_b_line": 4,
+   "model_projected_home_margin": -3.8,
+   "model_signed_error": -2.8,
+   "model_abs_error": 2.8,
+   "official_abs_error": 3,
+   "market_projected_home_margin": 2.5,
+   "market_signed_error": 3.5,
+   "market_abs_error": 3.5,
+   "model_vs_market_spread_gap": -6.3,
+   "shadow_dvoa_blend": {
+    "raw": 0.83,
+    "rounded": 1,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 0,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_TB": {
+     "prior": 1.27,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.22,
+     "pff": -0.37,
+     "pff_pre": 0,
+     "pff_ytd": -0.27,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.79,
+     "eff": -1.38,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 1.27
+    },
+    "home_BAL": {
+     "prior": -2.76,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.49,
+     "pff": 0.4,
+     "pff_pre": 0,
+     "pff_ytd": -0.41,
+     "sos": 0,
+     "return": 0,
+     "injury": -5.15,
+     "eff": -7.43,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -2.76
+    },
+    "layers_home_minus_away": {
+     "prior": -4.03,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.71,
+     "pff": 0.77,
+     "pff_pre": 0,
+     "pff_ytd": -0.14,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.36
+    },
+    "rating_diff_home_minus_away": -6.05,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0,
+    "travel": 0.25,
+    "matchup": 0,
+    "gap": 3.8
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card dog WATCH: TB +3 (B$ TB -4)"
+   ],
+   "turnovers": {
+    "TB": 1,
+    "BAL": 3
+   },
+   "passing": {
+    "TB": [
+     "Baker Mayfield 35/47"
+    ],
+    "BAL": [
+     "Jacoby Brissett 19/28",
+     "Gage Larvadain 0/1"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 8,
+    "published_at": "2026-12-13T12:49:38.463Z",
+    "b_line": 3.8,
+    "official_b_line": 4,
+    "market_spread": -2.5,
+    "same_as_lock": true,
+    "abs_error_raw": 2.8,
+    "abs_error_official": 3
+   },
+   "model_ats_at_close": {
+    "result": "W",
+    "side": "away",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "strong",
+   "turnovers_note": "TB 1, BAL 3",
+   "qb_note": "BAL Jacoby Brissett 19/28 (Lamar IR; BAL 3 TO); TB Mayfield 35/47. TB won 33\u201332."
+  },
+  {
+   "game": "TEN@DET",
+   "espn_id": "401873117",
+   "window": "SUN_PM",
+   "neutral": false,
+   "venue": "Ford Field",
+   "away": "TEN",
+   "home": "DET",
+   "away_score": 24,
+   "home_score": 31,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 7,
+   "espn_open_spread": -7.5,
+   "monday_open_street": null,
+   "close_spread": -9.5,
+   "open_total": 47.5,
+   "close_total": 53.5,
+   "street_at_lock": -9.5,
+   "lock_frozen_at": "2026-12-13T12:49:27.098Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:49 AM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-ten-det.json",
+   "injury_pulled": "2026-12-11b",
+   "model_home_spread": -18.63,
+   "official_b_line": -18.5,
+   "model_projected_home_margin": 18.63,
+   "model_signed_error": 11.63,
+   "model_abs_error": 11.63,
+   "official_abs_error": 11.5,
+   "market_projected_home_margin": 9.5,
+   "market_signed_error": 2.5,
+   "market_abs_error": 2.5,
+   "model_vs_market_spread_gap": 9.13,
+   "shadow_dvoa_blend": {
+    "raw": -17.67,
+    "rounded": -17.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 10.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-11b",
+    "injury_phase": "FINAL",
+    "away_TEN": {
+     "prior": -4.98,
+     "fa": 0,
+     "draft": 0,
+     "madden": -1.03,
+     "pff": -0.85,
+     "pff_pre": 0,
+     "pff_ytd": -2,
+     "sos": 0,
+     "return": 0,
+     "injury": -3.59,
+     "eff": -12.45,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": -4.98
+    },
+    "home_DET": {
+     "prior": 4.87,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.56,
+     "pff": 0.76,
+     "pff_pre": 0,
+     "pff_ytd": 2,
+     "sos": 0,
+     "return": 0,
+     "injury": -4.17,
+     "eff": 4.02,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 4.87
+    },
+    "layers_home_minus_away": {
+     "prior": 9.85,
+     "fa": 0,
+     "draft": 0,
+     "madden": 1.59,
+     "pff": 1.61,
+     "pff_pre": 0,
+     "pff_ytd": 4,
+     "sos": 0,
+     "return": 0,
+     "injury": -0.58
+    },
+    "rating_diff_home_minus_away": 16.47,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0.41,
+    "travel": -0.25,
+    "matchup": 0,
+    "gap": -18.63
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card PASS: DET -9.5"
+   ],
+   "turnovers": {
+    "TEN": 0,
+    "DET": 0
+   },
+   "passing": {
+    "TEN": [
+     "Cam Ward 29/40"
+    ],
+    "DET": [
+     "Jared Goff 24/33",
+     "Jack Fox 1/1"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-13T15:54:49.661Z",
+    "b_line": -18.54,
+    "official_b_line": -18.5,
+    "market_spread": -9.5,
+    "same_as_lock": false,
+    "abs_error_raw": 11.54,
+    "abs_error_official": 11.5
+   },
+   "model_ats_at_close": {
+    "result": "L",
+    "side": "home",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": false,
+   "model_tied_market": false,
+   "classification": "miss",
+   "turnovers_note": "0 each",
+   "qb_note": "TEN Cam Ward 29/40; DET Goff 24/33; no turnovers. DET won 31\u201324."
+  },
+  {
+   "game": "BUF@GB",
+   "espn_id": "401873122",
+   "window": "SNF",
+   "neutral": false,
+   "venue": "Lambeau Field",
+   "away": "BUF",
+   "home": "GB",
+   "away_score": 40,
+   "home_score": 37,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": -3,
+   "espn_open_spread": -1.5,
+   "monday_open_street": null,
+   "close_spread": 2.5,
+   "open_total": 49.5,
+   "close_total": 51.5,
+   "street_at_lock": 2.5,
+   "lock_frozen_at": "2026-12-14T00:11:49.311Z",
+   "lock_frozen_at_et": "Dec 13, 2026, 7:11 PM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-buf-gb.json",
+   "injury_pulled": "2026-12-13b",
+   "model_home_spread": 3.09,
+   "official_b_line": 3,
+   "model_projected_home_margin": -3.09,
+   "model_signed_error": -0.09,
+   "model_abs_error": 0.09,
+   "official_abs_error": 0,
+   "market_projected_home_margin": -2.5,
+   "market_signed_error": 0.5,
+   "market_abs_error": 0.5,
+   "model_vs_market_spread_gap": -0.59,
+   "shadow_dvoa_blend": {
+    "raw": 1.8,
+    "rounded": 2,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 1,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-13b",
+    "injury_phase": "WORKING-SUN",
+    "away_BUF": {
+     "prior": 5.91,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.11,
+     "pff": -0.32,
+     "pff_pre": 0,
+     "pff_ytd": -0.46,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.2,
+     "eff": 4.04,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 5.91
+    },
+    "home_GB": {
+     "prior": 1.08,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.05,
+     "pff": 0.5,
+     "pff_pre": 0,
+     "pff_ytd": -0.58,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.1,
+     "eff": -1.05,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 1.08
+    },
+    "layers_home_minus_away": {
+     "prior": -4.83,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.06,
+     "pff": 0.82,
+     "pff_pre": 0,
+     "pff_ytd": -0.12,
+     "sos": 0,
+     "return": 0,
+     "injury": -0.9
+    },
+    "rating_diff_home_minus_away": -5.09,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0,
+    "travel": 0,
+    "matchup": 0,
+    "gap": 3.09
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card SNF PASS"
+   ],
+   "turnovers": {
+    "BUF": 2,
+    "GB": 0
+   },
+   "passing": {
+    "BUF": [
+     "Josh Allen 28/34"
+    ],
+    "GB": [
+     "Jordan Love 25/35"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 10,
+    "published_at": "2026-12-14T00:12:02.240Z",
+    "b_line": 3.09,
+    "official_b_line": 3,
+    "market_spread": 2.5,
+    "same_as_lock": true,
+    "abs_error_raw": 0.09,
+    "abs_error_official": 0
+   },
+   "model_ats_at_close": {
+    "result": "W",
+    "side": "away",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": true,
+   "model_tied_market": false,
+   "classification": "strong",
+   "turnovers_note": "BUF 2, GB 0",
+   "qb_note": "SNF: BUF Allen 28/34 (2 TO); GB Love 25/35. BUF won 40\u201337."
+  },
+  {
+   "game": "PIT@JAX",
+   "espn_id": "401873123",
+   "window": "MNF",
+   "neutral": false,
+   "venue": "EverBank Stadium",
+   "away": "PIT",
+   "home": "JAX",
+   "away_score": 9,
+   "home_score": 27,
+   "status": "STATUS_FINAL",
+   "actual_home_margin": 18,
+   "espn_open_spread": -3.0,
+   "monday_open_street": null,
+   "close_spread": -6.0,
+   "open_total": 44.5,
+   "close_total": 36.5,
+   "street_at_lock": -5.5,
+   "lock_frozen_at": "2026-12-15T00:07:54.655Z",
+   "lock_frozen_at_et": "Dec 14, 2026, 7:07 PM ET (America/New_York)",
+   "lock_source": "repo postmortem/locks/2026-w14-pit-jax.json",
+   "injury_pulled": "2026-12-14a",
+   "model_home_spread": -5.72,
+   "official_b_line": -5.5,
+   "model_projected_home_margin": 5.72,
+   "model_signed_error": -12.28,
+   "model_abs_error": 12.28,
+   "official_abs_error": 12.5,
+   "market_projected_home_margin": 6.0,
+   "market_signed_error": -12.0,
+   "market_abs_error": 12.0,
+   "model_vs_market_spread_gap": -0.28,
+   "shadow_dvoa_blend": {
+    "raw": -6.33,
+    "rounded": -6.5,
+    "weight": 0.5,
+    "in_b_line": false
+   },
+   "shadow_abs_error": 11.5,
+   "feature_stack": {
+    "formula": "ourHomeLine = -(eff(home) - eff(away) + HFA + coach + prep + ats + sched + matchup); eff = algorithmBase + fa + draft + madden + pff + pffPre + pffYtd + sos + return + injury. 2025 prior locked at 0 from Week 5; Last-year SOS out.",
+    "injury_pulled": "2026-12-14a",
+    "injury_phase": "WORKING-MON",
+    "away_PIT": {
+     "prior": 3.9,
+     "fa": 0,
+     "draft": 0,
+     "madden": 0.15,
+     "pff": 0.26,
+     "pff_pre": 0,
+     "pff_ytd": 1.08,
+     "sos": 0,
+     "return": 0,
+     "injury": -1.62,
+     "eff": 3.77,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 3.9
+    },
+    "home_JAX": {
+     "prior": 7.47,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.09,
+     "pff": 0.66,
+     "pff_pre": 0,
+     "pff_ytd": 1.62,
+     "sos": 0,
+     "return": 0,
+     "injury": -2.19,
+     "eff": 7.47,
+     "taper": {
+      "N": 3,
+      "n": 3,
+      "wPrior": 0,
+      "wCurr": 1,
+      "retired": true
+     },
+     "current_rating": 7.47
+    },
+    "layers_home_minus_away": {
+     "prior": 3.57,
+     "fa": 0,
+     "draft": 0,
+     "madden": -0.24,
+     "pff": 0.4,
+     "pff_pre": 0,
+     "pff_ytd": 0.54,
+     "sos": 0,
+     "return": 0,
+     "injury": -0.57
+    },
+    "rating_diff_home_minus_away": 3.7,
+    "hfa": 2,
+    "coach": 0,
+    "prep": 0,
+    "ats": 0.01,
+    "travel": 0,
+    "matchup": 0,
+    "gap": -5.72
+   },
+   "feature_stack_source": "postmortem_locks (not reconstructed)",
+   "feature_stack_available": true,
+   "tickets": [],
+   "card_tickets": [
+    "2026-12-10 Thu card MNF dog WATCH: PIT +7 (B$ JAX -5)"
+   ],
+   "turnovers": {
+    "PIT": 1,
+    "JAX": 2
+   },
+   "passing": {
+    "PIT": [
+     "Mason Rudolph 19/30"
+    ],
+    "JAX": [
+     "Trevor Lawrence 17/28"
+    ]
+   },
+   "postlock_line_history": {
+    "version": 12,
+    "published_at": "2026-12-15T00:08:03.764Z",
+    "b_line": -5.72,
+    "official_b_line": -5.5,
+    "market_spread": -6,
+    "same_as_lock": true,
+    "abs_error_raw": 12.28,
+    "abs_error_official": 12.5
+   },
+   "model_ats_at_close": {
+    "result": "L",
+    "side": "away",
+    "line": "official_b_line vs DK close (computed in postmortem)"
+   },
+   "model_beat_market": false,
+   "model_tied_market": false,
+   "classification": "miss",
+   "turnovers_note": "PIT 1, JAX 2",
+   "qb_note": "MNF: PIT Mason Rudolph 19/30; JAX Lawrence 17/28. JAX won 27\u20139."
+  }
+ ],
+ "ablation": {
+  "scope": "W2\u2013W14 locked games n=191 (W1 excluded: n=2; W12 DEN@PIT excluded: no lock/feature stack). W2\u2013W12 rows read from the desk copy (W3\u2013W9 not in this repo), W13 from weeks/2026-W13.json, W14 from this run.",
+  "base_model_mae": 10.089,
+  "market_mae": 9.144,
+  "drop_layer_mae": {
+   "prior": 10.094,
+   "fa": 10.174,
+   "draft": 10.101,
+   "madden": 10.049,
+   "pff": 10.1,
+   "pff_ytd": 9.617,
+   "sos": 10.026,
+   "return": 10.082,
+   "injury": 10.045,
+   "hfa": 10.168,
+   "coach": 10.087,
+   "prep": 10.094,
+   "ats": 10.092,
+   "travel": 10.09,
+   "matchup": 10.089,
+   "sched": 10.089
+  },
+  "half_layer_mae": {
+   "prior": 9.749,
+   "pff_ytd": 9.798,
+   "injury": 10.043,
+   "madden": 10.063,
+   "pff": 10.079
+  },
+  "w14_only_drop_mae": {
+   "prior": 10.379,
+   "pff_ytd": 10.501,
+   "injury": 10.566,
+   "madden": 10.381,
+   "pff": 10.601,
+   "hfa": 11.894,
+   "travel": 10.834,
+   "coach": 10.694,
+   "ats": 10.688
+  },
+  "w14_base": 10.694,
+  "w14_market": 10.467,
+  "whole_model_scale_ex_hfa_pool": {
+   "0.25": 10.095,
+   "0.4": 9.85,
+   "0.5": 9.747,
+   "0.6": 9.692,
+   "0.8": 9.755,
+   "1.0": 10.089
+  },
+  "whole_model_scale_ex_hfa_w14": {
+   "0.25": 10.435,
+   "0.4": 9.996,
+   "0.5": 9.927,
+   "0.6": 10.016,
+   "0.8": 10.244,
+   "1.0": 10.694
+  },
+  "whole_model_scale_ex_hfa_fit_w2_w13": {
+   "0.25": 10.066,
+   "0.4": 9.837,
+   "0.5": 9.731,
+   "0.6": 9.665,
+   "0.8": 9.714,
+   "1.0": 10.037
+  },
+  "grid_rating_x_pffytd": {
+   "0/0": {
+    "fit_w2_w13": 10.237,
+    "w14": 10.599,
+    "pool_w2_w14": 10.265
+   },
+   "0/0.5": {
+    "fit_w2_w13": 10.1,
+    "w14": 10.371,
+    "pool_w2_w14": 10.121
+   },
+   "0/1.0": {
+    "fit_w2_w13": 10.07,
+    "w14": 10.379,
+    "pool_w2_w14": 10.094
+   },
+   "0.25/0": {
+    "fit_w2_w13": 9.823,
+    "w14": 9.91,
+    "pool_w2_w14": 9.83
+   },
+   "0.25/0.5": {
+    "fit_w2_w13": 9.784,
+    "w14": 10.054,
+    "pool_w2_w14": 9.806
+   },
+   "0.25/1.0": {
+    "fit_w2_w13": 9.828,
+    "w14": 10.197,
+    "pool_w2_w14": 9.857
+   },
+   "0.5/0": {
+    "fit_w2_w13": 9.596,
+    "w14": 9.949,
+    "pool_w2_w14": 9.624
+   },
+   "0.5/0.5": {
+    "fit_w2_w13": 9.619,
+    "w14": 10.101,
+    "pool_w2_w14": 9.657
+   },
+   "0.5/1.0": {
+    "fit_w2_w13": 9.706,
+    "w14": 10.254,
+    "pool_w2_w14": 9.749
+   },
+   "1.0/0": {
+    "fit_w2_w13": 9.542,
+    "w14": 10.501,
+    "pool_w2_w14": 9.617
+   },
+   "1.0/0.5": {
+    "fit_w2_w13": 9.73,
+    "w14": 10.595,
+    "pool_w2_w14": 9.798
+   },
+   "1.0/1.0": {
+    "fit_w2_w13": 10.037,
+    "w14": 10.694,
+    "pool_w2_w14": 10.089
+   }
+  },
+  "out_of_sample_w14": {
+   "best_grid_on_fit": "1.0/0",
+   "best_grid_w14": 10.501,
+   "best_whole_on_fit": "0.6",
+   "best_whole_w14": 10.016,
+   "standing_pick_rating025_pffytd0_w14": 9.91,
+   "hindsight_best_grid_w14": "0.25/0",
+   "live_w14": 10.694,
+   "base": 10.694,
+   "market": 10.467,
+   "note": "Tenth blind week. Old standing pick (rating 0.25x, pff_ytd 0): W14 9.910 vs live 10.694 (-0.78), second straight blind win; blind run -0.7, -2.3, -2.1, -0.8, +3.6, +2.6, +1.7, +0.5, -0.7, -0.8 (net +1.0 against). Fit-best grid on W2\u2013W13 was 1.0/0: blind 10.501 vs live (-0.19), third straight blind win for pff_ytd 0. Fit-best whole-model 0.6x won blind (10.016, -0.68), third straight; 0.5x was best blind (9.927)."
+  },
+  "injury_scale_fit_vs_blind_w14": {
+   "x1": {
+    "fit": 10.037,
+    "w14": 10.694,
+    "pool": 10.089
+   },
+   "x0.75": {
+    "fit": 10.016,
+    "w14": 10.611,
+    "pool": 10.063
+   },
+   "x0.5": {
+    "fit": 10.001,
+    "w14": 10.541,
+    "pool": 10.043
+   },
+   "x0": {
+    "fit": 10.001,
+    "w14": 10.566,
+    "pool": 10.045
+   },
+   "big_only_x0.5": {
+    "fit": 10.016,
+    "w14": 10.582,
+    "pool": 10.061
+   }
+  },
+  "injury_helped_by_week": {
+   "2": "7/16",
+   "3": "8/16",
+   "4": "8/15",
+   "5": "5/15",
+   "6": "7/14",
+   "7": "9/14",
+   "8": "8/14",
+   "9": "8/15",
+   "10": "6/13",
+   "11": "4/13",
+   "12": "8/15",
+   "13": "8/14",
+   "14": "7/15"
+  },
+  "injury_live": {
+   "w14_helped": "7/15",
+   "pool_helped": "93/189",
+   "big_terms_ge_1_5_helped_pool": "25/55",
+   "w14_big_terms": [
+    [
+     14,
+     "ATL@CLE",
+     2.35,
+     2.35
+    ],
+    [
+     14,
+     "CHI@MIA",
+     -1.85,
+     -1.85
+    ],
+    [
+     14,
+     "IND@PHI",
+     -1.98,
+     1.98
+    ],
+    [
+     14,
+     "LAC@LV",
+     2.49,
+     -2.49
+    ],
+    [
+     14,
+     "TB@BAL",
+     -3.36,
+     -2.24
+    ]
+   ]
+  },
+  "injury_under_shrunk_base": {
+   "pool": {
+    "injury_x1": 9.83,
+    "injury_x0.5": 9.854,
+    "injury_x0": 9.91
+   },
+   "w14": {
+    "injury_x1": 9.91,
+    "injury_x0.5": 10.192,
+    "injury_x0": 10.504
+   },
+   "w14_helped_shrunk": "11/15"
+  },
+  "hfa_scan": {
+   "h2": {
+    "fit": 10.037,
+    "w14": 10.694,
+    "pool": 10.089
+   },
+   "h1.5": {
+    "fit": 10.003,
+    "w14": 10.994,
+    "pool": 10.08
+   },
+   "h1": {
+    "fit": 9.992,
+    "w14": 11.294,
+    "pool": 10.094
+   },
+   "h0.5": {
+    "fit": 10.0,
+    "w14": 11.594,
+    "pool": 10.125
+   },
+   "h0": {
+    "fit": 10.021,
+    "w14": 11.894,
+    "pool": 10.168
+   }
+  },
+  "gap_buckets_w14": {
+   "<3": {
+    "n": 11,
+    "beat": 6,
+    "model_mae": 10.03,
+    "mkt_mae": 10.36,
+    "ats": null
+   },
+   "3-8": {
+    "n": 3,
+    "beat": 2,
+    "model_mae": 12.82,
+    "mkt_mae": 13.5,
+    "ats": null
+   },
+   "8+": {
+    "n": 1,
+    "beat": 0,
+    "model_mae": 11.63,
+    "mkt_mae": 2.5,
+    "ats": null
+   }
+  },
+  "gap_buckets_w2_w14_locked": {
+   "<3": {
+    "n": 88,
+    "beat": 42,
+    "model_mae": 9.79,
+    "mkt_mae": 9.77,
+    "ats": null
+   },
+   "3-8": {
+    "n": 84,
+    "beat": 39,
+    "model_mae": 9.42,
+    "mkt_mae": 8.9,
+    "ats": null
+   },
+   "8+": {
+    "n": 19,
+    "beat": 3,
+    "model_mae": 14.43,
+    "mkt_mae": 7.34,
+    "ats": null
+   }
+  },
+  "home_margin_nonneutral_w2_w14": {
+   "n": 183,
+   "mean": 0.98
+  },
+  "home_w14": {
+   "n": 15,
+   "wins": 8,
+   "mean": 3.27
+  },
+  "fav_overproj_w14": 1.98,
+  "mkt_fav_overproj_w14": 2.13,
+  "fav_overproj_w2_w14": 2.88,
+  "mean_abs_model_vs_close": {
+   "w14": [
+    6.58,
+    5.27
+   ],
+   "pool": [
+    7.35,
+    5.19
+   ]
+  },
+  "postlock_refreeze_sensitivity": {
+   "lock_mae": 10.694,
+   "postlock_mae": 10.655,
+   "moved": [
+    [
+     "CHI@MIA",
+     16.23,
+     16.14,
+     16,
+     16,
+     10.23,
+     10.14
+    ],
+    [
+     "DEN@NYJ",
+     3.21,
+     3.12,
+     3,
+     3,
+     1.21,
+     1.12
+    ],
+    [
+     "IND@PHI",
+     -4.04,
+     -4.17,
+     -4,
+     -4,
+     31.04,
+     31.17
+    ],
+    [
+     "LAC@LV",
+     -7.45,
+     -7.08,
+     -7.5,
+     -7,
+     30.45,
+     30.08
+    ],
+    [
+     "LAR@SF",
+     -3.76,
+     -4.1,
+     -4,
+     -4,
+     11.24,
+     10.9
+    ],
+    [
+     "NYG@SEA",
+     -10.95,
+     -10.68,
+     -11,
+     -10.5,
+     17.05,
+     17.32
+    ],
+    [
+     "TEN@DET",
+     -18.63,
+     -18.54,
+     -18.5,
+     -18.5,
+     11.63,
+     11.54
+    ]
+   ]
+  },
+  "caveat": "Descriptive. Layers correlated; single drops overstate each. Sandmoney decides weights, Brett approves."
+ },
+ "candidate_changes": [
+  {
+   "feature": "Process: Sunday lock stamp vs later pre-kick model refresh (7 Sunday games)",
+   "bucket": "Process (clarify which snapshot is official)",
+   "confidence": "Strong (process)",
+   "n": 7,
+   "evidence": "Sunday locks were frozen Sun 12/13 7:49 AM ET on injuries 12-11b (Friday FINAL). After the Sun 10:05 AM ET 12-13a pull, the last pre-kick line-history versions moved raw B$ for CHI@MIA 16.23\u219216.14, DEN@NYJ 3.21\u21923.12, IND@PHI \u22124.04\u2192\u22124.17, LAC@LV \u22127.45\u2192\u22127.08, LAR@SF \u22123.76\u2192\u22124.10, NYG@SEA \u221210.95\u2192\u221210.68, TEN@DET \u221218.63\u2192\u221218.54; official changed for LAC@LV (\u22127.5\u2192\u22127) and NYG@SEA (\u221211\u2192\u221210.5). Lock files not re-frozen; graded on the locks. Sensitivity: MAE 10.694 lock vs 10.655 on the later versions. Seventh straight week.",
+   "confirm_if": "",
+   "falsify_if": ""
+  },
+  {
+   "feature": "Shadow DVOA blend source vs lock file (LAC@LV, LAR@SF)",
+   "bucket": "Process (align sources)",
+   "confidence": "Strong (process)",
+   "n": 2,
+   "evidence": "grade_shadow_blend.mjs takes the shadow from the last pre-kick line-history version and the official from the lock. LAC@LV shadow \u22123 (v9) vs \u22123.5 on the lock; LAR@SF \u22122.5 (v10) vs \u22122 on the lock. Same issue as W13 (PHI@ARI, SF@NYG).",
+   "confirm_if": "",
+   "falsify_if": ""
+  },
+  {
+   "feature": "Extreme |model\u2212close| \u22658",
+   "bucket": "PASS / minimum units (keep)",
+   "confidence": "Strong signal",
+   "n": 19,
+   "evidence": "W14 one game: TEN@DET gap +9.13 (B$ DET \u221218.63 vs close \u22129.5), DET won by 7, error 11.63 vs market 2.5 \u2014 falsified. Cumulative 3/19 on error; bucket MAE 14.43 vs 7.34. The Thursday card already passed DET \u22129.5.",
+   "confirm_if": "",
+   "falsify_if": "4+ straight wins vs close"
+  },
+  {
+   "feature": "Spread compression (model too far from zero vs the close)",
+   "bucket": "Monitor; Sandmoney whole-model scale 0.5\u20130.8\u00d7",
+   "confidence": "Emerging signal (third straight blind win for 0.6\u00d7)",
+   "n": 191,
+   "evidence": "W14 mean |model| 6.58 vs |close| 5.27; favorite-frame over-projection +1.98 (market +2.13, so chalk lost broadly this week). Pool W2\u2013W14 +2.88. Whole-model 0.6\u00d7 blind W14 10.016 vs live 10.694 (\u22120.68); won W12 and W13 blind too. 0.5\u00d7 best blind (9.927). Pool scale 0.6\u00d7 9.692 vs 1.0\u00d7 10.089 (in-sample).",
+   "confirm_if": "2021\u201325 backtest shows a stable gain at 0.6\u20130.8\u00d7",
+   "falsify_if": "two straight blind losses for the fit-best scale"
+  },
+  {
+   "feature": "pff_ytd layer",
+   "bucket": "Monitor; Sandmoney half/zero-weight test (overlaps the DVOA shadow) \u2014 top priority",
+   "confidence": "Emerging signal (decrease; the W13 confirm condition \"third straight blind win for pff_ytd 0 or 0.5\" is met)",
+   "n": 191,
+   "evidence": "W14 drop helped (10.694\u219210.501); third straight week. Weekly drop record W5\u2013W14: helped 7, hurt 3. Fit-best grid 1.0/0 blind W14 10.501 vs live. Pool drop 9.617 vs 10.089 (in-sample, correlated with rating). The DVOA shadow (replaces half of the 2026-performance part) beat official by 0.16 this week and 0.45 over 144 games. Not upgraded to Strong because it is correlated with the rating and the shadow test covers similar ground.",
+   "confirm_if": "Sandmoney replay shows pff_ytd 0.5\u00d7 or 0 beats live by \u22650.1/game",
+   "falsify_if": "two straight weeks preferring 1.0"
+  },
+  {
+   "feature": "Injury layer (points)",
+   "bucket": "Decrease candidate \u2192 Sandmoney test at 0.5\u00d7 (no live change)",
+   "confidence": "Emerging signal",
+   "n": 191,
+   "evidence": "W14 helped 7/15 live (10.694 with vs 10.566 without); blind 0.5\u00d7 10.541 beat live by 0.15 \u2014 the first week since W11 that the confirm half (0.5\u00d7 beats live by \u22650.1) fired; the drop half (week \u226560% helped) did not. Under the shrunk base the term helped 11/15 (9.91 with vs 10.504 without). Pool W2\u2013W14 93/189; 10.089 with vs 10.045 without; 0.5\u00d7 10.043. Big terms \u22651.5: 2/5 this week (ATL@CLE, IND@PHI helped; CHI@MIA, LAC@LV, TB@BAL hurt); pool 25/55.",
+   "confirm_if": "Sandmoney 2021\u201325 replay shows 0.5\u00d7 \u2264 live by \u22650.1/game",
+   "falsify_if": "a week helps \u226560% live"
+  },
+  {
+   "feature": "QB-absence term with an experienced replacement",
+   "bucket": "Sandmoney replay (decay by backup track record / Q probability)",
+   "confidence": "Emerging signal (mixed this week; not strengthened)",
+   "n": 10,
+   "evidence": "W14: BAL Lamar IR (1.5) term hurt again in TB@BAL (net \u22123.36 toward TB; TB won by 1; hurt 2.24) \u2014 third BAL Brissett game in the same direction (W11 2.81, W12 2.16). But ATL Penix IR \u2192 Dalton (term helped 2.35 in ATL@CLE), PHI Hurts IR \u2192 Milton/McKee (helped 1.98; PHI lost 27\u20130) and NE Maye OUT \u2192 DeVito (neutral, 0.01) went the other way or flat. MIN@NE: market moved ~9 pts on Maye (open NE \u22124.5 \u2192 MIN \u22124.5); B$ priced 1.5 and was closer (MIN won by 1). Ten team-games since W11: 7 hurt, 2 helped, 1 neutral.",
+   "confirm_if": "replay of QB-out games with \u22652 backup starts shows a decayed term beats live by \u22650.3/game",
+   "falsify_if": "next 3 such games go the term\u2019s way"
+  },
+  {
+   "feature": "Rating + injury stacked on the same side vs the market",
+   "bucket": "Monitor (part of the compression/0.5\u00d7 tests)",
+   "confidence": "Insufficient evidence",
+   "n": 3,
+   "evidence": "LAC@LV: rating +4.43 and injury +2.49 both toward LV (gap 4.45); LAC won by 23 (catastrophe). W13 LAC@TB the same shape (rating +7.58, injury +2.85; right side, far too big). TEN@DET: rating +9.85 and pff_ytd +4.0 toward DET (gap 9.1) falsified. Three games, not a rule.",
+   "confirm_if": "more same-side stacks \u22652 pts each miss the close by \u22655",
+   "falsify_if": "stacks beat the close in the next 5"
+  },
+  {
+   "feature": "HFA 2.0",
+   "bucket": "Monitor; Sandmoney test at 1.0\u20131.5 (low priority)",
+   "confidence": "Insufficient evidence",
+   "n": 183,
+   "evidence": "W14 home 8\u20137 (mean +3.27). W2\u2013W14 non-neutral home margin +0.98 at n=183 (just under the +1.0 line of the W11 rule). HFA scan: fit W2\u2013W13 prefers 1.0 (9.992 vs 10.037); blind W14 prefers 2.0 (10.694 vs 11.294 at 1.0), second straight. Drop-HFA W14 11.894.",
+   "confirm_if": "Sandmoney 2021\u201325 prefers \u22641.5",
+   "falsify_if": "home margin above +1.5 at n\u2265170"
+  },
+  {
+   "feature": "Mid gaps (3\u20138)",
+   "bucket": "Monitor (no lean)",
+   "confidence": "Insufficient evidence",
+   "n": 84,
+   "evidence": "W14 2/3 (12.82 vs 13.5: ATL@CLE, TB@BAL validated; LAC@LV falsified); <3 6/11. Cumulative 3\u20138 39/84.",
+   "confirm_if": ">55% over the next 20",
+   "falsify_if": "\u226445% at n\u226580"
+  },
+  {
+   "feature": "Q designations (0.35)",
+   "bucket": "Review (pooled play rate near implied)",
+   "confidence": "Emerging signal (lean slightly over-priced; W14 on the prior)",
+   "n": 300,
+   "evidence": "W14 non-OL Q rows impact \u22650.2: 25/38 with box stats (66%) vs 65% implied. Several Sunday Qs went OUT in the 12-13a pull after the lock (LAC Henley, IND McGowan); LAR Garrett was cleared as \"played through\" by the 12-14a sheet but has no box stats (box-stat undercount). MIA QB Willis Q (1.5 \u00d7 0.35) sat. W6\u2013W14 200/300 (67%). Snap counts still needed.",
+   "confirm_if": "stays 60\u201370%",
+   "falsify_if": ">75% pooled at n\u2265230: cumulative 67%, not met"
+  },
+  {
+   "feature": "Doubtful = 1.0",
+   "bucket": "Unchanged (supported)",
+   "confidence": "Emerging signal",
+   "n": 40,
+   "evidence": "W14 5/5 Doubtful rows no box stats (MIA Gordon, T. Moore, A. Jackson; LAC Vidal; BAL Bateman). 40/40 (W4, W6\u2013W14).",
+   "confirm_if": "",
+   "falsify_if": "a Doubtful starter plays"
+  },
+  {
+   "feature": "All numeric weights / positional baselines",
+   "bucket": "Unchanged",
+   "confidence": "Strong (process)",
+   "n": 194,
+   "evidence": "No live edits. Changes route through Sandmoney with Brett's approval.",
+   "confirm_if": "",
+   "falsify_if": ""
+  }
+ ],
+ "best": [
+  "BUF@GB",
+  "MIN@NE",
+  "DEN@NYJ",
+  "TB@BAL",
+  "ATL@CLE"
+ ],
+ "worst": [
+  "IND@PHI",
+  "LAC@LV",
+  "NYG@SEA",
+  "PIT@JAX",
+  "TEN@DET"
+ ],
+ "sign_convention": "Spreads home-centric (neg = home fav). actual_margin = home - away. projected_home_margin = -home_spread."
+}

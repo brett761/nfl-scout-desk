@@ -2,6 +2,47 @@
 
 Beliefs about each input. Updated every Tuesday postmortem.
 
+## 2026-W14 (complete — MNF settled) — 2026-12-15
+
+**Headline:** Model MAE **10.69** (n=15, all locked; official rounded 10.63) vs market MAE **10.47**. Lost to the close by 0.23 and won **8/15** head-to-head. Model ATS at close 7-6-2 (2 pushes = official equals close). Signed bias in the home frame -0.94 (market -2.13); home teams 8–7. Fav-frame overprojection **+1.98** (market +2.13): chalk lost for both.
+- Best: BUF@GB **0.09** (SNF), MIN@NE 0.70 (TNF; gap +2.8 confirmed, market over-moved on Maye), DEN@NYJ 1.21, TB@BAL 2.80 (gap −6.3 confirmed), ATL@CLE 5.21 (gap +5.8 confirmed).
+- Worst: IND@PHI **31.04** (PHI −4 lost 0–27), LAC@LV 30.45 (LV −7.5 lost by 23; rating + injury stacked toward LV), NYG@SEA 17.05 (beat the close), PIT@JAX 12.28 (MNF; on the market), TEN@DET 11.63 (8+ gap falsified).
+- **All 15 games locked.** Seven Sunday locks (7:49 AM, injuries 12-11b) differ from the last pre-kick line-history versions after the 12-13a pull; official changed for LAC@LV (−7.5→−7) and NYG@SEA (−11→−10.5). Graded on the lock files. Sensitivity: 10.694 vs 10.655.
+- **Tenth blind test:** standing shrink won blind (9.910 vs 10.694), second straight. Fit-best grid 1.0/0 (10.501) and whole-model 0.6× (10.016) beat live for the third straight week.
+- **pff_ytd:** drop helped a third straight week (10.694→10.501); the W13 confirm condition is met. Top Sandmoney priority; no live change.
+- **Injury layer:** 7/15 (10.694 with vs 10.566 without); blind 0.5× 10.541 beat live by 0.15 (confirm half fired, first time since W11); drop half did not. Pool W2–W14 93/189.
+- **QB-absence terms:** split — ATL (Dalton) helped 2.35, PHI (Milton/McKee) helped 1.98, BAL (Brissett) hurt 2.24 (third time), NE (DeVito) neutral.
+- **8+ gap:** TEN@DET (+9.1) falsified; 3/19.
+- **HFA:** home 8–7, W2–W14 home margin +0.98 (n=183); blind W14 prefers 2.0. Insufficient.
+- **Shadow (post-window):** W14 10.47 vs official 10.63; W5–W14 9.7 vs 10.15 (ATS 64-66-14 vs 70-68-6). KEEP TESTING.
+- **Tickets (Thu card, placement unconfirmed):** CLE −3.5 W, CAR −5.5 W, HOU −3 L, PHI −2.5 L, LV −2.5 L → 2–3, -86.11 USD at listed stakes; CLV +0.4 avg.
+- **No numeric weight edits.**
+
+### Belief deltas
+| Feature | Prior (W13) | Now | Label |
+|---|---|---|---|
+| Team-rating shrink (standing pick) | Won W13 blind; net +1.8 against | Won W14 blind; net +1.0 against | Insufficient evidence |
+| Spread compression (fit-best 0.6×) | Second straight blind win | Third straight blind win | Emerging signal |
+| pff_ytd | W13 prefers 0; 6–3 | W14 prefers 0; 7–3; confirm condition met | Emerging signal (decrease; top Sandmoney priority) |
+| Extreme \|gap\|≥8 | 3/18 | TEN@DET falsified; 3/19 | **Strong signal** |
+| Mid-gap (3–8) | 37/81 | 39/84 | Insufficient evidence |
+| QB-absence term with experienced backup | 6 team-games same direction | W14 split (ATL, PHI helped; BAL hurt; NE neutral) | Emerging signal (not strengthened) |
+| Injury layer | 8/14; pool 86/174 | 7/15; pool 93/189; blind 0.5× −0.15 | Emerging signal (Sandmoney 0.5×) |
+| Stacked injury clusters | 23/50 | 25/55 | Emerging signal |
+| Rating + injury same-side stack | — | LAC@LV, LAC@TB, TEN@DET | Insufficient evidence (new) |
+| HFA 2.0 | +0.78, n=168 | +0.98, n=183 | Insufficient evidence |
+| Q = 0.35 | 67% (W6–W13) | W14 66%; W6–W14 67% | Emerging signal (lean slightly over-priced) |
+| Doubtful = 1.0 | 35/35 | 40/40 | Emerging signal |
+| DVOA blend shadow | W5–W13 9.61 vs 10.1 | W14 10.47 vs 10.63; W5–W14 9.7 vs 10.15 | KEEP TESTING |
+| Lock snapshot | 6 Sunday locks older than the late snapshot | 7 Sunday locks older; official moved in 2 | Strong (process) |
+| Numeric weights / baselines | No edits | **No edits** | Strong (process) |
+
+### What would change minds
+- **pff_ytd 0 / 0.5:** confirm condition met on blind weeks; the Sandmoney replay (≥0.1/game gain) is the gate before Brett decides. Falsify: two straight weeks preferring 1.0.
+- **Spread compression:** three straight blind wins; still needs the 2021–25 backtest.
+- **QB-absence decay:** W14 went 2 helped / 1 hurt / 1 neutral; confirm only via the replay (≥0.3/game on QB-out games with ≥2 backup starts).
+- **Injury 0.5×:** confirm half fired once (W14 −0.15); pool gain only 0.05. Keep testing.
+
 ## 2026-W13 (complete — MNF settled) — 2026-12-08
 
 **Headline:** Model MAE **10.62** (n=14, all locked; official rounded 10.68) vs market MAE **9.21**. Lost to the close by 1.41 and won **4/14** head-to-head. Model ATS at close 6-8-0. Signed bias in the home frame -6.46 (market -6.86); home teams 10–4. Fav-frame overprojection **+2.88** (market -1.36).
