@@ -1,20 +1,20 @@
 {
  "season": 2026,
- "built_at": "2026-12-08T10:47:11-05:00",
- "built_et": "2026-12-08 10:47 AM ET",
+ "built_at": "2026-12-15T10:49:15-05:00",
+ "built_et": "2026-12-15 10:49 AM ET",
  "pool": "2025 PFF REG CSVs (data/pff-raw), players with a grade and >= 200 snaps",
  "sources": [
-  "PFF 2026 rosters by player_id: data/pff-players-2026.sqlite (pulled 2026-12-08 10:07 ET)",
+  "PFF 2026 rosters by player_id: data/pff-players-2026.sqlite (pulled 2026-12-15 10:04 ET)",
   "https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/<id>/roster (live)",
   "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries (live)",
   "data/injury-2026.json (season-ending reserve players ESPN drops from rosters)"
  ],
  "counts": {
-  "active": 925,
-  "moved": 291,
-  "practice_squad": 32,
-  "reserve": 134,
-  "unrostered": 87
+  "active": 918,
+  "moved": 289,
+  "practice_squad": 40,
+  "reserve": 135,
+  "unrostered": 85
  },
  "conflicts": [
   {
@@ -24,16 +24,16 @@
    "espn": "CAR"
   },
   {
-   "pff_id": "39395",
-   "name": "Daniel Jones",
-   "pff": "IND",
-   "espn": "ATL"
-  },
-  {
    "pff_id": "40485",
    "name": "Devin Singletary",
    "pff": "NYG",
    "espn": "KC"
+  },
+  {
+   "pff_id": "29407",
+   "name": "Germaine Pratt",
+   "pff": "IND",
+   "espn": "CLE"
   },
   {
    "pff_id": "56144",
@@ -42,16 +42,16 @@
    "espn": "GB"
   },
   {
-   "pff_id": "10678",
-   "name": "Jihad Ward",
-   "pff": "NYG",
-   "espn": "MIN"
-  },
-  {
    "pff_id": "98780",
    "name": "Mohamoud Diabate",
    "pff": "TEN",
    "espn": "GB"
+  },
+  {
+   "pff_id": "97289",
+   "name": "Reddy Steward",
+   "pff": "DAL",
+   "espn": "NYJ"
   }
  ],
  "overrides": {},
@@ -82,9 +82,9 @@
    "team_2025": "BUF",
    "team_2026": "PHI",
    "roster_status": "active",
-   "source": "pff_id+espn",
+   "source": "pff_id+madden",
    "pff_team": "PHI",
-   "espn_team": "PHI"
+   "espn_team": null
   },
   "55586": {
    "name": "A.J. Terrell",
@@ -521,7 +521,7 @@
    "pos": "ED",
    "team_2025": "MIN",
    "team_2026": "MIN",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "MIN",
    "espn_team": "MIN"
@@ -581,7 +581,7 @@
    "pos": "G",
    "team_2025": "SEA",
    "team_2026": "SEA",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "SEA",
    "espn_team": "SEA"
@@ -750,11 +750,11 @@
    "name": "Austin Deculus",
    "pos": "T",
    "team_2025": "LAC",
-   "team_2026": null,
-   "roster_status": "unrostered",
-   "source": null,
+   "team_2026": "HOU",
+   "roster_status": "practice_squad",
+   "source": "espn_roster",
    "pff_team": null,
-   "espn_team": null
+   "espn_team": "HOU"
   },
   "10715": {
    "name": "Austin Hooper",
@@ -1091,9 +1091,9 @@
    "pos": "LB",
    "team_2025": "WSH",
    "team_2026": "DET",
-   "roster_status": "practice_squad",
-   "source": "espn_roster",
-   "pff_team": null,
+   "roster_status": "active",
+   "source": "pff_id+espn",
+   "pff_team": "DET",
    "espn_team": "DET"
   },
   "55220": {
@@ -1181,7 +1181,7 @@
    "pos": "WR",
    "team_2025": "BUF",
    "team_2026": "SF",
-   "roster_status": "practice_squad",
+   "roster_status": "active",
    "source": "pff_id+espn",
    "pff_team": "SF",
    "espn_team": "SF"
@@ -1452,9 +1452,9 @@
    "team_2025": "LAC",
    "team_2026": "LAC",
    "roster_status": "active",
-   "source": "pff_id+espn",
+   "source": "pff_id+madden",
    "pff_team": "LAC",
-   "espn_team": "LAC"
+   "espn_team": null
   },
   "11791": {
    "name": "Budda Baker",
@@ -1541,7 +1541,7 @@
    "pos": "DI",
    "team_2025": "SF",
    "team_2026": "SF",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "SF",
    "espn_team": "SF"
@@ -1750,11 +1750,11 @@
    "name": "Cameron Mitchell",
    "pos": "CB",
    "team_2025": "IND",
-   "team_2026": "IND",
-   "roster_status": "reserve",
-   "source": "espn_roster",
+   "team_2026": null,
+   "roster_status": "unrostered",
+   "source": null,
    "pff_team": null,
-   "espn_team": "IND"
+   "espn_team": null
   },
   "82387": {
    "name": "Cameron Thomas",
@@ -1811,7 +1811,7 @@
    "pos": "LB",
    "team_2025": "CLE",
    "team_2026": "CLE",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "CLE",
    "espn_team": "CLE"
@@ -1931,7 +1931,7 @@
    "pos": "ED",
    "team_2025": "LV",
    "team_2026": "ATL",
-   "roster_status": "active",
+   "roster_status": "practice_squad",
    "source": "pff_id+espn",
    "pff_team": "ATL",
    "espn_team": "ATL"
@@ -2172,9 +2172,9 @@
    "team_2025": "NE",
    "team_2026": "NE",
    "roster_status": "active",
-   "source": "pff_id+espn",
+   "source": "pff_id+madden",
    "pff_team": "NE",
-   "espn_team": "NE"
+   "espn_team": null
   },
   "79181": {
    "name": "Christian Benford",
@@ -2872,8 +2872,8 @@
    "team_2025": "IND",
    "team_2026": "ATL",
    "roster_status": "practice_squad",
-   "source": "espn (pff disagrees)",
-   "pff_team": "IND",
+   "source": "pff_id+espn",
+   "pff_team": "ATL",
    "espn_team": "ATL"
   },
   "9521": {
@@ -3121,7 +3121,7 @@
    "pos": "HB",
    "team_2025": "DET",
    "team_2026": "HOU",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "HOU",
    "espn_team": "HOU"
@@ -3141,7 +3141,7 @@
    "pos": "DI",
    "team_2025": "ATL",
    "team_2026": "NYJ",
-   "roster_status": "reserve",
+   "roster_status": "active",
    "source": "pff_id+espn",
    "pff_team": "NYJ",
    "espn_team": "NYJ"
@@ -3411,7 +3411,7 @@
    "pos": "LB",
    "team_2025": "LAC",
    "team_2026": "LAC",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "LAC",
    "espn_team": "LAC"
@@ -4241,7 +4241,7 @@
    "pos": "DI",
    "team_2025": "DEN",
    "team_2026": "DEN",
-   "roster_status": "reserve",
+   "roster_status": "active",
    "source": "pff_id+espn",
    "pff_team": "DEN",
    "espn_team": "DEN"
@@ -4410,11 +4410,11 @@
    "name": "Germaine Pratt",
    "pos": "LB",
    "team_2025": "IND",
-   "team_2026": null,
-   "roster_status": "unrostered",
-   "source": "pff_id IND only, not on ESPN roster/injuries/Madden: treated as released",
+   "team_2026": "CLE",
+   "roster_status": "practice_squad",
+   "source": "espn (pff disagrees)",
    "pff_team": "IND",
-   "espn_team": null
+   "espn_team": "CLE"
   },
   "124374": {
    "name": "Gervon Dexter Sr.",
@@ -4531,10 +4531,10 @@
    "pos": "G",
    "team_2025": "NYG",
    "team_2026": "NE",
-   "roster_status": "active",
-   "source": "pff_id+madden",
+   "roster_status": "practice_squad",
+   "source": "pff_id+espn",
    "pff_team": "NE",
-   "espn_team": null
+   "espn_team": "NE"
   },
   "125314": {
    "name": "Grey Zabel",
@@ -4841,9 +4841,9 @@
    "pos": "HB",
    "team_2025": "KC",
    "team_2026": "DET",
-   "roster_status": "reserve",
-   "source": "espn_roster",
-   "pff_team": null,
+   "roster_status": "active",
+   "source": "pff_id+espn",
+   "pff_team": "DET",
    "espn_team": "DET"
   },
   "53587": {
@@ -5372,8 +5372,8 @@
    "team_2025": "WSH",
    "team_2026": "TEN",
    "roster_status": "practice_squad",
-   "source": "espn_roster",
-   "pff_team": null,
+   "source": "pff_id+espn",
+   "pff_team": "TEN",
    "espn_team": "TEN"
   },
   "105989": {
@@ -6011,9 +6011,9 @@
    "pos": "ED",
    "team_2025": "TEN",
    "team_2026": "MIN",
-   "roster_status": "practice_squad",
-   "source": "espn (pff disagrees)",
-   "pff_team": "NYG",
+   "roster_status": "active",
+   "source": "pff_id+espn",
+   "pff_team": "MIN",
    "espn_team": "MIN"
   },
   "147481": {
@@ -6361,7 +6361,7 @@
    "pos": "WR",
    "team_2025": "MIN",
    "team_2026": "MIN",
-   "roster_status": "reserve",
+   "roster_status": "active",
    "source": "pff_id+espn",
    "pff_team": "MIN",
    "espn_team": "MIN"
@@ -7140,11 +7140,11 @@
    "name": "Kelvin Beachum",
    "pos": "T",
    "team_2025": "ARI",
-   "team_2026": null,
-   "roster_status": "unrostered",
-   "source": null,
+   "team_2026": "DET",
+   "roster_status": "practice_squad",
+   "source": "espn_roster",
    "pff_team": null,
-   "espn_team": null
+   "espn_team": "DET"
   },
   "12270": {
    "name": "Kendrick Bourne",
@@ -7751,7 +7751,7 @@
    "pos": "WR",
    "team_2025": "DEN",
    "team_2026": "DEN",
-   "roster_status": "active",
+   "roster_status": "practice_squad",
    "source": "pff_id+espn",
    "pff_team": "DEN",
    "espn_team": "DEN"
@@ -8031,7 +8031,7 @@
    "pos": "S",
    "team_2025": "SF",
    "team_2026": "SF",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "SF",
    "espn_team": "SF"
@@ -8301,7 +8301,7 @@
    "pos": "DI",
    "team_2025": "MIA",
    "team_2026": "MIA",
-   "roster_status": "active",
+   "roster_status": "practice_squad",
    "source": "pff_id+espn",
    "pff_team": "MIA",
    "espn_team": "MIA"
@@ -8370,11 +8370,11 @@
    "name": "Mekhi Becton",
    "pos": "G",
    "team_2025": "LAC",
-   "team_2026": "GB",
-   "roster_status": "active",
-   "source": "pff_id+espn",
+   "team_2026": null,
+   "roster_status": "unrostered",
+   "source": "pff_id GB only, not on ESPN roster/injuries/Madden: treated as released",
    "pff_team": "GB",
-   "espn_team": "GB"
+   "espn_team": null
   },
   "83036": {
    "name": "Mekhi Blackmon",
@@ -8451,7 +8451,7 @@
    "pos": "QB",
    "team_2025": "ATL",
    "team_2026": "ATL",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "ATL",
    "espn_team": "ATL"
@@ -8921,7 +8921,7 @@
    "pos": "WR",
    "team_2025": "MIA",
    "team_2026": "IND",
-   "roster_status": "active",
+   "roster_status": "practice_squad",
    "source": "pff_id+espn",
    "pff_team": "IND",
    "espn_team": "IND"
@@ -9271,7 +9271,7 @@
    "pos": "CB",
    "team_2025": "NYG",
    "team_2026": "NYG",
-   "roster_status": "reserve",
+   "roster_status": "active",
    "source": "pff_id+espn",
    "pff_team": "NYG",
    "espn_team": "NYG"
@@ -9301,7 +9301,7 @@
    "pos": "T",
    "team_2025": "DET",
    "team_2026": "DET",
-   "roster_status": "active",
+   "roster_status": "reserve",
    "source": "pff_id+espn",
    "pff_team": "DET",
    "espn_team": "DET"
@@ -9621,7 +9621,7 @@
    "pos": "S",
    "team_2025": "CLE",
    "team_2026": "BAL",
-   "roster_status": "active",
+   "roster_status": "practice_squad",
    "source": "pff_id+espn",
    "pff_team": "BAL",
    "espn_team": "BAL"
@@ -9630,11 +9630,11 @@
    "name": "Reddy Steward",
    "pos": "CB",
    "team_2025": "DAL",
-   "team_2026": null,
-   "roster_status": "unrostered",
-   "source": "pff_id DAL only, not on ESPN roster/injuries/Madden: treated as released",
+   "team_2026": "NYJ",
+   "roster_status": "practice_squad",
+   "source": "espn (pff disagrees)",
    "pff_team": "DAL",
-   "espn_team": null
+   "espn_team": "NYJ"
   },
   "56065": {
    "name": "Reed Blankenship",
@@ -9991,7 +9991,7 @@
    "pos": "ED",
    "team_2025": "IND",
    "team_2026": "ATL",
-   "roster_status": "reserve",
+   "roster_status": "active",
    "source": "pff_id+espn",
    "pff_team": "ATL",
    "espn_team": "ATL"
@@ -11320,11 +11320,11 @@
    "name": "Tyrique Stevenson",
    "pos": "CB",
    "team_2025": "CHI",
-   "team_2026": "CHI",
-   "roster_status": "active",
+   "team_2026": "MIA",
+   "roster_status": "practice_squad",
    "source": "pff_id+espn",
-   "pff_team": "CHI",
-   "espn_team": "CHI"
+   "pff_team": "MIA",
+   "espn_team": "MIA"
   },
   "6332": {
    "name": "Tyrod Taylor",
@@ -11341,7 +11341,7 @@
    "pos": "HB",
    "team_2025": "NYG",
    "team_2026": "NYG",
-   "roster_status": "reserve",
+   "roster_status": "active",
    "source": "pff_id+espn",
    "pff_team": "NYG",
    "espn_team": "NYG"
