@@ -1,0 +1,280 @@
+{
+  "week": 15,
+  "season": 2026,
+  "game": "SF@LAC",
+  "window": "TNF",
+  "stamp": "2026-12-16b",
+  "phase": "FINAL",
+  "sources": [
+    "https://www.chargers.com/team/injury-report/week/reg-15",
+    "https://www.49ers.com/team/injury-report/week/reg-15",
+    "https://x.com/MaioccoNBCS/status/2133314236617314542",
+    "https://x.com/nwagoner/status/2133314725828317251",
+    "https://x.com/mattbarrows/status/2133317159296364584",
+    "https://www.nfl.com/injuries/league/2026/reg15"
+  ],
+  "source_note": "LAC from the official club table. SF club table had not updated by ~4:50 PM ET; SF designations from the 49ers' official game-status report as relayed verbatim by four beat writers (Maiocco, Wagoner, Branch, Barrows) + ESPN feed. nfl.com Week 15 article 404 at pull.",
+  "pulled_et": "2026-12-16 4:50 PM ET",
+  "raw": "data/injury-valuation/weeks/2026-W15-sf-lac-official-raw.md",
+  "official": {
+    "SF": [
+      {
+        "name": "Deommodore Lenoir",
+        "pos": "CB",
+        "injury": "Knee (MCL sprain)",
+        "practice": "DNP/DNP/-",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "madden",
+        "replacement": "Nate Hobbs (Madden 73, veteran, 43 career starts); Renardo Green (78) opposite, Upton Stout (75) slot",
+        "replacement_quality": "below average",
+        "range": [
+          0.2,
+          0.35
+        ],
+        "desk_impact": 0.25,
+        "opponent": "LAC pass game live (Herbert 272 yds/3 TD W14; McConkey 81, Johnston 78). No separate matchup bump.",
+        "valuation": "Started every game. Q (0.09 live) -> OUT 0.25 auto, kept."
+      },
+      {
+        "name": "Mike Evans",
+        "pos": "WR1",
+        "injury": "Achilles",
+        "practice": "DNP/LP/LP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.6,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Keenan Allen (81) / Demarcus Robinson (76) / Brandin Cooks (74)",
+        "replacement_quality": "good",
+        "range": [
+          0.08,
+          0.18
+        ],
+        "desk_impact": 0.35,
+        "valuation": "WR1 Madden 91 on a short week with an Achilles; P(miss) ~0.4. SF has Kittle, McCaffrey, Samuel and a deep WR room, so full-miss ~0.3. Expected ~0.12 = manual 0.35 x Q 0.35 (was auto 0.5 -> 0.175)."
+      },
+      {
+        "name": "Deebo Samuel Sr.",
+        "pos": "WR2",
+        "injury": "Shoulder",
+        "practice": "LP/LP/LP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.8,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Keenan Allen (81) / Jordan Watkins (73)",
+        "replacement_quality": "good",
+        "range": [
+          0.02,
+          0.06
+        ],
+        "desk_impact": 0.1,
+        "valuation": "Madden 80, limited all week, likely plays. Manual 0.1 x Q 0.35 = 0.035 (was auto 0.2 -> 0.07)."
+      },
+      {
+        "name": "Dre Greenlaw",
+        "pos": "LB (WILL)",
+        "injury": "Neck",
+        "practice": "LP/LP/LP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.7,
+        "on": true,
+        "impact_source": "madden",
+        "replacement": "Garret Wallow (63; on report, no status)",
+        "replacement_quality": "poor",
+        "range": [
+          0.05,
+          0.12
+        ],
+        "desk_impact": 0.25,
+        "scheme": "Next to Warner (98); WILL covers RBs/TEs vs Hampton/Njoku.",
+        "valuation": "Full-miss ~0.25 x P(miss) ~0.3 = 0.08, matches auto 0.25 x 0.35. Kept."
+      },
+      {
+        "name": "Dominick Puni",
+        "pos": "RG",
+        "injury": "Knee",
+        "practice": "LP/LP/LP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.7,
+        "on": true,
+        "impact_source": "madden",
+        "replacement": "Carver Willis / Nick Zakelj (Austen Pleasants on IR)",
+        "replacement_quality": "poor",
+        "range": [
+          0.05,
+          0.12
+        ],
+        "desk_impact": 0.25,
+        "valuation": "New row. RG Madden 87; RT already backup Vederian Lowe (McKivitz IR), so a miss would stack the right side vs Khalil Mack/Tuipulotu. Auto OG 0.25 x 0.35 = 0.0875 kept; cluster risk inside range, not added."
+      },
+      {
+        "name": "Mac Jones",
+        "pos": "QB2",
+        "status": "none",
+        "on": false,
+        "valuation": "Backup QB, no game status -> off (was Q 0.25 pff = 0.09 on SF, never should have priced a QB2)."
+      },
+      {
+        "name": "Nate Hobbs",
+        "pos": "CB",
+        "status": "active (stale IR row)",
+        "on": false,
+        "valuation": "Activated from IR 2026-11-25 (49ers.com) and projected to start for Lenoir (Barrows). Stale IR 0.2 row dropped (+0.2 to SF), offset in part by Lenoir OUT."
+      },
+      {
+        "name": "Gifford, Neal, Stout, Wallow",
+        "status": "none",
+        "on": false,
+        "valuation": "No game status. Not priced."
+      },
+      {
+        "name": "IR rows (Stribling, West, Mustapha, McKivitz, Okuayinonu, Pleasants, Kirk, Halton, D. Robinson, N. Martin, Tonges, Pearsall)",
+        "status": "IR",
+        "on": true,
+        "valuation": "Unchanged."
+      }
+    ],
+    "LAC": [
+      {
+        "name": "Daiyan Henley",
+        "pos": "ILB",
+        "injury": "Knee",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "madden",
+        "replacement": "Troy Dye (71) next to Del'Shawn Phillips (73); Perryman IR",
+        "replacement_quality": "below average",
+        "range": [
+          0.15,
+          0.3
+        ],
+        "desk_impact": 0.2,
+        "opponent": "SF run/RAC offense (McCaffrey, Kittle) stresses ILB coverage; inside range.",
+        "valuation": "Q 0.07 -> OUT 0.2 auto, kept."
+      },
+      {
+        "name": "Kimani Vidal",
+        "pos": "RB3",
+        "injury": "Knee (MCL)",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Omarion Hampton (82) / Keaton Mitchell (76)",
+        "replacement_quality": "fine",
+        "range": [
+          0.0,
+          0.1
+        ],
+        "desk_impact": 0.05,
+        "valuation": "Mislabeled RB1 on the ESPN seed; he is RB3. Doubtful 0.2 -> manual Out 0.05."
+      },
+      {
+        "name": "Derwin James Jr.",
+        "pos": "S",
+        "injury": "Hamstring",
+        "practice": "LP/LP/LP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.5,
+        "on": true,
+        "impact_source": "madden",
+        "replacement": "Tony Jefferson (83) / RJ Mickens (already starting)",
+        "replacement_quality": "average",
+        "range": [
+          0.15,
+          0.3
+        ],
+        "desk_impact": 0.5,
+        "valuation": "On IR with return window open; Q means LAC may activate him by Thu 4 PM ET. Elite S Madden 93. Full-miss 0.5 auto; expected 0.175 at Q 0.35 (was IR 0.5 full on). P(play) ~0.5 argues ~0.25 expected; kept auto inside range. Watch Thursday activation."
+      },
+      {
+        "name": "Tre' Harris",
+        "pos": "WR3",
+        "injury": "Back",
+        "practice": "LP/LP/DNP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.4,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Derius Davis / KeAndre Lambert-Smith (70)",
+        "replacement_quality": "fine",
+        "range": [
+          0.03,
+          0.08
+        ],
+        "desk_impact": 0.15,
+        "valuation": "DNP Wed -> lean out. Full-miss ~0.1. Manual 0.15 x 0.35 = 0.05 (was auto 0.2 -> 0.07)."
+      },
+      {
+        "name": "Travis Burke",
+        "pos": "T (backup)",
+        "injury": "Shoulder",
+        "practice": "LP/LP/FP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.95,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "n/a (backup)",
+        "replacement_quality": "n/a",
+        "range": [
+          0.0,
+          0.03
+        ],
+        "desk_impact": 0.05,
+        "valuation": "New row. Backup tackle Madden 71, FP Wed. Manual 0.05 x 0.35 = 0.02."
+      },
+      {
+        "name": "David Njoku",
+        "pos": "TE1",
+        "practice": "LP/LP/LP",
+        "status": "none",
+        "on": false,
+        "valuation": "No game status -> plays, off (+0.07 to LAC)."
+      },
+      {
+        "name": "Scott Matlock",
+        "status": "none",
+        "on": false,
+        "valuation": "Illness, FP Wed, no status. Not priced."
+      },
+      {
+        "name": "IR rows (Slater, Perryman, B. Thompson, Leonard, Shelley, B. Taylor, Ingold, Penning, Lance, Biadasz)",
+        "status": "IR",
+        "on": true,
+        "valuation": "Unchanged."
+      }
+    ]
+  },
+  "unit_effects": {
+    "SF_secondary": "Lenoir OUT puts Hobbs (73) outside; Stout (no status) stays in the slot. No compounding add: Green/Brown/Sigle healthy.",
+    "SF_offense": "Evans + Samuel both Q and Puni Q: worst case thins WR and the right side OL together, but P(all three miss) is small; no interaction add on the Q rows.",
+    "LAC_defense": "Henley OUT and Perryman IR leave the ILB pair thin vs McCaffrey; James Q (IR-R) could return. Captured individually."
+  },
+  "team_injury_term": {
+    "SF": {
+      "before": -3.62,
+      "after": -3.48
+    },
+    "LAC": {
+      "before": -3.21,
+      "after": -2.8
+    }
+  },
+  "net_injury_swing_toward_LAC": 0.27,
+  "model_note": "Net 0.27 toward LAC (LAC Vidal/Njoku/James re-tiered, Henley Out; SF stale Hobbs IR dropped offsets Lenoir Out). Raw B$ LAC +15.73 -> +15.46 (official SF -15.5 unchanged).",
+  "b_line_home_spread": {
+    "before_raw": 15.73,
+    "after_raw": 15.46,
+    "published": 15.5,
+    "street_dk": 10.5,
+    "ou_dk": 50.5,
+    "shadow_dvoa_blend": 11.94
+  },
+  "confidence": "Moderate"
+}

@@ -77,3 +77,10 @@ Pulled 2026-12-16 10:14 AM ET (America/New_York). Stamp `injury_pulled=2026-12-1
 - ESPN API timestamp 2026-12-16T15:13:24Z.
 
 Sources: ESPN injuries API; Week 14/15 scoreboard.
+
+## 2026-12-16b FINAL (Week 15 TNF SF@LAC)
+
+- Official Wed Game Status pulled ~4:31-4:50 PM ET. LAC from the chargers.com reg-15 table. The SF club table still had Wed blank / UNSPECIFIED at pull, so SF designations come from the 49ers' official game-status report as relayed verbatim by Maiocco, Wagoner, Branch and Barrows, plus the ESPN feed. nfl.com Week 15 article not posted (404).
+- SF: Lenoir CB OUT (auto 0.25, Hobbs starts); Q: Evans WR (manual 0.35), Samuel WR (manual 0.1), Greenlaw LB (auto 0.25), Puni RG (auto 0.25, new row). Mac Jones (QB2) no status, off; stale Nate Hobbs IR row dropped (activated 2026-11-25, starts). Term -3.62 to -3.48.
+- LAC: Henley LB OUT (auto 0.2), Vidal RB3 OUT (manual 0.05); Q: Derwin James S (IR-R, auto 0.5 x 0.35), Tre' Harris WR (manual 0.15, DNP Wed), Burke T (manual 0.05, FP Wed, new row). Njoku no status, off. Term -3.21 to -2.80.
+- Net 0.27 toward LAC: B$ raw LAC +15.73 to +15.46 (official SF -15.5 unchanged) vs consensus SF -10.5 / 50.5. Shadow DVOA blend SF -11.94. B$ total 47.1. Valuation data/injury-valuation/weeks/2026-W15-sf-lac.json. SF/LAC rows TNF-protected. Other clubs on 2026-12-16a WORKING-WED ESPN tags.

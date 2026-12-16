@@ -1,14 +1,16 @@
 {
-  "pulled": "2026-12-16a",
-  "pulled_et": "2026-12-16 10:14 AM ET (America/New_York)",
-  "phase": "WORKING-WED",
+  "pulled": "2026-12-16b",
+  "pulled_et": "2026-12-16 4:50 PM ET (America/New_York)",
+  "phase": "FINAL",
   "sources": [
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-    "https://www.nfl.com/injuries/",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=14&year=2026",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15&year=2026"
+    "https://www.chargers.com/team/injury-report/week/reg-15",
+    "https://www.49ers.com/team/injury-report/week/reg-15",
+    "https://x.com/MaioccoNBCS/status/2133314236617314542",
+    "https://x.com/mattbarrows/status/2133317159296364584",
+    "https://www.nfl.com/injuries/league/2026/reg15",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries"
   ],
-  "note": "WORKING-WED 2026-12-16a (Wednesday AM ESPN refresh; Week 15 open, all 32 clubs play, TNF SF@LAC Thu 12/17 - nfl.com Week 15 TNF Tuesday practice report and Saturday SEA@PHI / CHI@BUF practice reports posted, Game Status blank; Sunday/MNF clubs No Injuries Reported; official designations Wed ~4pm ET) | prior: WORKING-TUE 2026-12-15a (Tuesday ESPN refresh; Week 14 fully FINAL incl. MNF PIT@JAX 27-9, no protects; Week 15 open, all 32 clubs play, TNF SF@LAC Thu 12/17; official sheet Wed ~4pm ET) | prior: WORKING-MON 2026-12-14a (Monday ESPN refresh; Week 14 Sunday slate incl. SNF BUF@GB FINAL; MNF PIT@JAX tonight 8:15 PM ET, PIT/JAX weekly sheet soft-protected) | prior: WORKING-SUN 2026-12-13b (Sunday ~7:15 PM ET SNF pre-kick inactives for BUF/GB over 2026-12-13a). Official Week 15 practice sheet not out until Wed ~4pm ET - ESPN working list only. Finished Week 14 clubs: drop gameday inactive / ruled-out-for-remainder / coach's-decision noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
+  "note": "FINAL 2026-12-16b Week 15 TNF SF@LAC after official Wed Game Status (chargers.com reg-15 table; SF statuses from the 49ers official report as relayed by Maiocco/Wagoner/Branch/Barrows, club table not yet updated at pull). SF OUT: Lenoir CB (auto 0.25); Q: Evans WR (manual 0.35), Samuel WR (manual 0.1), Greenlaw LB (auto 0.25), Puni RG (auto 0.25, new); Mac Jones no status -> off; stale Hobbs IR row dropped (active, starts). LAC OUT: Henley LB (auto 0.2), Vidal RB3 (manual 0.05); Q: Derwin James S (IR-R, auto 0.5), Tre' Harris WR (manual 0.15), Burke T (manual 0.05, new); Njoku no status -> off. SF/LAC rows TNF-protected: later ESPN reseeds must not soften them. Other clubs unchanged from 2026-12-16a WORKING-WED (ESPN tags as-is). Doubtful 1.0. Standing manuals preserved. | prior: WORKING-WED 2026-12-16a (Wednesday AM ESPN refresh; Week 15 open, all 32 clubs play, TNF SF@LAC Thu 12/17 - nfl.com Week 15 TNF Tuesday practice report and Saturday SEA@PHI / CHI@BUF practice reports posted, Game Status blank; Sunday/MNF clubs No Injuries Reported; official designations Wed ~4pm ET) | prior: WORKING-TUE 2026-12-15a (Tuesday ESPN refresh; Week 14 fully FINAL incl. MNF PIT@JAX 27-9, no protects; Week 15 open, all 32 clubs play, TNF SF@LAC Thu 12/17; official sheet Wed ~4pm ET) | prior: WORKING-MON 2026-12-14a (Monday ESPN refresh; Week 14 Sunday slate incl. SNF BUF@GB FINAL; MNF",
   "espn_timestamp": "2026-12-16T15:13:24Z",
   "teams": {
     "ARI": [
@@ -483,7 +485,7 @@
         "name": "Dorian Strong",
         "pos": "DEPTH",
         "status": "NFI",
-        "note": "FINAL TNF. Neck \u2014 reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
+        "note": "FINAL TNF. Neck — reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872932",
         "on": true
       }
@@ -753,7 +755,7 @@
         "on": true,
         "impact": 0.25,
         "impact_source": "manual",
-        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone \u2014 fills missing auto at tier cap."
+        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone — fills missing auto at tier cap."
       },
       {
         "name": "Noah Sewell",
@@ -898,7 +900,7 @@
         "name": "Kendrick Green",
         "pos": "OG",
         "status": "IR",
-        "note": "ir Explicit impact 0 \u2014 depth IR; no pos_base fallthrough.",
+        "note": "ir Explicit impact 0 — depth IR; no pos_base fallthrough.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0,
@@ -1131,7 +1133,7 @@
         "name": "Seth McLaughlin",
         "pos": "C",
         "status": "QUESTIONABLE",
-        "note": "Seth McLaughlin \u2014 official Friday Game Status QUESTIONABLE (nfl.com Week 14 report 12/11); not on ESPN list at pull.",
+        "note": "Seth McLaughlin — official Friday Game Status QUESTIONABLE (nfl.com Week 14 report 12/11); not on ESPN list at pull.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1881,52 +1883,46 @@
       {
         "name": "Derwin James Jr.",
         "pos": "S",
-        "status": "IR",
-        "note": "James (hamstring) was a limited participant in Tuesday's practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "QUESTIONABLE",
+        "note": "Official Wed FINAL Questionable (LP/LP/LP); on IR with return window open (IR-R), must be activated by Thursday 4 PM ET. Elite S (Madden 93) vs Tony Jefferson (83) / RJ Mickens already starting. P(play) ~0.5. Full-miss 0.5 auto; Q 0.35 x 0.5 = 0.175 (was IR 0.5 full). Auto kept.",
+        "source": "https://www.chargers.com/team/injury-report/week/reg-15",
         "on": true,
         "impact": 0.5,
-        "impact_source": "madden"
+        "impact_source": "madden",
+        "injury": "Hamstring"
       },
       {
         "name": "Daiyan Henley",
         "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Henley (knee) did not practice Tuesday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL Out (DNP x3). Starting ILB Madden 81, green-dot/coverage LB; replacement Troy Dye (71) next to Del'Shawn Phillips (73), Perryman on IR. Real drop vs a McCaffrey/Kittle run-and-RAC offense. Auto 0.2 kept (Q 0.07 -> Out 0.2).",
+        "source": "https://www.chargers.com/team/injury-report/week/reg-15",
         "on": true,
         "impact": 0.2,
-        "impact_source": "madden"
+        "impact_source": "madden",
+        "injury": "Knee"
       },
       {
         "name": "Kimani Vidal",
-        "pos": "RB1",
-        "status": "DOUBTFUL",
-        "note": "Vidal (knee) did not participate at the Chargers' practice Tuesday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "pos": "DEPTH",
+        "status": "OUT",
+        "note": "Official Wed FINAL Out (DNP x3). RB3 behind Omarion Hampton (82) and Keaton Mitchell (76), mislabeled RB1 on the ESPN seed. Manual 0.05 vs auto 0.2 (Doubtful 0.2 -> Out 0.05).",
+        "source": "https://www.chargers.com/team/injury-report/week/reg-15",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "David Njoku",
-        "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Njoku (shoulder) was a limited participant in Tuesday's practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
+        "impact": 0.05,
+        "impact_source": "manual",
+        "injury": "Knee (MCL)"
       },
       {
         "name": "Tre' Harris",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Harris (back) was a limited participant in Tuesday's practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Official Wed FINAL Questionable (LP/LP/DNP). WR3 Madden 74; DNP Wednesday -> lean out (P(miss) ~0.6). Replacement Derius Davis / KeAndre Lambert-Smith (70). Full-miss ~0.1 -> expected 0.06. Manual 0.15 x Q 0.35 = 0.05 (was auto 0.2 -> 0.07).",
+        "source": "https://www.chargers.com/team/injury-report/week/reg-15",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
+        "impact": 0.15,
+        "impact_source": "manual",
+        "injury": "Back"
       },
       {
         "name": "Denzel Perryman",
@@ -2003,6 +1999,17 @@
         "on": true,
         "impact": 0.2,
         "impact_source": "madden"
+      },
+      {
+        "name": "Travis Burke",
+        "pos": "DEPTH",
+        "status": "QUESTIONABLE",
+        "injury": "Shoulder",
+        "note": "Official Wed FINAL Questionable (LP/LP/FP). Backup tackle Madden 71 behind Alt/Pipkins; full practice Wednesday -> plays. Manual 0.05 x Q 0.35 = 0.02.",
+        "source": "https://www.chargers.com/team/injury-report/week/reg-15",
+        "on": true,
+        "impact": 0.05,
+        "impact_source": "manual"
       }
     ],
     "LAR": [
@@ -3174,24 +3181,15 @@
     ],
     "SF": [
       {
-        "name": "Mac Jones",
-        "pos": "DEPTH",
-        "status": "QUESTIONABLE",
-        "note": "Jones (ankle) was a limited participant at the 49ers' practice Tuesday, Cam Inman of The San Jose Mercury News reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "pff"
-      },
-      {
         "name": "Deommodore Lenoir",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Kyle Shanahan confirmed Tuesday that Lenoir sustained an MCL sprain in Sunday's win over the Rams and has yet to rule him out for Week 15, Nick Wagoner of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL Out (DNP/DNP/DNP per club table Mon-Tue; ruled out Wed). Starting outside CB (Madden 82), started every game. Replacement Nate Hobbs (73, veteran, 43 career starts) with Renardo Green (78) opposite and Upton Stout (75, no status) in the slot. Herbert/McConkey/Johnston pass game is live (272 yds W14), but no extra matchup add. Auto 0.25 kept (Q 0.09 -> Out 0.25).",
+        "source": "https://www.49ers.com/team/injury-report/week/reg-15",
         "on": true,
         "impact": 0.25,
-        "impact_source": "madden"
+        "impact_source": "madden",
+        "injury": "Knee (MCL sprain)"
       },
       {
         "name": "De'Zhaun Stribling",
@@ -3205,31 +3203,34 @@
         "name": "Deebo Samuel Sr.",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "San Francisco head coach Kyle Shanahan said that Samuel (shoulder) will be listed as a limited participant in Tuesday's practice, Matt Barrows of The Athletic reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Official Wed FINAL Questionable (LP/LP/LP). WR2 Madden 80, also KR; P(play) ~0.8. Full-miss ~0.15 with Allen/Robinson behind him. Manual 0.1 x Q 0.35 = 0.035 (was auto 0.2 -> 0.07).",
+        "source": "https://www.49ers.com/team/injury-report/week/reg-15",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
+        "impact": 0.1,
+        "impact_source": "manual",
+        "injury": "Shoulder"
       },
       {
         "name": "Mike Evans",
         "pos": "WR1",
         "status": "QUESTIONABLE",
-        "note": "San Francisco head coach Kyle Shanahan said that Evans (Achilles) will practice on a limited basis Tuesday, Matt Barrows of The Athletic reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Official Wed FINAL Questionable (DNP/LP/LP). WR1 Madden 91; Achilles on a short week, P(play) ~0.6. SF WR room deep (Samuel 80, Allen 81, Robinson 76, Cooks 74) plus Kittle/McCaffrey, so full-miss value ~0.3 not 0.5. Manual 0.35 x Q 0.35 = 0.12 (was auto 0.5 -> 0.175).",
+        "source": "https://www.49ers.com/team/injury-report/week/reg-15",
         "on": true,
-        "impact": 0.5,
-        "impact_source": "madden"
+        "impact": 0.35,
+        "impact_source": "manual",
+        "injury": "Achilles"
       },
       {
         "name": "Dre Greenlaw",
         "pos": "LB",
         "status": "QUESTIONABLE",
-        "note": "Greenlaw (neck) was listed as a limited participant on Monday's estimated practice report, Cam Inman of The San Jose Mercury News reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Official Wed FINAL Questionable (LP/LP/LP). WLB Madden 85 next to Warner (98); replacement Garret Wallow (63, on the report, no status) is a big drop. P(miss) ~0.3 x ~0.25 full value -> ~0.08, matches auto 0.25 x Q 0.35 = 0.0875. Auto kept.",
+        "source": "https://www.49ers.com/team/injury-report/week/reg-15",
         "on": true,
         "impact": 0.25,
-        "impact_source": "madden"
+        "impact_source": "madden",
+        "injury": "Neck"
       },
       {
         "name": "C.J. West",
@@ -3276,16 +3277,6 @@
         "note": "Pleasants (knee) is questionable for Sunday's game against Seattle.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Nate Hobbs",
-        "pos": "CB1",
-        "status": "IR",
-        "note": "Hobbs (groin) has been downgraded to out for Sunday night's game against the Vikings.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
       },
       {
         "name": "Christian Kirk",
@@ -3338,6 +3329,17 @@
         "on": true,
         "impact": 0.25,
         "impact_source": "pff"
+      },
+      {
+        "name": "Dominick Puni",
+        "pos": "OG",
+        "status": "QUESTIONABLE",
+        "injury": "Knee",
+        "note": "Official Wed FINAL Questionable (LP/LP/LP). Starting RG Madden 87; backup RG Austen Pleasants is on IR, so next man is Carver Willis/Nick Zakelj, and RT is already backup Vederian Lowe (McKivitz IR): right-side OL cluster. P(miss) ~0.3. Auto OG 0.25 x Q 0.35 = 0.0875 kept (the cluster risk is inside the range, not added).",
+        "source": "https://www.49ers.com/team/injury-report/week/reg-15",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
       }
     ],
     "TB": [
@@ -3721,5 +3723,5 @@
       }
     ]
   },
-  "stamp": "2026-12-16a"
+  "stamp": "2026-12-16b"
 }
