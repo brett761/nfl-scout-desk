@@ -1,0 +1,285 @@
+{
+ "week": 15,
+ "season": 2026,
+ "window": "Saturday SEA@PHI (5:00 PM ET) & CHI@BUF (8:20 PM ET); Sunday 1:00 / 4:05 / 4:25 ET; SNF DET@MIN; MNF NE@KC. TNF SF@LAC FINAL (SF 31, LAC 21).",
+ "phase": "FINAL",
+ "injury_pulled": "2026-12-18b",
+ "pulled_et": "2026-12-18 4:22 PM ET (America/New_York)",
+ "espn_timestamp": "2026-12-18T21:20:52Z",
+ "method": "skill nfl-injury-spread-valuation: base position value x quality x role, replacement drop-off, status probability (Out/Doubtful 1.0, Q 0.35 shaded by practice via manual impact), unit interactions; desk auto Madden-first prior compared with full valuation. Official club Friday Game Status (18 Sunday clubs) + nfl.com Saturday Game Status (SEA/PHI/CHI/BUF) applied over ESPN where it differed; no rumor moves.",
+ "sources": {
+  "espn": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries (timestamp 2026-12-18T21:20:52Z)",
+  "nfl_com": "https://www.nfl.com/injuries/league/2026/reg15 (Saturday SEA@PHI & CHI@BUF official Game Status carried; Sunday Game Status blank on nfl.com at pull)",
+  "club_reports": "<club>.com/team/injury-report via curl ~4:20-4:28 PM ET: 18 of 24 Sunday clubs posted official Friday Game Status (ATL, BAL, CAR, CIN, DAL, DET, GB, HOU, IND, JAX, LAR, MIA, MIN, NYG, NYJ, PIT, TB, TEN); raw /workspace/nfl-w15-fri/"
+ },
+ "source_gaps": [
+  "ARI, CLE, DEN, LV, NO, WSH club Friday Game Status not posted at pull (Fri column blank / UNSPECIFIED); ESPN Friday tags followed as-is",
+  "NE, KC (MNF) on Thu-Sat schedule; official Game Status posts Saturday ~4 PM ET",
+  "SF, LAC TNF FINAL (SF 31, LAC 21); gameday leftovers dropped, multi-week OUT + IR/PUP/NFI kept"
+ ],
+ "report_cards": {
+  "JAX QB Trevor Lawrence OUT": {
+   "player": "Trevor Lawrence",
+   "position": "QB1",
+   "injury": "concussion (protocol, short week after MNF win vs PIT)",
+   "game_status": "OUT (DNP Wed/Thu/Fri; official JAX club report + ESPN Out)",
+   "p_play": "0",
+   "replacement": "Quinn Ewers (2025 7th-rd pick, 1-2 in 3 rookie starts w/ MIA, 66.3% / 3 TD / 3 INT; 3 pass attempts in 2026)",
+   "replacement_quality": "backup / young developmental",
+   "desk_impact_auto": "1.5 madden (at desk QB cap 1.5; was Q 0.35x1.5=0.53 in 18a -> now OUT 1.50, +0.97 net)",
+   "full_valuation": "true market drop ~2.5-3.5 pts (street moved HOU -3 -> -3.5/-4, O/U 42.5 -> 40.5); held at desk QB cap 1.5 per convention",
+   "manual": "none (auto 1.5 already at desk QB cap)",
+   "line_effect": "JAX term -2.55 -> -3.69 (-1.14); JAX@HOU B$ official moves JAX -3 -> JAX -2 (market HOU -3.5/-4)",
+   "confidence": "High"
+  },
+  "CIN QB Joe Burrow CLEARED": {
+   "player": "Joe Burrow",
+   "position": "QB1",
+   "injury": "ribs (soreness)",
+   "game_status": "CLEARED (LP Thu/Fri, no Game Status on official CIN report; Zac Taylor: 'good to go'; ESPN Active)",
+   "p_play": "1.0",
+   "desk_impact_auto": "was Q (manual 0.75 x 0.35 = 0.26 in 18a) -> now 0.00",
+   "full_valuation": "full go; no lingering spread discount warranted",
+   "manual": "none (off the sheet)",
+   "line_effect": "CIN term -1.73 -> -1.47 (+0.26); CIN@CAR B$ raw 5.29 -> 5.58 (official CIN -5.5)",
+   "confidence": "High"
+  },
+  "MIA QB Malik Willis QUESTIONABLE": {
+   "player": "Malik Willis",
+   "position": "QB1",
+   "injury": "groin",
+   "game_status": "QUESTIONABLE (LP Wed/Thu/Fri on official MIA club report; ESPN still tags IR)",
+   "p_play": "~0.60",
+   "replacement": "Kyle McCord (started W13)",
+   "replacement_quality": "rookie-grade",
+   "desk_impact_auto": "18a had IR 1.5 full; official Q 0.35 x 1.5 = 0.53",
+   "full_valuation": "Willis->McCord drop ~1.5-2.5, P(miss) ~0.40 -> expected ~0.6-1.0; held at desk QB cap 1.5 (=0.53) per convention",
+   "manual": "1.5 (held at desk QB cap)",
+   "line_effect": "MIA term -4.75 -> -3.90 (+0.85); MIA@GB B$ official GB -15 -> GB -14.5",
+   "confidence": "Low-Moderate"
+  },
+  "HOU LT Aireontae Ersery Q + RT Trent Brown Q + OG Ed Ingram OUT": {
+   "player": "Aireontae Ersery / Trent Brown / Ed Ingram",
+   "position": "LT / RT / OG",
+   "injury": "groin / finger / ankle",
+   "game_status": "QUESTIONABLE (FP Fri) / QUESTIONABLE (FP Fri) / OUT (DNP x3)",
+   "p_play": "~0.80 / ~0.80 / 0",
+   "replacement": "HOU backup guard for Ingram; both starting tackles trending to play after FP Friday",
+   "desk_impact_auto": "18a carried W14 two-tackle-OUT manual 0.5 on Ersery; reset to 0.25 (0.09 at Q) + Brown 0.07 + Ingram OUT 0.20 = 0.36",
+   "full_valuation": "two-tackle-OUT unit interaction retired after both went FP Fri; Ingram OUT is standard interior OL loss (~0.20)",
+   "manual": "Ersery reset 0.5 -> 0.25",
+   "line_effect": "HOU term -3.14 -> -3.28 (-0.14 net with Ingram/Klein OUT offsetting Ersery reset)",
+   "confidence": "Moderate"
+  },
+  "GB Micah Parsons, Josh Jacobs, Lukas Van Ness CLEARED": {
+   "player": "Micah Parsons / Josh Jacobs / Lukas Van Ness",
+   "position": "EDGE / RB1 / EDGE",
+   "injury": "knee / finger-quad-illness / toe-biceps",
+   "game_status": "CLEARED (all LP Fri, no Game Status on official GB club report; ESPN still had Q)",
+   "p_play": "1.0 / 1.0 / 1.0",
+   "full_valuation": "clearing all three restores +0.35 pts to GB (offset slightly by Collin Oliver OUT)",
+   "manual": "none (cleared off sheet)",
+   "line_effect": "GB term -2.88 -> -2.60 (+0.28)",
+   "confidence": "High"
+  },
+  "TB S Antoine Winfield Jr. OUT + RB Bucky Irving OUT": {
+   "player": "Antoine Winfield Jr. / Bucky Irving",
+   "position": "S / RB1",
+   "injury": "ankle / ankle-personal",
+   "game_status": "OUT / OUT (both DNP x3, official TB club report + ESPN Out)",
+   "p_play": "0 / 0",
+   "desk_impact_auto": "Winfield 0.5 + Irving 0.25 = 0.75 (up from Q 0.26 in 18a)",
+   "full_valuation": "All-Pro safety + lead RB out vs NO; auto 0.75 in range (0.6-0.9)",
+   "manual": "none (auto held)",
+   "line_effect": "TB term -1.42 -> -1.97 (-0.55); NO@TB B$ raw -9.33 -> -9.05 (official stays TB -9)",
+   "confidence": "High"
+  },
+  "BAL EDGE Trey Hendrickson IR + CB Nate Wiggins OUT; WR Zay Flowers & IDL Nnamdi Madubuike CLEARED": {
+   "player": "Trey Hendrickson / Nate Wiggins / Zay Flowers / Nnamdi Madubuike",
+   "position": "EDGE / CB1 / WR1 / IDL",
+   "game_status": "IR / OUT / CLEARED / CLEARED",
+   "desk_impact_auto": "Hendrickson 0.5 + Wiggins 0.25 + Keyon Martin OUT 0.20, offset by Flowers & Madubuike cleared",
+   "full_valuation": "BAL defensive attrition deepens (term -5.68, near -6 cap); auto in range",
+   "manual": "none (auto held)",
+   "line_effect": "BAL term -5.34 -> -5.68 (-0.34); BAL@PIT official stays PIT -12.5",
+   "confidence": "Moderate-High"
+  },
+  "LAR EDGE Myles Garrett Q; RB Kyren Williams & CB Trent McDuffie CLEARED": {
+   "player": "Myles Garrett / Kyren Williams / Trent McDuffie",
+   "position": "EDGE / RB1 / CB1",
+   "game_status": "QUESTIONABLE (DNP Wed/Thu, LP Fri) / CLEARED / CLEARED",
+   "desk_impact_auto": "Garrett 0.5 x Q 0.35 = 0.18; McDuffie cleared (+0.18); Speights/Wallace OUT",
+   "full_valuation": "Garrett LP Fri -> P(miss) ~0.35-0.45, expected ~0.20-0.25 -> auto 0.18 in range",
+   "manual": "none (auto held)",
+   "line_effect": "LAR term -4.53 -> -4.52 (+0.01); DAL@LAR official stays LAR -9",
+   "confidence": "Moderate"
+  },
+  "LV TE Brock Bowers Q / PIT C Zach Frazier CLEARED / CAR CB Jaycee Horn & LT Ikem Ekwonu Q / MIN TE T.J. Hockenson Q / CLE RB Quinshon Judkins OUT": {
+   "full_valuation": "LV Bowers held at manual 0.25 (Q=0.09, LV Fri report unposted); PIT Frazier cleared (+0.09); CAR Horn IR->Q and Ekwonu OUT->Q (+0.29 combined, offset by P. Jones/F. Franks OUT); MIN Hockenson Q (LP Thu/Fri, auto 0.25x0.35=0.09 in range); CLE Judkins & Mike Hall Jr. OUT (-0.50 total).",
+   "manual": "LV Bowers 0.25 carried; all others auto held",
+   "confidence": "Moderate"
+  }
+ },
+ "team_injury_terms_working_to_final": {
+  "ARI": {
+   "working": -3.54,
+   "final": -3.54,
+   "delta": 0.0
+  },
+  "ATL": {
+   "working": -3.62,
+   "final": -3.42,
+   "delta": 0.2
+  },
+  "BAL": {
+   "working": -5.34,
+   "final": -5.68,
+   "delta": -0.34
+  },
+  "BUF": {
+   "working": -1.49,
+   "final": -1.49,
+   "delta": 0.0
+  },
+  "CAR": {
+   "working": -4.02,
+   "final": -4.05,
+   "delta": -0.03
+  },
+  "CHI": {
+   "working": -3.28,
+   "final": -3.28,
+   "delta": 0.0
+  },
+  "CIN": {
+   "working": -1.73,
+   "final": -1.47,
+   "delta": 0.26
+  },
+  "CLE": {
+   "working": -1.82,
+   "final": -2.32,
+   "delta": -0.5
+  },
+  "DAL": {
+   "working": -1.71,
+   "final": -1.62,
+   "delta": 0.09
+  },
+  "DEN": {
+   "working": -1.68,
+   "final": -1.68,
+   "delta": 0.0
+  },
+  "DET": {
+   "working": -5.02,
+   "final": -5.29,
+   "delta": -0.27
+  },
+  "GB": {
+   "working": -2.88,
+   "final": -2.6,
+   "delta": 0.28
+  },
+  "HOU": {
+   "working": -3.14,
+   "final": -3.28,
+   "delta": -0.14
+  },
+  "IND": {
+   "working": -2.58,
+   "final": -3.01,
+   "delta": -0.43
+  },
+  "JAX": {
+   "working": -2.55,
+   "final": -3.69,
+   "delta": -1.14
+  },
+  "KC": {
+   "working": -2.27,
+   "final": -2.36,
+   "delta": -0.09
+  },
+  "LAC": {
+   "working": -2.6,
+   "final": -2.6,
+   "delta": 0.0
+  },
+  "LAR": {
+   "working": -4.53,
+   "final": -4.52,
+   "delta": 0.01
+  },
+  "LV": {
+   "working": -1.09,
+   "final": -1.25,
+   "delta": -0.16
+  },
+  "MIA": {
+   "working": -4.75,
+   "final": -3.9,
+   "delta": 0.85
+  },
+  "MIN": {
+   "working": -2.06,
+   "final": -2.04,
+   "delta": 0.02
+  },
+  "NE": {
+   "working": -4.63,
+   "final": -5.17,
+   "delta": -0.54
+  },
+  "NO": {
+   "working": -2.36,
+   "final": -2.62,
+   "delta": -0.26
+  },
+  "NYG": {
+   "working": -2.4,
+   "final": -2.62,
+   "delta": -0.22
+  },
+  "NYJ": {
+   "working": -2.1,
+   "final": -2.03,
+   "delta": 0.07
+  },
+  "PHI": {
+   "working": -4.52,
+   "final": -4.52,
+   "delta": 0.0
+  },
+  "PIT": {
+   "working": -1.55,
+   "final": -1.87,
+   "delta": -0.32
+  },
+  "SEA": {
+   "working": -2.51,
+   "final": -2.51,
+   "delta": 0.0
+  },
+  "SF": {
+   "working": -3.18,
+   "final": -3.35,
+   "delta": -0.17
+  },
+  "TB": {
+   "working": -1.42,
+   "final": -1.97,
+   "delta": -0.55
+  },
+  "TEN": {
+   "working": -2.96,
+   "final": -2.69,
+   "delta": 0.27
+  },
+  "WSH": {
+   "working": -3.4,
+   "final": -3.74,
+   "delta": -0.34
+  }
+ }
+}
