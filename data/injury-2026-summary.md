@@ -1,69 +1,122 @@
-# 2026 NFL injuries — Scout desk Week 15 WORKING-SUN (Sunday/SNF/MNF card)
+# 2026 NFL injuries — Scout desk Week 15 MNF / Week 16 WORKING-MON
 
-Pulled 2026-12-20 10:14 AM ET (America/New_York). Stamp injury_pulled=2026-12-20a **WORKING-SUN** Sunday AM refresh (prior seed 2026-12-19a WORKING-SAT). Finished clubs TNF SF@LAC and Sat SEA@PHI / CHI@BUF held verbatim from 2026-12-19a; Sunday clubs and MNF NE@KC follow nfl.com official Game Status (MNF Game Status now posted). No rumor designations.
+Pulled 2026-12-21 10:11 AM ET (America/New_York). Stamp `injury_pulled=2026-12-21a` **WORKING-MON** Monday ESPN refresh (prior seed 2026-12-20b WORKING-SUN). Week 15 Sunday/SNF FINAL; NE@KC MNF tonight (NE/KC sheet protected); Week 16 board open, no byes, TNF HOU@PHI Thu 12/24. No rumor designations.
 
-## Material designation flips vs 2026-12-19a WORKING-SAT
+## Material designation flips vs 2026-12-20b WORKING-SUN
 
-- **NE Caleb Lomu** (RT): DOUBTFUL → OUT
-- **KC Jaylon Moore** (RT): NEW QUESTIONABLE
-- **KC Bryson Eason** (IDL): NEW QUESTIONABLE
-- **IND Justin Walley** (CB1): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
-- **IND Micheal Clemons** (EDGE1): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
-- **KC Jaydn Ott** (RB1): CLEARED off sheet (was QUESTIONABLE)
-- **NE Rhamondre Stevenson** (RB1): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
-- **NE Matt Pryor** (RT): CLEARED off sheet (was QUESTIONABLE)
-- **NE Darius Muasau** (LB): CLEARED off sheet (was QUESTIONABLE)
-- **NE Morgan Moses** (RT): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
-- **NE Reggie Gilliam** (DEPTH): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
-- **NE Will Campbell** (RT): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
-- **NE Cory Durden** (IDL): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
+- **BAL Bilhal Kone** (CB1): QUESTIONABLE → IR
+- **BAL Devontez Walker** (WR2): OUT → IR
+- **CAR Ikem Ekwonu** (RT): QUESTIONABLE → OUT impact=0.2
+- **CAR Feleipe Franks** (TE1): OUT → IR
+- **CAR Jaycee Horn** (CB1): QUESTIONABLE → IR impact=0.25
+- **CHI Ozzy Trapilo** (RT): OUT → IR impact=0.2
+- **CHI Coby Bryant** (S): QUESTIONABLE → IR impact=0.2
+- **CIN Oren Burks** (LB): DOUBTFUL → IR
+- **DET Giovanni Manu** (RT): NFI → OUT
+- **GB Karl Brooks** (IDL): OUT → IR
+- **GB Collin Oliver** (EDGE1): OUT → IR
+- **IND Will Mallory** (TE1): OUT → IR
+- **MIA Ollie Gordon II** (RB1): QUESTIONABLE → OUT impact=0.2
+- **MIA Trey Moore** (LB): QUESTIONABLE → IR impact=0.2
+- **NYG Korie Black** (CB1): QUESTIONABLE → IR
+- **NYJ Tyler Baron** (EDGE1): PUP → OUT
+- **TEN Jackson Slater** (OG): QUESTIONABLE → IR
+- **WSH Dyami Brown** (WR2): OUT → IR
+- **ARI Isaac Seumalo** (OG): NEW QUESTIONABLE impact=0.2
+- **ARI Karson Sharar** (LB): NEW QUESTIONABLE
+- **ARI Kedon Slovis** (QB1): NEW QUESTIONABLE
+- **ATL Bijan Robinson** (RB1): NEW QUESTIONABLE impact=0.5
+- **CHI Elijah Hicks** (S): NEW DOUBTFUL
+- **CHI Kyler Gordon** (CB1): NEW DOUBTFUL impact=0.25
+- **DAL Anthony Smith** (WR2): NEW OUT
+- **DET Amon-Ra St. Brown** (WR2): NEW QUESTIONABLE impact=0.5
+- **GB Josh Jacobs** (RB1): NEW QUESTIONABLE impact=0.25
+- **HOU Dominique Robinson** (EDGE1): NEW QUESTIONABLE
+- **MIN Carson Wentz** (QB1): NEW OUT
+- **PHI Joe Milton III** (QB1): NEW DOUBTFUL
+- **PIT Mason Rudolph** (QB1): NEW QUESTIONABLE
+- **TB Kameron Johnson** (WR2): NEW QUESTIONABLE
+- **TEN Carnell Tate** (WR2): NEW QUESTIONABLE impact=0.2
+- **ARI Carson Beck** (DEPTH): CLEARED off sheet (was QUESTIONABLE) was impact=0.45
+- **ATL LaCale London** (EDGE1): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **ATL DeMarcco Hellams** (S): CLEARED off sheet (was QUESTIONABLE)
+- **ATL Josh Woods** (LB): CLEARED off sheet (was QUESTIONABLE)
+- **ATL Brian Robinson Jr.** (RB1): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **BAL Mike Green** (LB): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **CAR Damien Lewis** (OG): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
+- **CHI Hayden Large** (TE1): CLEARED off sheet (was QUESTIONABLE)
+- **CIN Samaje Perine** (RB1): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **CLE Denzel Boston** (WR2): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **DAL KaVontae Turpin** (WR2): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **GB Skyy Moore** (WR2): CLEARED off sheet (was QUESTIONABLE)
+- **HOU Henry To'oTo'o** (LB): CLEARED off sheet (was QUESTIONABLE)
+- **HOU Aireontae Ersery** (RT): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
+- **HOU Trent Brown** (RT): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **HOU Christian Barmore** (IDL): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **LAC Daiyan Henley** (LB): CLEARED off sheet (was OUT) was impact=0.2
+- **LAR Myles Garrett** (EDGE1): CLEARED off sheet (was QUESTIONABLE) was impact=0.5
+- **LV Trey Zuhn III** (C): CLEARED off sheet (was QUESTIONABLE)
+- **MIA Malik Willis** (QB1): CLEARED off sheet (was QUESTIONABLE) was impact=1.5
+- **MIA Zayne Anderson** (S): CLEARED off sheet (was QUESTIONABLE)
+- **NO Kaden Elliss** (LB): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
+- **NO Isaiah Stalbird** (LB): CLEARED off sheet (was QUESTIONABLE)
+- **NYJ Max Mitchell** (RT): CLEARED off sheet (was QUESTIONABLE)
+- **NYJ Marcelino McCrary-Ball** (LB): CLEARED off sheet (was QUESTIONABLE)
+- **PHI Mac McWilliams** (CB1): CLEARED off sheet (was QUESTIONABLE)
+- **PHI Jonathan Jones** (CB1): CLEARED off sheet (was QUESTIONABLE)
+- **PHI Drew Kendall** (C): CLEARED off sheet (was QUESTIONABLE)
+- **SEA Jarran Reed** (IDL): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **TB Alex Anzalone** (LB): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **TEN Peter Skoronski** (OG): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
+- **TEN JC Latham** (RT): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **TEN James Williams** (LB): CLEARED off sheet (was QUESTIONABLE)
+- **WSH Antonio Williams** (WR2): CLEARED off sheet (was QUESTIONABLE) was impact=0.2
+- **WSH Sam Cosmi** (OG): CLEARED off sheet (was QUESTIONABLE) was impact=0.25
 
 ## Team injury terms (auto Madden-first, capped −6)
 
 | Team | Term | Raw | Headliners |
 |------|-----:|----:|------------|
-| BAL | -5.68 | -5.68 | Devontez Walker OUT, Keyon Martin OUT, Nate Wiggins OUT |
-| DET | -5.29 | -5.29 | Tyler Lacy OUT, Sione Vaki OUT, Isiah Pacheco OUT, Devin Cochran OUT, Chuck Clark OUT, Blake Miller OUT |
-| NE | -4.54 | -4.54 | Caleb Lomu OUT, Tommy DeVito QUESTIONABLE, Harold Landry III OUT, Drake Maye OUT |
-| LAR | -4.52 | -4.52 | Josh Wallace OUT, Omar Speights OUT |
-| PHI | -4.52 | -4.52 | Kelee Ringo OUT, Riq Woolen OUT, Darius Cooper OUT, Dallas Goedert OUT |
-| CAR | -4.05 | -4.05 | Feleipe Franks OUT, Patrick Jones II OUT, Darren Waller DOUBTFUL, Devin Lloyd OUT |
-| MIA | -3.90 | -3.90 | Ollie Gordon II QUESTIONABLE, Malik Willis QUESTIONABLE, Dante Trader Jr. DOUBTFUL |
-| JAX | -3.69 | -3.69 | Trevor Lawrence OUT, Jalen McLeod OUT |
-| WSH | -3.46 | -3.46 | Dyami Brown OUT, Charles Omenihu OUT |
-| ATL | -3.42 | -3.42 | Billy Bowman Jr. OUT, Brian Robinson Jr. QUESTIONABLE |
-| SF | -3.35 | -3.35 | Mike Evans QUESTIONABLE, Deommodore Lenoir OUT |
-| CHI | -3.28 | -3.28 | Cam Lewis OUT, Ozzy Trapilo OUT, Clark Phillips III OUT, Colston Loveland OUT |
-| HOU | -3.28 | -3.28 | Ed Ingram OUT, Marlin Klein OUT |
-| ARI | -3.24 | -3.24 |  |
-| IND | -2.87 | -2.87 | Will Mallory OUT, Arden Key OUT, Drew Ogletree OUT |
-| TEN | -2.76 | -2.76 | Truman Jones OUT |
-| NYG | -2.62 | -2.62 | Francis Mauigoa OUT, Darnell Mooney OUT |
-| LAC | -2.60 | -2.60 | Kimani Vidal OUT, Daiyan Henley OUT |
-| GB | -2.60 | -2.60 | Karl Brooks OUT, Collin Oliver OUT, Brandon Cisse OUT |
-| NO | -2.53 | -2.53 | Martin Emerson Jr. OUT, Pete Werner OUT, Barion Brown OUT, Tyler Shough OUT |
-| SEA | -2.51 | -2.51 | Nehemiah Pritchett OUT, DeMarcus Lawrence OUT, Ty Okada OUT, Zach Charbonnet QUESTIONABLE |
+| DET | -5.72 | -5.72 | Ennis Rakestraw Jr. OUT, Sione Vaki OUT, Isiah Pacheco OUT, Tyler Lacy OUT, Blake Miller OUT, DeAndre Carter OUT |
+| BAL | -5.70 | -5.70 | Nate Wiggins OUT, Keyon Martin OUT |
+| NE | -4.54 | -4.54 | Tommy DeVito QUESTIONABLE, Caleb Lomu OUT, Harold Landry III OUT, Drake Maye OUT |
+| PHI | -4.45 | -4.45 | Joe Milton III DOUBTFUL, Riq Woolen OUT, Kelee Ringo OUT, Dallas Goedert OUT, Darius Cooper OUT |
+| LAR | -4.35 | -4.35 | Omar Speights OUT, Josh Wallace OUT |
+| CAR | -4.25 | -4.25 | Devin Lloyd OUT, Patrick Jones II OUT, Darren Waller DOUBTFUL, Ikem Ekwonu OUT |
+| CHI | -3.82 | -3.82 | Elijah Hicks DOUBTFUL, Kyler Gordon DOUBTFUL, Cam Lewis OUT, Colston Loveland OUT, Clark Phillips III OUT |
+| JAX | -3.69 | -3.69 | Jalen McLeod OUT, Trevor Lawrence OUT |
+| MIA | -3.55 | -3.55 | Dante Trader Jr. DOUBTFUL, Ollie Gordon II OUT |
+| SF | -3.35 | -3.35 | Deommodore Lenoir OUT, Mike Evans QUESTIONABLE |
+| ARI | -3.31 | -3.31 |  |
+| WSH | -3.30 | -3.30 | Charles Omenihu OUT |
+| ATL | -3.27 | -3.27 | Bijan Robinson QUESTIONABLE, Billy Bowman Jr. OUT |
+| HOU | -3.05 | -3.05 | Marlin Klein OUT, Ed Ingram OUT |
+| TEN | -2.87 | -2.87 | Truman Jones OUT |
+| IND | -2.80 | -2.80 | Drew Ogletree OUT, Arden Key OUT |
+| NYG | -2.80 | -2.80 | Francis Mauigoa OUT, Darnell Mooney OUT |
+| GB | -2.53 | -2.53 | Josh Jacobs QUESTIONABLE, Brandon Cisse OUT |
 | KC | -2.45 | -2.45 |  |
-| MIN | -2.04 | -2.04 |  |
-| NYJ | -2.03 | -2.03 |  |
-| CLE | -2.02 | -2.02 | Mike Hall Jr. OUT, Quinshon Judkins OUT |
-| TB | -1.97 | -1.97 | Bucky Irving OUT, Justin Skule OUT, Antoine Winfield Jr. OUT |
-| PIT | -1.87 | -1.87 | Jack Sawyer OUT, Donte Kent OUT, Sean Murphy-Bunting OUT |
+| SEA | -2.44 | -2.44 | Nehemiah Pritchett OUT, DeMarcus Lawrence OUT, Ty Okada OUT, Zach Charbonnet QUESTIONABLE |
+| LAC | -2.40 | -2.40 | Kimani Vidal OUT |
+| NO | -2.35 | -2.35 | Pete Werner OUT, Tyler Shough OUT, Barion Brown OUT, Martin Emerson Jr. OUT |
+| MIN | -2.15 | -2.15 | Carson Wentz OUT |
+| PIT | -2.07 | -2.07 | Jack Sawyer OUT, Sean Murphy-Bunting OUT, Chris Boswell OUT, Donte Kent OUT |
+| TB | -1.99 | -1.99 | Antoine Winfield Jr. OUT, Justin Skule OUT, Bucky Irving OUT |
+| CLE | -1.95 | -1.95 | Quinshon Judkins OUT, Mike Hall Jr. OUT |
+| NYJ | -1.90 | -1.90 | Tyler Baron OUT |
+| DAL | -1.80 | -1.80 | Anthony Smith OUT |
 | DEN | -1.75 | -1.75 | Jonathon Cooper OUT |
-| DAL | -1.62 | -1.62 |  |
 | BUF | -1.49 | -1.49 | Keleki Latu OUT |
-| CIN | -1.47 | -1.47 | Samaje Perine QUESTIONABLE, Oren Burks DOUBTFUL |
-| LV | -1.02 | -1.02 |  |
+| CIN | -1.40 | -1.40 |  |
+| LV | -0.93 | -0.93 |  |
 
 ## Notes
 
-- WORKING-SUN: nfl.com/injuries Sunday AM official Game Status applied for Saturday + Sunday clubs (listed with no Game Status, or absent from the club table = no designation); ESPN API cross-check; no invented rumor designations.
-- Saturday official-sheet pass: WSH Dyami Brown ESPN IR -> OUT (nfl.com official); IND Micheal Clemons ESPN QUESTIONABLE -> cleared (nfl.com listed, no Game Status); IND Will Mallory ESPN IR -> OUT (nfl.com official); GB Karl Brooks ESPN IR -> OUT (nfl.com official); BAL Devontez Walker ESPN IR -> OUT (nfl.com official); CAR Feleipe Franks ESPN IR -> OUT (nfl.com official); NYJ Tyler Baron ESPN OUT -> kept PUP (reserve; nfl.com GS Out); DET DeAndre Carter ESPN OUT -> QUESTIONABLE (nfl.com official); DET Giovanni Manu ESPN OUT -> kept NFI (reserve; nfl.com GS Out); LV Jeremy Chinn ESPN QUESTIONABLE not added (not on nfl.com official table).
-- Judgment: ARI Jeremiyah Love kept IR (Cardinals roster lists Reserve/Injured, Designated for Return; ESPN: remains on IR, activation deadline 4 PM ET Sat) despite nfl.com/club Q. NO Jalen Moreno-Cropper cleared (absent from nfl.com and Saints club official report; ESPN still Questionable). ARI Teagan Quitoriano NEW Q per nfl.com (club report UNSPECIFIED). MNF NE Cory Durden kept Q and KC Jaylon Moore not added (Saturday MNF Game Status blank; ESPN-only).
-- Saturday AM: TNF SF@LAC FINAL, SF/LAC held verbatim; Week 15, no byes. Finished TNF clubs SF/LAC: drop Thursday gameday noise. Keep multi-week OUT + IR/PUP/NFI; inactive stubs do not upgrade a prior Q/D. Aaron Donald dropped (retired). 
-- Official Game Status overrides (4 Sat nfl.com + 30 Sun club reports): CHI Coby Bryant IR->QUESTIONABLE (official Fri FINAL); CHI Hayden Large NEW QUESTIONABLE (official Fri FINAL); PHI Drew Kendall NEW QUESTIONABLE (official Fri FINAL); PHI Mac McWilliams NEW QUESTIONABLE (official Fri FINAL); ATL Brian Robinson Jr. NEW QUESTIONABLE (official Fri FINAL); BAL Bilhal Kone IR->QUESTIONABLE (official Fri FINAL); CAR Jaycee Horn IR->QUESTIONABLE (official Fri FINAL); CAR Ikem Ekwonu OUT->QUESTIONABLE (official Fri FINAL); CIN Oren Burks IR->DOUBTFUL (official Fri FINAL); GB Collin Oliver IR->OUT (official Fri FINAL); IND Micheal Clemons NEW QUESTIONABLE (official Fri FINAL); MIA Trey Moore IR->QUESTIONABLE (official Fri FINAL); NYG Korie Black IR->QUESTIONABLE (official Fri FINAL); NYJ Marcelino McCrary-Ball NEW QUESTIONABLE (official Fri FINAL); TEN Jackson Slater IR->QUESTIONABLE (official Fri FINAL); TEN Tommy Townsend IR->QUESTIONABLE (official Fri FINAL); TEN James Williams NEW QUESTIONABLE (official Fri FINAL).
-- Manuals preserved when still listed: ARI Carson Beck 0.45, ATL Michael Penix Jr. 1.5 (reserve), CAR Akayleb Evans 0.4 (reserve), CHI Dayo Odeyingbo 0.25 (tnf-protect), CLE Teven Jenkins 0.35 (reserve), CLE Dillon Gabriel 0 (reserve), CLE Kendrick Green 0 (reserve), DAL Jake Ferguson 0.3, DAL Devin Moore 0.1 (reserve), DET Ennis Rakestraw Jr. 0.15, DET Skyler Gill-Howard 0.1 (reserve), HOU Aireontae Ersery 0.25, KC Omarr Norman-Lott 0.1, KC Jalen Royals 0.1 (reserve), LAC Tre' Harris 0.15 (tnf-protect), LAC Kimani Vidal 0.05 (tnf-protect), MIA Malik Willis 1.5, MIN Andrew Van Ginkel 0.35, NE A.J. Brown 0.55, SF Deebo Samuel Sr. 0.1 (tnf-protect), TB David Sills V 0 (reserve), CHI Dayo Odeyingbo 0.25 (FINAL valuation), HOU Aireontae Ersery 0.25 (FINAL valuation), MIA Malik Willis 1.5 (FINAL valuation), ATL Michael Penix Jr. 1.5 (FINAL valuation).
-- Protects applied: BUF Keleki Latu (kept OUT); BUF Greg Rousseau (kept QUESTIONABLE); BUF Joshua Palmer (kept IR); BUF Dee Alford (kept IR); BUF Ar'maj Reed-Adams (kept IR); BUF Tyrell Shavers (kept PUP); BUF Dorian Strong (kept NFI); CHI Coby Bryant (kept QUESTIONABLE); CHI Cam Lewis (kept OUT); CHI Ozzy Trapilo (kept OUT); CHI Hayden Large (kept QUESTIONABLE); CHI Clark Phillips III (kept OUT); CHI Austin Booker (kept QUESTIONABLE); CHI Cole Kmet (kept IR); CHI Stephen Carlson (kept IR); CHI Devin Bush (kept IR); CHI Colston Loveland (kept OUT); CHI Josh Blackwell (kept IR); CHI Zavier Scott (kept IR); CHI Kentavius Street (kept IR); CHI Braxton Jones (kept IR); CHI Dayo Odeyingbo (kept IR); CHI Noah Sewell (kept PUP); LAC Tre' Harris (kept QUESTIONABLE); LAC Kimani Vidal (kept OUT); LAC Daiyan Henley (kept OUT); LAC Rashawn Slater (kept IR); LAC Denzel Perryman (kept IR); LAC Brenen Thompson (kept IR); LAC Deane Leonard (kept IR); LAC Rodney Shelley (kept IR); LAC Branson Taylor (kept IR); LAC Alec Ingold (kept IR); LAC Trevor Penning (kept IR); LAC Trey Lance (kept IR); LAC Tyler Biadasz (kept IR); PHI Kelee Ringo (kept OUT); PHI Riq Woolen (kept OUT); PHI Darius Cooper (kept OUT); PHI Mac McWilliams (kept QUESTIONABLE); PHI Dallas Goedert (kept OUT); PHI Jonathan Jones (kept QUESTIONABLE); PHI Drew Kendall (kept QUESTIONABLE); PHI Jalyx Hunt (kept IR); PHI Jonathan Greenard (kept IR); PHI Jalen Hurts (kept IR); PHI Zack Baun (kept IR); PHI Dontayvion Wicks (kept IR); PHI Jakorian Bennett (kept IR); PHI Dameon Pierce (kept IR); PHI Landon Dickerson (kept IR); PHI Eli Stowers (kept IR); PHI Grant Calcaterra (kept IR); SEA Nehemiah Pritchett (kept OUT); SEA Jarran Reed (kept QUESTIONABLE); SEA DeMarcus Lawrence (kept OUT); SEA Ty Okada (kept OUT); SEA Zach Charbonnet (kept QUESTIONABLE); SEA Anthony Bradford (kept IR); SEA Jadarian Price (kept IR); SEA Drew Lock (kept IR); SEA Chris Stoll (kept IR); SEA George Holani (kept IR); SEA Elijah Arroyo (kept IR); SEA Julian Neal (kept IR); SF Mike Evans (kept QUESTIONABLE); SF De'Zhaun Stribling (kept IR); SF Deebo Samuel Sr. (kept QUESTIONABLE); SF Deommodore Lenoir (kept OUT); SF C.J. West (kept IR); SF Malik Mustapha (kept IR); SF Colton McKivitz (kept IR); SF Sam Okuayinonu (kept IR); SF Austen Pleasants (kept IR); SF Christian Kirk (kept IR); SF Gracen Halton (kept IR); SF Demarcus Robinson (kept IR); SF Nick Martin (kept IR); SF Jake Tonges (kept IR); SF Ricky Pearsall (kept IR).
-- ESPN API timestamp 2026-12-20T15:10:33Z.
+- WORKING-MON: ESPN API working list only (official Week 16 practice sheet Wed ~4pm ET); Friday official overrides retired; no invented rumor designations.
+- NE/KC (MNF tonight) soft-protected; Week 16 open, no byes. Finished Week 15 clubs: drop gameday noise. Keep multi-week OUT + IR/PUP/NFI; inactive stubs do not upgrade a prior Q/D. Aaron Donald dropped (retired). 
+- Official Friday club-report overrides: none.
+- Manuals preserved when still listed: ATL Michael Penix Jr. 1.5 (reserve), CAR Akayleb Evans 0.4 (reserve), CHI Dayo Odeyingbo 0.25 (reserve), CLE Teven Jenkins 0.35 (reserve), CLE Dillon Gabriel 0 (reserve), CLE Kendrick Green 0 (reserve), DAL Jake Ferguson 0.3, DAL Devin Moore 0.1 (reserve), DET Ennis Rakestraw Jr. 0.15, DET Skyler Gill-Howard 0.1 (reserve), KC Omarr Norman-Lott 0.1, KC Jalen Royals 0.1 (reserve), LAC Tre' Harris 0.15, LAC Kimani Vidal 0.05, MIN Andrew Van Ginkel 0.35, NE A.J. Brown 0.55, SF Deebo Samuel Sr. 0.1, TB David Sills V 0 (reserve), CHI Dayo Odeyingbo 0.25 (FINAL valuation), ATL Michael Penix Jr. 1.5 (FINAL valuation).
+- Protects applied: ARI Wydett Williams Jr. (kept QUESTIONABLE); ARI Teagan Quitoriano (kept QUESTIONABLE); BUF Greg Rousseau (kept QUESTIONABLE); CAR Darren Waller (kept DOUBTFUL); CHI Austin Booker (kept QUESTIONABLE); DAL Jake Ferguson (kept QUESTIONABLE); GB Aaron Banks (kept QUESTIONABLE); HOU Logan Hall (kept QUESTIONABLE); HOU Jake Hansen (kept QUESTIONABLE); JAX Kaevon Merriweather (kept QUESTIONABLE); LAC Tre' Harris (kept QUESTIONABLE); LV JJ Pegues (kept QUESTIONABLE); LV Darrell Luter Jr. (kept QUESTIONABLE); LV Jack Bech (kept QUESTIONABLE); MIA Dante Trader Jr. (kept DOUBTFUL).
+- ESPN API timestamp 2026-12-21T15:10:00Z.
 
-Sources: ESPN injuries API; nfl.com/injuries; Week 15 scoreboard.
+Sources: ESPN injuries API; Week 15/16 scoreboard.
