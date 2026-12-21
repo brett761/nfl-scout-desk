@@ -1,14 +1,16 @@
 {
-  "pulled": "2026-12-20a",
-  "pulled_et": "2026-12-20 10:14 AM ET (America/New_York)",
+  "pulled": "2026-12-20b",
+  "pulled_et": "2026-12-20 7:10 PM ET (America/New_York)",
   "phase": "WORKING-SUN",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=14&year=2026",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15&year=2026"
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15&year=2026",
+    "https://www.prideofdetroit.com/detroit-lions-news/185943/detroit-lions-week-15-inactives-minnesota-vikings",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873138"
   ],
-  "note": "WORKING-SUN 2026-12-20a (after Saturday WORKING-SAT 2026-12-19a) (Week 15 Sunday/SNF/MNF card; prior seed 2026-12-19a). ESPN injuries API Sunday AM + nfl.com/injuries Sunday AM official Game Status (authoritative for Sunday clubs and MNF NE/KC). Finished clubs held verbatim from 2026-12-19a: TNF SF@LAC FINAL (SF 31-21) and Saturday SEA@PHI FINAL (SEA 25-17) / CHI@BUF FINAL (BUF 34-28); Saturday gameday inactive / ruled-out-for-remainder / coach's-decision ESPN noise not introduced. MNF NE@KC official Game Status now posted: NE Lomu D->OUT, Stevenson/Campbell/Moses/Pryor/Muasau/Gilliam/Durden cleared (no designation); KC Jaylon Moore/Bryson Eason NEW Q, Ott cleared; NE Henderson and KC Sneed stay IR (reserve). IND Clemons/Walley cleared (nfl.com Game Status removed; ESPN Active). ESPN Saturday roster notes (ruled out / not activated from IR: TEN Townsend/Slater/J. Williams, CIN Burks, NYG K. Black, MIA T. Moore, BAL Kone, CAR Horn; ATL B. Robinson activated) not applied where nfl.com Game Status still shows the Friday designation. LV Jeremy Chinn ESPN-only Q not added (not on nfl.com table). IR placements (IND Mallory, BAL Walker, GB Brooks, WSH D. Brown, CAR Franks) kept OUT per nfl.com Game Status (same 1.0 weight). ARI Jeremiyah Love stays IR. Reserve IR/PUP/NFI rows stay reserve. DET Chuck Clark OUT (suspension) and NE Harold Landry III OUT (PUP) kept. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
+  "note": "WORKING-SUN 2026-12-20b (Sunday ~7:10 PM ET pre-kick SNF inactives; prior seed 2026-12-20a WORKING-SUN). DET@MIN SNF tonight 8:20 PM ET: applied official inactives / actives for DET and MIN only; other clubs left at 2026-12-20a. DET: Ennis Rakestraw Jr. Q->OUT (inactive); DeAndre Carter Q->OUT (inactive; downgraded to out Saturday). Vaki/Pacheco/Lacy/Miller/Cochran OUT held; IR held; Chuck Clark suspension held. MIN: T.J. Hockenson Q->Active (cleared; not on Vikings inactives list). Did not add depth-scratch inactives Carson Wentz, Max Brosmer, Jeshaun Jones, Josh Ross, Keshawn Banks, Jakobe Thomas - no invented impacts. MNF NE@KC and finished Week 15 clubs unchanged. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves. | prior: WORKING-SUN 2026-12-20a (after Saturday WORKING-SAT 2026-12-19a) (Week 15 Sunday/SNF/MNF card; prior seed 2026-12-19a). ESPN injuries API Sunday AM + nfl.com/injuries Sunday AM official Game Status (authoritative for Sunday clubs and MNF NE/KC). Finished clubs held verbatim from 2026-12-19a: TNF SF@LAC FINAL (SF 31-21) and Saturday SEA@PHI FINAL (SEA 25-17) / CHI@BUF FINAL (BUF 34-28); Saturday gameday inactive / ruled-out-for-remainder / coach's-decision ESPN noise not introduced. MNF NE@KC official Game Status now posted: NE Lomu D->OUT, Stevenson/Campbell/Moses/Pryor/Muasau/Gilliam/Durden cleared (no designation); KC Jaylon Moore/Bryson Eason NEW Q, Ott cleared; NE Henderson and KC Sneed stay IR (reserve). IND Clemons/Walley cleared (nfl.com Game Status removed; ESPN Active). ESPN Saturday roster notes (ruled out / not activated from IR: TEN Townsend/Slater/J. Williams, CIN Burks, NYG K. Black, MIA T. Moore, BAL Kone, CAR Horn; ATL B. Robinson activated) not applied where nfl.com Game Status still shows the Friday designation. LV Jeremy Chinn ESPN-only Q not added (not on nfl.com table). IR placements (IND Mallory, BAL Walker, GB Brooks, WSH D. Brown, CAR Franks) kept OUT per nfl.com Game Status (same 1.0 weight). ARI Jeremiyah Love stays IR. Reserve IR/PUP/NFI rows stay reserve. DET Chuck Clark OUT (suspension) and NE Harold Landry III OUT (PUP) kept. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
   "espn_timestamp": "2026-12-20T15:10:33Z",
   "teams": {
     "ARI": [
@@ -1085,9 +1087,9 @@
       {
         "name": "DeAndre Carter",
         "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "DeAndre Carter - official Week 15 Game Status QUESTIONABLE (nfl.com/injuries Sat 2026-12-19 AM; Abdomen LP). Carter (abdomen) has been downgraded to out for Sunday's Week 15 clash versus the Vikings.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "DeAndre Carter is inactive for Sunday night at Minnesota (Lions inactives, Pride of Detroit 2026-12-20 6:57 PM ET); downgraded to out Saturday. DeAndre Carter - official Week 15 Game Status QUESTIONABLE (nfl.com/injuries Sat 2026-12-19 AM; Abdomen LP). Carter (abdomen) has been downgraded to out for Sunday's Week 15 clash versus the Vikings.",
+        "source": "https://www.prideofdetroit.com/detroit-lions-news/185943/detroit-lions-week-15-inactives-minnesota-vikings",
         "on": true
       },
       {
@@ -1101,9 +1103,9 @@
       {
         "name": "Ennis Rakestraw Jr.",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Rakestraw (shoulder) is officially listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Ennis Rakestraw Jr. is inactive for Sunday night at Minnesota (Lions inactives, Pride of Detroit 2026-12-20 6:57 PM ET; ESPN inactive); was QUESTIONABLE. Rakestraw (shoulder) is officially listed as questionable for Sunday's game against the Vikings, Eric Woodyard of ESPN.com reports.",
+        "source": "https://www.prideofdetroit.com/detroit-lions-news/185943/detroit-lions-week-15-inactives-minnesota-vikings",
         "on": true,
         "injury": "Shoulder",
         "impact": 0.15,
@@ -2409,16 +2411,6 @@
       }
     ],
     "MIN": [
-      {
-        "name": "T.J. Hockenson",
-        "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Hockenson (chest/illness) is expected to play Sunday night against the Lions, Tom Pelissero of Netflix reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
-      },
       {
         "name": "Gavin Bartholomew",
         "pos": "TE1",
