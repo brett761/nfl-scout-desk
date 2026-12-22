@@ -2,6 +2,22 @@
 
 Beliefs about each input. Updated every Tuesday postmortem.
 
+## 2026-W15 (complete — MNF settled) — 2026-12-22
+
+**Headline:** Model MAE **9.58** (n=16, all locked; official rounded 9.59) vs market MAE **8.44**. Lost to the close by 1.14 and won **6/16** head-to-head. Model ATS at close 7-9-0. Cumulative W1–W15: **10.128** (n=210) vs **9.326** (n=224). Signed bias home frame +0.16 (market +0.94); home teams 7–8–1. Fav-frame overprojection **+6.34** (market +3.50).
+- Best: DAL@LAR **1.89** (gap +5.39 confirmed), CHI@BUF 2.87, JAX@HOU 3.92 (gap −5.58 confirmed, Ewers won), DET@MIN 4.02 (SNF, beat close), MIA@GB 6.43 (beat close).
+- Worst: CIN@CAR **30.58** (CAR won 45–20; CAR IR cluster −2.58 hurt), NO@TB 20.96 (TB 5 TOs), BAL@PIT 12.27 (sole 8+ gap +9.77 falsified, 13–13 tie, BAL Brissett +3.81 hurt 4th straight time), NE@KC 12.18 (MNF; KC −9 lost outright to DeVito, though B$ beat close 14.5), ATL@WSH 9.99 (WSH −9 lost outright to Dalton; WSH 3 TOs).
+- **All 16 games locked.** Only `IND@TEN` moved post-lock (0.62→0.76, off 0.5→1.0); sensitivity 9.576 vs 9.584.
+- **Eleventh blind test:** standing shrink (`0.25/0`) won blind (8.839 vs 9.576, −0.74), 3rd straight. Fit-best `1.0/0` (`pff_ytd` 0) won blind (**8.925**, −0.65), **4th straight**. Whole-model `0.6×` won blind (**8.225**, −1.35 — beat the 8.438 close!), **4th straight**.
+- **`pff_ytd`:** Strong signal — drop cuts W2–W15 pool from 10.049 to **9.563** (−0.49, n=207). Sandmoney priority #1; no live change.
+- **Injury layer:** 8/16 (9.576 with vs 9.201 without); blind 0.5× **9.388** beat live by **0.19** — **2nd straight confirm-half fire**. Pool W2–W15 101/205 (10.049 vs 9.980).
+- **QB-absence terms:** 0/6 non-neutral helped (BAL Brissett −3.81 4th straight, PHI −2.01, NE DeVito −1.35, NO Rattler −0.56, NYG McCarthy −0.53, JAX Ewers −0.41; ATL Dalton neutral). Backup QB sides 7/8 vs close (29/52 W3–W15).
+- **Season-long IR clusters:** DET (+3.60) and CAR (−2.58) both hurt — 4/4 hurt W14–W15.
+- **8+ gap:** BAL@PIT (+9.77) falsified; 3/20 W2–W15 (14.33 vs 7.10).
+- **HFA:** home 7–8–1 (+0.50); W2–W15 non-neutral +0.94 (n=199). Scan flat. Insufficient.
+- **Shadow (post-window):** W15 9.13 vs official 9.59 (-0.46, ATS 6-10-0 vs 7-9-0); W5–W15 9.64 vs 10.10 (-0.46, n=160, ATS 70-76-14 vs 77-77-6). **KEEP TESTING.**
+- **Tickets (Thu card, placement unconfirmed):** LAR −3.5 W; SEA −10.5, TB −6.5, WSH −5.5, CIN −3.5, DEN −7 L → 1–5, -451.47 on $600.
+
 ## 2026-W14 (complete — MNF settled) — 2026-12-15
 
 **Headline:** Model MAE **10.69** (n=15, all locked; official rounded 10.63) vs market MAE **10.47**. Lost to the close by 0.23 and won **8/15** head-to-head. Model ATS at close 7-6-2 (2 pushes = official equals close). Signed bias in the home frame -0.94 (market -2.13); home teams 8–7. Fav-frame overprojection **+1.98** (market +2.13): chalk lost for both.

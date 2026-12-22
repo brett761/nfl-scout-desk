@@ -2,6 +2,22 @@
 
 Track whether projected injury points improve margin error.
 
+## 2026-W15 — 2026-12-22
+
+**Games with injury stack at lock:** 16/16 (TNF 12-16b; SAT 12-18b; Sunday 12-19a at Sun 7:47 AM lock; SNF 12-20b; MNF 12-21b). The term reduced error in **8** of 16 live and **7** under the shrunk base. W15 MAE with injury 9.58, without 9.20, 0.5× 9.39. W2–W15 pool (n=207, 205 nonzero): live 10.049 with vs 9.980 without (101/205 helped, 49%); 0.5× 9.992. W11 rules: drop half (>=60% helped) did not fire; **confirm half (0.5× beats live by >=0.10) fired for the second consecutive week (−0.19)**.
+
+### Findings
+- **QB-absence terms went 0/6 on non-neutral games.** BAL Lamar IR (1.5) → Brissett: term +3.81 toward PIT, tied 13–13, **hurt 3.81** — **4th consecutive BAL/Brissett overshoot** (W11, W12, W14, W15). PHI Hurts IR (1.0) → Milton/McKee: −2.01 toward SEA, SEA won by 8 (PHI covered +11.5), **hurt 2.01**. NE Maye OUT (1.5) → DeVito: +1.35 toward KC, NE won 23–20 outright, **hurt 1.35** (though B$ beat close by 2.32). NO Shough OUT (0.75) → Rattler (+0.56, hurt 0.56), NYG Dart IR (0.5) → McCarthy (−0.53, hurt 0.53), JAX Lawrence OUT (1.5) → Ewers (+0.41, hurt 0.41; B$ beat close by 5.58). ATL Penix IR (1.5) → Dalton: net −0.04 vs WSH IRs, neutral (+0.04). MIA Willis Q (1.5×0.35) played (9/15), GB won 28–7, helped 1.32. Since W11: 13 hurt, 2 helped, 2 neutral. **Emerging signal** strengthened: decay by backup track record / replacement quality, not QB1 baseline.
+- **Backup sides vs close: 7/8** (PHI, ATL, BAL, NYG, JAX, NO, NE covered; only PIT Rudolph did not). Cumulative W3–W15: **29/52 (55.8%)**.
+- **Season-long IR clusters hurt twice more:** DET IR cluster (Sewell, Campbell, Hutchinson) → net +3.60 toward MIN, DET won 27–24, **hurt 3.60**. CAR IR/OUT cluster (Evans, Moton IR; Lloyd OUT) → net −2.58 toward CIN, CAR won 45–20, **hurt 2.58** (2nd straight CAR IR miss). Now **4/4 hurt** across W14–W15 (LAC, CAR×2, DET), while LAR IR cluster (−2.90) helped by trimming an over-projected LAR favorite. **Emerging signal** (needs IR-in-rating flag).
+- **Big terms >=1.5:** 2/6 this week (`CHI@BUF` +1.79, `DAL@LAR` −2.90 helped; `BAL@PIT`, `DET@MIN`, `CIN@CAR`, `SEA@PHI` hurt); pool **27/61**.
+- **Q designations (0.35):** non-OL Q rows impact >=0.2: **19/30 (63%)** with box stats vs 65% implied. Pooled W6–W15: **219/330 (66%)** — well-calibrated.
+- **Doubtful (1.0):** **2/2** non-OL (3/3 all) had no box stats (CAR Waller, MIA Trader). Cumulative **42/42** out.
+
+### Actions
+1. **No positional baseline edits** (`positional-values.json` `last_postmortem_review` updated only).
+2. **Sandmoney priorities:** (a) injury team term at 0.5× (confirm half fired 2 straight weeks); (b) QB-absence decay by backup starts/track record; (c) IR-in-rating flag for season-long IR clusters.
+
 ## 2026-W14 — 2026-12-15
 
 **Games with injury stack at lock:** 15/15 (TNF 12-09b; Sunday 12-11b at the Sun 7:49 AM lock; SNF 12-13b; MNF 12-14a). The term reduced error in **7** of 15 live and **11** under the shrunk base. W14 MAE with injury 10.69, without 10.57, 0.5× 10.54. W2–W14 pool (n=191): live 10.089 with vs 10.045 without (93/189 helped, 49%); 0.5× 10.043. W11 rules: the drop half (a week ≥60% helped) did not fire; the confirm half (0.5× beats live by ≥0.1) fired for the first time since W11 (−0.15).
