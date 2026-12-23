@@ -1,14 +1,14 @@
 {
-  "pulled": "2026-12-23a",
+  "pulled": "2026-12-23b",
   "pulled_et": "2026-12-23 10:08 AM ET (America/New_York)",
-  "phase": "WORKING-WED",
+  "phase": "FINAL",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15&year=2026",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16&year=2026"
   ],
-  "note": "WORKING-WED 2026-12-23a (Wednesday AM ESPN refresh; Week 16 open, all 32 clubs play, TNF HOU@PHI Thu 12/24; official game status Wed ~4pm ET not yet out) | prior: 2026-12-22a WORKING-TUE. Finished clubs: drop gameday noise; keep multi-week OUT + IR/PUP/NFI. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.",
+  "note": "FINAL 2026-12-23b (Week 16 TNF HOU@PHI Thu 12/24: PHI official Wed Game Status FINAL from philadelphiaeagles.com ~4:00 PM ET \u2014 Barkley/Woolen/Young/Cooper/Shipley/Milton OUT [Barkley/Milton/Young to IR], Carter/Jones/Ringo Q, Dickerson stale IR + Nolan Smith/Campbell/Kendall/Stowers cleared; HOU Wed unposted at pull ~4:35 PM ET, Tue official practice + ESPN tags held with multi-source valuation; non-TNF Week 16 clubs untouched on 2026-12-23a WORKING-WED) | prior: 2026-12-23a WORKING-WED. Doubtful = 1.0 out. Preserve manuals. Cap team 6.0. No rumor moves.",
   "espn_timestamp": "2026-12-23T15:07:07Z",
   "teams": {
     "ARI": [
@@ -1487,19 +1487,23 @@
         "name": "Marlin Klein",
         "pos": "TE1",
         "status": "QUESTIONABLE",
-        "note": "Klein (concussion) did not participate at practice Tuesday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "note": "Wed official report unposted at pull; Mon LP / Tue DNP + ESPN Q held. TE3 Madden 64, PFF 59.4 (142 snaps) behind healthy Dalton Schultz (87, PFF 61.3), Brevin Jordan (67, PFF 65.7), Cade Stover (67, PFF 65.7), Foster Moreau. Auto 0.25 too high; manual 0.05 x Q 0.35 = 0.0175.",
+        "source": "https://www.houstontexans.com/team/injury-report/",
+        "on": true,
+        "injury": "Concussion",
+        "impact": 0.05,
+        "impact_source": "manual"
       },
       {
         "name": "Tank Dell",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Tank Dell: official Tue 12/22 practice report LP (abdomen); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Wed official report unposted at pull; Mon LP / Tue LP + ESPN Q held. WR2 Madden 80, PFF 80.8 (20/123, 232 snaps) in a deep WR room (Nico Collins 89/83.8, Xavier Hutchinson 75/69.6, Marvin Harrison Jr. 76/67.0, Kayshon Boutte 70.1). Auto 0.20 (madden) x Q 0.35 = 0.07 kept.",
+        "source": "https://www.houstontexans.com/team/injury-report/",
         "on": true,
         "impact": 0.2,
-        "impact_source": "madden"
+        "impact_source": "madden",
+        "injury": "Abdomen"
       },
       {
         "name": "Dylan Horton",
@@ -1513,21 +1517,23 @@
         "name": "Ed Ingram",
         "pos": "OG",
         "status": "DOUBTFUL",
-        "note": "doubtful",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Wed official report unposted at pull; Tue DNP/DNP + ESPN Doubtful held. Starting RG Madden 77, PFF 68.5 (25/73, 668 snaps), HOU's best interior OL. Replacement Wyatt Teller (PFF 69.4) or Febechi Nwaiwu (71, PFF 48.2). Auto 0.20 (madden) x 1.0 = 0.20 kept.",
+        "source": "https://www.houstontexans.com/team/injury-report/",
         "on": true,
         "impact": 0.2,
-        "impact_source": "madden"
+        "impact_source": "madden",
+        "injury": "Ankle"
       },
       {
         "name": "Logan Hall",
         "pos": "EDGE1",
         "status": "QUESTIONABLE",
-        "note": "Logan Hall: official Tue 12/22 practice report LP (knee); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Wed official report unposted at pull; Mon LP / Tue LP + ESPN Q held. Rotational DL Madden 74, PFF 62.4 (319 snaps). Manual 0.15 x Q 0.35 = 0.0525 (was auto 0.20 -> 0.07).",
+        "source": "https://www.houstontexans.com/team/injury-report/",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
+        "impact": 0.15,
+        "impact_source": "manual",
+        "injury": "Knee"
       },
       {
         "name": "Dominique Robinson",
@@ -1541,19 +1547,23 @@
         "name": "Tommy Togiai",
         "pos": "IDL",
         "status": "QUESTIONABLE",
-        "note": "Tommy Togiai: official Tue 12/22 practice report DNP (hip); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Wed official report unposted at pull; Mon DNP / Tue DNP + ESPN Q held. Starting DT Madden 77, PFF 66.8 (599 snaps) beside Sheldon Rankins (80, PFF 61.7); backups Naquan Jones (PFF 52.7) / Kayden McDonald (PFF 56.1). Auto 0.25 (pff) x Q 0.35 = 0.0875 kept.",
+        "source": "https://www.houstontexans.com/team/injury-report/",
         "on": true,
         "impact": 0.25,
-        "impact_source": "pff"
+        "impact_source": "pff",
+        "injury": "Hip"
       },
       {
         "name": "Henry To'oTo'o",
         "pos": "LB",
         "status": "QUESTIONABLE",
-        "note": "Henry To'oTo'o: official Tue 12/22 practice report DNP (hand/shoulder); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "note": "Wed official report unposted at pull; Mon DNP / Tue DNP + ESPN Q held (DeMeco Ryans noted he has played through broken hand & fractured scapula). Starting LB Madden 75, PFF 57.3 (597 snaps) with Azeez Al-Shaair on IR; backups Jake Hansen (64, PFF 66.0, 453 snaps) / Wade Woodaz (PFF 58.9). Manual 0.20 x Q 0.35 = 0.07 (was auto 0.25 -> 0.0875).",
+        "source": "https://www.houstontexans.com/team/injury-report/",
+        "on": true,
+        "injury": "Hand / Shoulder",
+        "impact": 0.2,
+        "impact_source": "manual"
       },
       {
         "name": "Blake Fisher",
@@ -3008,122 +3018,101 @@
       {
         "name": "Byron Young",
         "pos": "IDL",
-        "status": "QUESTIONABLE",
-        "note": "Byron Young: official Tue 12/22 practice report DNP (pectoral); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP; placed on IR Wed). Starting/rotational DT Madden 69, PFF 45.3 (338 snaps). Backups Ty Robinson (PFF 58.1, 189 snaps) and Gabe Hall (PFF 63.4) grade higher. Auto 0.25 too high; manual 0.10 x 1.0 = 0.10 (was Q 0.25 x 0.35 = 0.0875).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
+        "impact": 0.1,
+        "impact_source": "manual",
+        "injury": "Pectoral"
       },
       {
         "name": "Darius Cooper",
         "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "Darius Cooper: official Tue 12/22 practice report DNP (knee); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). WR3 Madden 73, PFF 59.3 (547 snaps). DeVonta Smith (92, PFF 91.2) and Dallas Goedert (89, PFF 76.3) both cleared FP; Makai Lemon (77, 696 snaps) and Elijah Moore (PFF 63.0) active. Manual 0.08 x 1.0 = 0.08 (was Q 0.20 x 0.35 = 0.07).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
-      },
-      {
-        "name": "Eli Stowers",
-        "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Stowers (ankle) was a limited participant in Tuesday's walkthrough practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "impact": 0.08,
+        "impact_source": "manual",
+        "injury": "Knee"
       },
       {
         "name": "Joe Milton III",
         "pos": "DEPTH",
-        "status": "DOUBTFUL",
-        "note": "Milton (ankle) was estimated as DNP on Tuesday's practice report.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP; placed on IR Wed). Backup QB (Madden 72, PFF 64.8) behind active starter Tanner McKee (PFF 65.6); Jalen Hurts QB drop (0.99) already priced on IR. Auto DEPTH 0.20 double-counts QB; manual 0.05 x 1.0 = 0.05 (was D 0.20).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
+        "on": true,
+        "injury": "Ankle",
+        "impact": 0.05,
+        "impact_source": "manual"
       },
       {
         "name": "Will Shipley",
         "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Will Shipley: official Tue 12/22 practice report DNP (abdomen); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). RB2 Madden 74, PFF 53.5 (241 snaps). Backfield room-thinning already priced on Barkley (0.35); incremental RB2 loss ~0.05. Manual 0.05 x 1.0 = 0.05 (was Q 0.20 x 0.35 = 0.07).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
+        "impact": 0.05,
+        "impact_source": "manual",
+        "injury": "Abdomen"
       },
       {
         "name": "Saquon Barkley",
         "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Saquon Barkley: official Tue 12/22 practice report DNP (neck); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP; placed on IR Wed afternoon). RB1 Madden 89, PFF 73.7 (274 snaps). With RB2 Will Shipley OUT and Dameon Pierce IR, Tank Bigsby (76, PFF 61.4) + newly signed A.J. Dillon (PFF 57.3) carry the backfield behind backup QB Tanner McKee. Full-miss ~0.35 (below 0.5 All-Pro auto cap given RB positional value & 2026 snap share, above 0.25 due to RB room wipeout). Manual 0.35 x 1.0 = 0.35 (was Q 0.5 x 0.35 = 0.175).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
-        "impact": 0.5,
-        "impact_source": "madden"
+        "impact": 0.35,
+        "impact_source": "manual",
+        "injury": "Neck"
       },
       {
         "name": "Riq Woolen",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Riq Woolen: official Tue 12/22 practice report DNP (quad); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/LP). Starting outside CB (Madden 80, PFF 53.7, 800 snaps) opposite Quinyon Mitchell. Replacement Mac McWilliams (71, PFF 65.2, 86 snaps) with Jonathan Jones (Q) and Kelee Ringo (Q) also dinged vs Stroud/Collins/Harrison/Dell. Manual 0.25 x 1.0 = 0.25 (was auto Q 0.20 x 0.35 = 0.07).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
+        "impact": 0.25,
+        "impact_source": "manual",
+        "injury": "Quad"
       },
       {
         "name": "Kelee Ringo",
         "pos": "CB1",
         "status": "QUESTIONABLE",
-        "note": "Ringo (hamstring) is officially listed as out for Saturday's game versus Seattle.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Jihaad Campbell",
-        "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Jihaad Campbell: official Tue 12/22 practice report LP (hip); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Official Wed FINAL Questionable (LP/LP/LP). Depth/ST CB Madden 73, PFF 42.1 (9 defensive snaps all season). Auto 0.25 way too high; manual 0.05 x Q 0.35 = 0.0175.",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Drew Kendall",
-        "pos": "C",
-        "status": "QUESTIONABLE",
-        "note": "Drew Kendall: official Tue 12/22 practice report LP (knee/heel); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "injury": "Hamstring",
+        "impact": 0.05,
+        "impact_source": "manual"
       },
       {
         "name": "Jonathan Jones",
         "pos": "CB1",
         "status": "QUESTIONABLE",
-        "note": "Jonathan Jones: official Tue 12/22 practice report LP (ankle); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "note": "Official Wed FINAL Questionable (LP/LP/LP). Veteran rotational CB Madden 72, PFF 49.6 (147 snaps). Limited all three days, likely plays. Auto 0.25 too high; manual 0.10 x Q 0.35 = 0.035.",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
+        "on": true,
+        "injury": "Ankle",
+        "impact": 0.1,
+        "impact_source": "manual"
       },
       {
         "name": "Jalen Carter",
         "pos": "IDL",
         "status": "QUESTIONABLE",
-        "note": "Jalen Carter: official Tue 12/22 practice report DNP (neck); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "note": "Official Wed FINAL Questionable (DNP/DNP/DNP). All-Pro DT Madden 86, PFF 73.4 (767 snaps), best healthy PHI defender with Byron Young OUT/IR. Three straight DNPs on a short week with a neck injury push P(miss) to ~0.65 (full-miss ~0.45-0.50 vs HOU weak interior OL -> ~0.26-0.31 expected). Manual 0.75 x Q 0.35 = 0.2625 (was auto 0.50 x 0.35 = 0.175).",
+        "source": "https://www.philadelphiaeagles.com/team/injury-report/",
         "on": true,
-        "impact": 0.5,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Nolan Smith Jr.",
-        "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Nolan Smith Jr.: official Tue 12/22 practice report LP (elbow); game status not yet posted.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
+        "impact": 0.75,
+        "impact_source": "manual",
+        "injury": "Neck"
       },
       {
         "name": "Jalyx Hunt",
@@ -3190,16 +3179,6 @@
         "note": "The Eagles placed Pierce (undisclosed) on injured reserve Wednesday",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Landon Dickerson",
-        "pos": "OG",
-        "status": "IR",
-        "note": "Dickerson (knee) is listed as questionable for Monday's game against the Cowboys.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
       },
       {
         "name": "Grant Calcaterra",

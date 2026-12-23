@@ -1,3 +1,8 @@
+## 2026-12-23b — Week 16 TNF HOU@PHI Wednesday FINAL (~4:35 PM ET)
+- **PHI (Official Wed FINAL, philadelphiaeagles.com ~4:00 PM ET)**: OUT (6) — Saquon Barkley (neck, placed on IR Wed, manual 0.35), Riq Woolen (quad, manual 0.25), Byron Young (pectoral, placed on IR Wed, manual 0.10), Darius Cooper (knee, manual 0.08), Will Shipley (abdomen, manual 0.05), Joe Milton III (ankle, placed on IR Wed, manual 0.05). QUESTIONABLE (3) — Jalen Carter (neck, DNP/DNP/DNP, manual 0.75 x 0.35 = 0.2625), Jonathan Jones (ankle, manual 0.10), Kelee Ringo (hamstring, manual 0.05). CLEARED / DROPPED (5) — Landon Dickerson (stale IR dropped; official Wed LP UNSPECIFIED, ESPN Active), Nolan Smith Jr., Jihaad Campbell, Drew Kendall, Eli Stowers (+ Dallas Goedert & DeVonta Smith already off).
+- **HOU (Official Wed unposted at pull ~4:35 PM ET)**: Tue official practice + ESPN tags held with multi-source valuation — Ed Ingram (D, 0.20), Tommy Togiai (Q, 0.25), Henry To'oTo'o (Q, manual 0.20), Tank Dell (Q, 0.20), Logan Hall (Q, manual 0.15), Marlin Klein (Q, manual 0.05).
+- **Terms & Model**: HOU -3.46 -> -3.35 (+0.11); PHI -4.44 -> -4.07 (+0.37); net +0.26 toward PHI. B$ PHI +9.53 -> +9.27 (official HOU -9.5 unchanged) vs DK/consensus HOU -7 / 35.5 (shadow DVOA blend HOU -6.32 / -6.5). Cache `?v=w16wed23b`.
+
 # 2026 NFL injuries — Scout desk Week 16 WORKING-WED
 
 Pulled 2026-12-23 10:08 AM ET (America/New_York). Stamp `injury_pulled=2026-12-23a` **WORKING-WED** (prior seed 2026-12-22a). Week 15 fully FINAL; Week 16 open, TNF HOU@PHI Thu 12/24. No rumor designations.

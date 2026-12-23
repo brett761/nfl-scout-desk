@@ -1,0 +1,369 @@
+{
+  "week": 16,
+  "season": 2026,
+  "game": "HOU@PHI",
+  "window": "TNF",
+  "stamp": "2026-12-23b",
+  "phase": "FINAL",
+  "sources": [
+    "https://www.philadelphiaeagles.com/team/injury-report/",
+    "https://www.houstontexans.com/team/injury-report/",
+    "https://www.nfl.com/injuries/league/2026/REG16",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+    "https://x.com/Jeff_McLane",
+    "https://x.com/AaronWilson_NFL"
+  ],
+  "source_note": "PHI official Wed Dec 23 Game Status FINAL posted ~4:00 PM ET on philadelphiaeagles.com (confirmed by Jeff McLane, Aaron Wilson, Andrew DiCecco; Barkley, Milton, Young officially placed on IR Wed ~4:23 PM ET). HOU official Wed Game Status unposted at pull (~4:35 PM ET across houstontexans.com, nfl.com, ESPN, and beat writers); HOU Tue official practice report + ESPN tags held verbatim with full multi-source (Madden 27 + PFF 2026) spread valuation. No invented designations.",
+  "pulled_et": "12/23/2026, 4:34 PM ET",
+  "raw": "data/injury-valuation/weeks/2026-W16-hou-phi-official-raw.md",
+  "official": {
+    "PHI": [
+      {
+        "name": "Saquon Barkley",
+        "pos": "RB1",
+        "injury": "Neck",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Tank Bigsby (Madden 76, PFF 61.4, 89 snaps) + newly signed A.J. Dillon (PFF 57.3, 42 snaps); RB2 Will Shipley OUT & Dameon Pierce IR",
+        "replacement_quality": "below average",
+        "range": [
+          0.25,
+          0.45
+        ],
+        "desk_impact": 0.35,
+        "valuation": "All-Pro RB1 (Madden 89, PFF 73.7, 274 snaps) ruled OUT and placed on IR Wed. Non-QB RB base value + limited 2026 snap share keep full-miss below 0.5 auto cap, but RB1+RB2+RB3 wipeout behind backup QB Tanner McKee lifts value to 0.35. Manual 0.35 x 1.0 = 0.35 (was Q 0.5 x 0.35 = 0.175)."
+      },
+      {
+        "name": "Riq Woolen",
+        "pos": "CB1",
+        "injury": "Quad",
+        "practice": "DNP/DNP/LP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Mac McWilliams (Madden 71, PFF 65.2, 86 snaps; cleared FP), with Jonathan Jones (Q) & Kelee Ringo (Q) dinged",
+        "replacement_quality": "below average",
+        "range": [
+          0.2,
+          0.3
+        ],
+        "desk_impact": 0.25,
+        "opponent": "C.J. Stroud (PFF 82.7, 6/38) + Nico Collins (89/83.8), Marvin Harrison Jr. (76/67.0), Tank Dell (80/80.8).",
+        "valuation": "Starting outside CB (Madden 80, PFF 53.7, 800 snaps) opposite Quinyon Mitchell. Modest PFF grade tempers ceiling, thin CB depth vs strong HOU WR corps supports 0.25. Manual 0.25 x 1.0 = 0.25 (was auto Q 0.20 x 0.35 = 0.07)."
+      },
+      {
+        "name": "Byron Young",
+        "pos": "IDL",
+        "injury": "Pectoral",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Ty Robinson (PFF 58.1, 189 snaps) / Gabe Hall (PFF 63.4, 62 snaps) beside Moro Ojomo (78, PFF 64.1)",
+        "replacement_quality": "average",
+        "range": [
+          0.05,
+          0.15
+        ],
+        "desk_impact": 0.1,
+        "valuation": "Ruled OUT and placed on IR Wed. Madden 69, PFF 45.3 (338 snaps); backups grade higher on PFF. Auto 0.25 too high; manual 0.10 x 1.0 = 0.10."
+      },
+      {
+        "name": "Darius Cooper",
+        "pos": "WR2",
+        "injury": "Knee",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "DeVonta Smith (92, PFF 91.2, cleared), Dallas Goedert (89, PFF 76.3, cleared), Makai Lemon (77, 696 snaps), Elijah Moore (PFF 63.0)",
+        "replacement_quality": "good",
+        "range": [
+          0.05,
+          0.12
+        ],
+        "desk_impact": 0.08,
+        "valuation": "WR3 Madden 73, PFF 59.3 (547 snaps). With DeVonta Smith and Goedert both cleared FP, loss is modest. Manual 0.08 x 1.0 = 0.08."
+      },
+      {
+        "name": "Will Shipley",
+        "pos": "RB1",
+        "injury": "Abdomen",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Tank Bigsby (76, PFF 61.4) + A.J. Dillon (PFF 57.3)",
+        "replacement_quality": "average",
+        "range": [
+          0.03,
+          0.08
+        ],
+        "desk_impact": 0.05,
+        "valuation": "RB2 Madden 74, PFF 53.5 (241 snaps). Backfield room thinning already priced on Barkley (0.35); incremental RB2 hit 0.05."
+      },
+      {
+        "name": "Joe Milton III",
+        "pos": "DEPTH",
+        "injury": "Ankle",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Tanner McKee (active starter, PFF 65.6, 218 snaps); Cole Payton QB2",
+        "replacement_quality": "average",
+        "range": [
+          0,
+          0.08
+        ],
+        "desk_impact": 0.05,
+        "valuation": "Backup QB placed on IR Wed; Jalen Hurts QB drop (0.99) already priced on IR. Auto DEPTH 0.20 double-counts QB; manual 0.05."
+      },
+      {
+        "name": "Jalen Carter",
+        "pos": "IDL",
+        "injury": "Neck",
+        "practice": "DNP/DNP/DNP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.35,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Moro Ojomo (78, PFF 64.1) + Ty Robinson (PFF 58.1) / Gabe Hall (PFF 63.4), with Byron Young already OUT/IR",
+        "replacement_quality": "below average",
+        "range": [
+          0.2,
+          0.38
+        ],
+        "desk_impact": 0.75,
+        "opponent": "HOU interior OL (Ed Ingram D, Keylan Rutledge PFF 47.2, Evan Brown PFF 54.8).",
+        "valuation": "All-Pro DT (Madden 86, PFF 73.4, 767 snaps), best healthy PHI defender. Three straight DNPs on a short week push P(miss) ~0.65 (full-miss ~0.45-0.50 -> ~0.26-0.31 expected). Manual 0.75 x Q 0.35 = 0.2625 (was auto 0.50 x 0.35 = 0.175)."
+      },
+      {
+        "name": "Jonathan Jones",
+        "pos": "CB1",
+        "injury": "Ankle",
+        "practice": "LP/LP/LP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.75,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Mac McWilliams (71, PFF 65.2) / Cooper DeJean (82)",
+        "replacement_quality": "average",
+        "range": [
+          0.02,
+          0.06
+        ],
+        "desk_impact": 0.1,
+        "valuation": "Veteran rotational CB (Madden 72, PFF 49.6, 147 snaps). LP all three days, likely plays. Manual 0.10 x Q 0.35 = 0.035."
+      },
+      {
+        "name": "Kelee Ringo",
+        "pos": "CB1",
+        "injury": "Hamstring",
+        "practice": "LP/LP/LP",
+        "status": "QUESTIONABLE",
+        "p_play": 0.75,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Depth/ST CB only",
+        "replacement_quality": "good",
+        "range": [
+          0,
+          0.03
+        ],
+        "desk_impact": 0.05,
+        "valuation": "Madden 73, PFF 42.1, only 9 defensive snaps all season. Manual 0.05 x Q 0.35 = 0.0175."
+      },
+      {
+        "name": "Landon Dickerson",
+        "pos": "OG",
+        "injury": "Ankle",
+        "practice": "DNP/LP/LP",
+        "status": "none (cleared; stale IR dropped)",
+        "on": false,
+        "valuation": "Official Wed UNSPECIFIED (cleared) and ESPN Active (21:17Z). Dropped stale IR row (-0.20 removed)."
+      },
+      {
+        "name": "Nolan Smith Jr.",
+        "pos": "LB",
+        "injury": "Elbow",
+        "practice": "DNP/LP/LP",
+        "status": "none (cleared)",
+        "on": false,
+        "valuation": "Official Wed UNSPECIFIED -> off (-0.07 removed)."
+      },
+      {
+        "name": "Jihaad Campbell",
+        "pos": "LB",
+        "injury": "Hip",
+        "practice": "LP/LP/FP",
+        "status": "none (cleared)",
+        "on": false,
+        "valuation": "Official Wed FP, UNSPECIFIED -> off (-0.07 removed)."
+      },
+      {
+        "name": "Drew Kendall",
+        "pos": "C",
+        "injury": "Knee/Heel",
+        "practice": "LP/LP/LP",
+        "status": "none (cleared)",
+        "on": false,
+        "valuation": "Official Wed UNSPECIFIED -> off (-0.0875 removed)."
+      },
+      {
+        "name": "Eli Stowers",
+        "pos": "TE1",
+        "injury": "Ankle",
+        "practice": "LP/LP/LP",
+        "status": "none (cleared)",
+        "on": false,
+        "valuation": "Official Wed UNSPECIFIED -> off (-0.0875 removed). Dallas Goedert also cleared FP."
+      }
+    ],
+    "HOU": [
+      {
+        "name": "Ed Ingram",
+        "pos": "OG",
+        "injury": "Ankle",
+        "practice": "DNP/DNP/(unposted)",
+        "status": "DOUBTFUL (ESPN; Wed unposted)",
+        "p_play": 0.05,
+        "on": true,
+        "impact_source": "madden",
+        "replacement": "Wyatt Teller (PFF 69.4, 191 snaps) or Febechi Nwaiwu (Madden 71, PFF 48.2, 244 snaps)",
+        "replacement_quality": "average",
+        "range": [
+          0.15,
+          0.25
+        ],
+        "desk_impact": 0.2,
+        "valuation": "Starting RG Madden 77, PFF 68.5 (25/73, 668 snaps), HOU's best interior OL. Auto 0.20 (madden) x 1.0 = 0.20 kept."
+      },
+      {
+        "name": "Tommy Togiai",
+        "pos": "IDL",
+        "injury": "Hip",
+        "practice": "DNP/DNP/(unposted)",
+        "status": "QUESTIONABLE (ESPN; Wed unposted)",
+        "p_play": 0.5,
+        "on": true,
+        "impact_source": "pff",
+        "replacement": "Naquan Jones (PFF 52.7, 127 snaps) / Kayden McDonald (PFF 56.1, 207 snaps)",
+        "replacement_quality": "below average",
+        "range": [
+          0.06,
+          0.14
+        ],
+        "desk_impact": 0.25,
+        "valuation": "Starting DT Madden 77, PFF 66.8 (599 snaps) beside Sheldon Rankins. Auto 0.25 (pff) x Q 0.35 = 0.0875 kept."
+      },
+      {
+        "name": "Henry To'oTo'o",
+        "pos": "LB",
+        "injury": "Hand / Shoulder",
+        "practice": "DNP/DNP/(unposted)",
+        "status": "QUESTIONABLE (ESPN; Wed unposted)",
+        "p_play": 0.6,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Jake Hansen (Madden 64, PFF 66.0, 453 snaps) / Wade Woodaz (PFF 58.9, 165 snaps)",
+        "replacement_quality": "average",
+        "range": [
+          0.05,
+          0.1
+        ],
+        "desk_impact": 0.2,
+        "valuation": "Starting LB Madden 75, PFF 57.3 (597 snaps; Al-Shaair on IR); DeMeco Ryans noted he has played through broken hand & fractured scapula. Manual 0.20 x Q 0.35 = 0.07."
+      },
+      {
+        "name": "Tank Dell",
+        "pos": "WR2",
+        "injury": "Abdomen",
+        "practice": "LP/LP/(unposted)",
+        "status": "QUESTIONABLE (ESPN; Wed unposted)",
+        "p_play": 0.75,
+        "on": true,
+        "impact_source": "madden",
+        "replacement": "Nico Collins (89/83.8), Xavier Hutchinson (75/69.6), Marvin Harrison Jr. (76/67.0), Kayshon Boutte (70.1)",
+        "replacement_quality": "good",
+        "range": [
+          0.04,
+          0.09
+        ],
+        "desk_impact": 0.2,
+        "valuation": "High-efficiency WR (Madden 80, PFF 80.8, 232 snaps) in deep WR room, LP/LP. Auto 0.20 x Q 0.35 = 0.07 kept."
+      },
+      {
+        "name": "Logan Hall",
+        "pos": "EDGE1",
+        "injury": "Knee",
+        "practice": "LP/LP/(unposted)",
+        "status": "QUESTIONABLE (ESPN; Wed unposted)",
+        "p_play": 0.75,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Rotational DL depth (Anderson/Hunter/Clowney/Rankins all Tue FP)",
+        "replacement_quality": "good",
+        "range": [
+          0.03,
+          0.07
+        ],
+        "desk_impact": 0.15,
+        "valuation": "Rotational DL Madden 74, PFF 62.4 (319 snaps), LP/LP. Manual 0.15 x Q 0.35 = 0.0525."
+      },
+      {
+        "name": "Marlin Klein",
+        "pos": "TE1",
+        "injury": "Concussion",
+        "practice": "LP/DNP/(unposted)",
+        "status": "QUESTIONABLE (ESPN; Wed unposted)",
+        "p_play": 0.3,
+        "on": true,
+        "impact_source": "manual",
+        "replacement": "Dalton Schultz (87, PFF 61.3, 552 snaps), Brevin Jordan (67, PFF 65.7), Cade Stover (67, PFF 65.7), Foster Moreau",
+        "replacement_quality": "good",
+        "range": [
+          0,
+          0.03
+        ],
+        "desk_impact": 0.05,
+        "valuation": "TE3 Madden 64, PFF 59.4 (142 snaps) behind healthy TE room. Auto 0.25 too high; manual 0.05 x Q 0.35 = 0.0175."
+      }
+    ]
+  },
+  "unit_effects": {
+    "PHI_backfield": "Barkley (OUT/IR), Shipley (OUT), Pierce (IR) wipe out top 3 RBs, leaving Tank Bigsby + street signing A.J. Dillon behind backup QB Tanner McKee (Hurts IR, Milton OUT/IR). Captured primarily on Barkley (0.35) + Shipley (0.05).",
+    "PHI_defense": "Woolen OUT + Jones/Ringo Q thin outside CB depth opposite Quinyon Mitchell; Carter Q (DNPx3) + Byron Young OUT/IR threaten interior DL, though Nolan Smith and Jihaad Campbell both cleared.",
+    "PHI_pass_catchers_OL": "Major relief: DeVonta Smith, Dallas Goedert, Landon Dickerson (stale IR dropped), and Drew Kendall all cleared.",
+    "HOU_defense_OL": "Ed Ingram (Doubtful) + Togiai/To'oTo'o/Hall (Q, Wed unposted) thin interior trenches/LB, while Anderson/Hunter/Clowney/Stingley/Lassiter/Blankenship were all Tue FP."
+  },
+  "team_injury_term": {
+    "HOU": {
+      "before": -3.46,
+      "after": -3.35
+    },
+    "PHI": {
+      "before": -4.44,
+      "after": -4.07
+    }
+  },
+  "net_injury_swing_toward_PHI": 0.26,
+  "model_note": "Net +0.26 toward PHI (PHI cleared Dickerson stale IR + Nolan Smith/Campbell/Kendall/Stowers and re-tiered depth OUTs, offsetting Barkley/Woolen OUT and Carter DNPx3 Q; HOU re-tiered Klein/To'oTo'o/Hall while Wed report unposted). Raw B$ PHI +9.53 -> +9.27 (official HOU -9.5 / PHI +9.5 unchanged).",
+  "b_line_home_spread": {
+    "before_raw": 9.53,
+    "after_raw": 9.27,
+    "published": 9.5,
+    "street_dk": 7,
+    "ou_dk": 35.5,
+    "shadow_dvoa_blend": 6.32
+  },
+  "confidence": "Moderate (PHI official FINAL; HOU official Wed report unposted at pull — re-check Thu pre-kick for HOU report & Jalen Carter status)"
+}
