@@ -100,3 +100,31 @@ Pulled 2026-12-25 4:28 PM ET (America/New_York). Stamp `injury_pulled=2026-12-25
 - ESPN API timestamp 2026-12-25T21:23:22Z.
 
 Sources: ESPN injuries API; nfl.com Week 16 official injury report; Week 16 scoreboard.
+
+## Saturday update 2026-12-26a
+
+- ARI Jeremiyah Love (RB1): QUESTIONABLE -> CLEARED impact=0.2
+- ATL Kendal Daniels (LB): QUESTIONABLE -> CLEARED impact=None
+- DAL Shavon Revel Jr. (CB1): QUESTIONABLE -> CLEARED impact=None
+- IND Akeem Davis-Gaither (LB): QUESTIONABLE -> CLEARED impact=0.2
+- JAX Jalen McLeod (LB): QUESTIONABLE -> CLEARED impact=None
+- JAX Quinn Ewers (DEPTH): QUESTIONABLE -> CLEARED impact=None
+- JAX Bhayshul Tuten (RB1): QUESTIONABLE -> CLEARED impact=0.25
+- CAR Jonathon Brooks (RB1): IR -> CLEARED impact=None
+- CLE Raheim Sanders (RB1): IR -> CLEARED impact=None
+- MIN Jordan Mason (RB1): IR -> CLEARED impact=0.2
+- NO Audric Estime (RB1): IR -> CLEARED impact=None
+- NYG Korie Black (CB1): IR -> CLEARED impact=None
+- SF Demarcus Robinson (WR2): IR -> CLEARED impact=None
+- ATL Billy Bowman Jr. (CB1): NEW -> OUT impact=None
+- DAL Camden Brown (WR2): NEW -> OUT impact=None
+- JAX LeQuint Allen Jr. (RB1): QUESTIONABLE -> OUT impact=None
+- KC Omarr Norman-Lott (IDL): QUESTIONABLE -> OUT impact=0.1
+- KC Felix Anudike-Uzomah (EDGE1): DOUBTFUL -> OUT impact=None
+- LV Jeremy Chinn (S): QUESTIONABLE -> OUT impact=0.24
+- LV Michael Mayer (TE1): QUESTIONABLE -> OUT impact=0.2
+- PIT Sean Murphy-Bunting (CB1): QUESTIONABLE -> OUT impact=None
+- PIT Chris Boswell (K): NEW -> QUESTIONABLE impact=None
+- SF Dominick Puni (OG): NEW -> OUT impact=0.25
+- SF Deommodore Lenoir (CB1): QUESTIONABLE -> OUT impact=0.24
+- SF Dre Greenlaw (LB): NEW -> QUESTIONABLE impact=0.25

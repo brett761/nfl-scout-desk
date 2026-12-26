@@ -1,14 +1,14 @@
 {
-  "pulled": "2026-12-25b",
-  "pulled_et": "2026-12-25 4:28 PM ET (America/New_York)",
-  "phase": "FINAL",
+  "pulled": "2026-12-26a",
+  "pulled_et": "2026-12-26 10:13 AM ET (America/New_York)",
+  "phase": "WORKING-SAT",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/league/2026/reg16",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16&year=2026"
   ],
-  "note": "FINAL Friday Game Status 2026-12-25b (Week 16 Sat/Sun/SNF/MNF card; prior seed 2026-12-25a WORKING-FRI). TNF HOU@PHI FINAL (HOU 17-13) & Fri Christmas GB@CHI FINAL (CHI 21-19); Fri/Sat clubs GB/CHI/BUF/DEN/LAR/SEA/CIN/IND/WSH/MIN held verbatim from official nfl.com FINAL 2026-12-25a. 10 posted Sunday club official Friday FINAL reports applied (BAL, CAR, CLE, LAC, MIA, NE, NO, NYJ, TB, TEN); 8 unposted Sun/SNF clubs follow live ESPN Friday tags (ARI, ATL [Bijan/London OUT], DAL, JAX [Lawrence cleared], KC, LV, PIT [Fri col blank], SF [Evans/Deebo OUT]); MNF NYG/DET final posts Saturday. W16 FINAL manual overrides: ATL London 0.45, SF Deebo 0.35, CAR Waller 0.30, LAC Tre Harris 0.20, MIA Savaiinaea 0.10; standing manuals kept (TB Sills 0.0). Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto",
-  "espn_timestamp": "2026-12-25T21:23:22Z",
+  "note": "Saturday 2026-12-26a: Friday FINAL 2026-12-25b plus ESPN changes since that pull (Week 16 Sat/Sun/SNF/MNF). NYG/DET final report posts later Saturday. W16 FINAL manual overrides: ATL London 0.45, SF Deebo 0.35, CAR Waller 0.30, LAC Tre Harris 0.20, MIA Savaiinaea 0.10; standing manuals kept (TB Sills 0.0). Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto",
+  "espn_timestamp": "2026-12-26T15:12:46Z",
   "teams": {
     "ARI": [
       {
@@ -26,16 +26,6 @@
         "note": "Slovis (abdomen) has been ruled out for Sunday's game against the Saints, Dani Sureck of the Cardinals' official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Jeremiyah Love",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Mike LaFleur said Friday that Love (ankle) is expected to play Sunday, but the rookie running back will be on a \"pitch count,\" Dani Sureck of the Cardinals' official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
       },
       {
         "name": "Jayden Williams",
@@ -213,14 +203,6 @@
         "valuation_note": "W16 FINAL valuation: ATL WR1 OUT (ESPN Fri 3:38 PM ET; Madden 93.0, PFF 88.0). Auto tagged WR2 capped at 0.25 under-prices true WR1 OUT + skill-position cluster with Bijan Robinson OUT and Michael Penix Jr. IR."
       },
       {
-        "name": "Kendal Daniels",
-        "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Daniels (Achilles) was a limited practice participant Thursday, Tori McElhaney of the Falcons' official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "Michael Penix Jr.",
         "pos": "QB1",
         "status": "IR",
@@ -284,6 +266,14 @@
         "on": true,
         "impact": 0.2,
         "impact_source": "madden"
+      },
+      {
+        "name": "Billy Bowman Jr.",
+        "pos": "CB1",
+        "status": "OUT",
+        "note": "Bowman (hamstring) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
       }
     ],
     "BAL": [
@@ -583,14 +573,6 @@
         "pos": "WR2",
         "status": "IR",
         "note": "Legette (knee) isn't eligible to play in Carolina's remaining four games of the regular season after the Panthers used their eighth and final designation to return from injured reserve on cornerback Jaycee Horn (quadriceps) on Wednesday, Darin Gantt of the team's official site re",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Jonathon Brooks",
-        "pos": "RB1",
-        "status": "IR",
-        "note": "Panthers head coach Dave Canales said Tuesday that Brooks (groin) will be activated from injured reserve this week, Joe Person of The Athletic reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -981,14 +963,6 @@
         "impact_source": "madden"
       },
       {
-        "name": "Raheim Sanders",
-        "pos": "RB1",
-        "status": "IR",
-        "note": "Sanders (hip) is questionable for Sunday's game against the Raiders, Mary Kay Cabot of the Cleveland Plain Dealer reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "Michael Burton",
         "pos": "DEPTH",
         "status": "IR",
@@ -1042,14 +1016,6 @@
         "pos": "RB1",
         "status": "IR",
         "note": "Goodson (knee) was a full participant in Thursday's practice, Patrik Walker of the Cowboys' official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Shavon Revel Jr.",
-        "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Cowboys head coach Brian Schottenheimer confirmed that Revel underwent surgery Tuesday to repair a fractured left ring finger but still has a chance to play Sunday versus the Jaguars, Todd Archer of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1120,6 +1086,14 @@
         "injury": "Hip",
         "impact": 0.1,
         "impact_source": "manual"
+      },
+      {
+        "name": "Camden Brown",
+        "pos": "WR2",
+        "status": "OUT",
+        "note": "Brown (collarbone) is listed as out for Sunday's game against Jacksonville, Patrik Walker of the Cowboys' official site reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
       }
     ],
     "DEN": [
@@ -1601,16 +1575,6 @@
         "impact_source": "madden"
       },
       {
-        "name": "Akeem Davis-Gaither",
-        "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Akeem Davis-Gaither \u2014 official Week 16 Game Status QUESTIONABLE (nfl.com, Fri 12/25 AM); ESPN showed IR at pull. The Colts designated Davis-Gaither (knee) to return from injured reserve Tuesday, Aaron Wilson of KPRC 2 Houston reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
         "name": "CJ Allen",
         "pos": "LB",
         "status": "IR",
@@ -1702,16 +1666,6 @@
     ],
     "JAX": [
       {
-        "name": "Bhayshul Tuten",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Tuten (ankle/foot) remained a limited participant in practice Thursday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
-      },
-      {
         "name": "Travis Hunter",
         "pos": "WR2",
         "status": "QUESTIONABLE",
@@ -1732,16 +1686,8 @@
       {
         "name": "LeQuint Allen Jr.",
         "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Allen (shoulder) did not practice Wednesday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Quinn Ewers",
-        "pos": "DEPTH",
-        "status": "QUESTIONABLE",
-        "note": "The Jaguars listed Ewers as a limited participant in Wednesday's practice due to a hip injury.",
+        "status": "OUT",
+        "note": "Allen (shoulder) is listed as out for Sunday's game against Dallas.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1754,14 +1700,6 @@
         "on": true,
         "impact": 0.25,
         "impact_source": "pff"
-      },
-      {
-        "name": "Jalen McLeod",
-        "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Liam Coen said Tuesday that McLeod is back in concussion protocol after Monday night's win over the Steelers, Ryan O'Halloran of The Florida Times-Union reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
       },
       {
         "name": "Matt Dickerson",
@@ -1838,16 +1776,16 @@
       {
         "name": "Felix Anudike-Uzomah",
         "pos": "EDGE1",
-        "status": "DOUBTFUL",
-        "note": "Head coach Andy Reid said after Monday's 23-20 loss to the Patriots that Anudike-Uzomah dislocated his elbow during the contest, Sam McDowell of The Kansas City Star reports.",
+        "status": "OUT",
+        "note": "Anudike-Uzomah (elbow) has been ruled out for Sunday's game against the 49ers.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
       {
         "name": "Omarr Norman-Lott",
         "pos": "IDL",
-        "status": "QUESTIONABLE",
-        "note": "Norman-Lott (knee) is inactive for Monday night's game against the Patriots.",
+        "status": "OUT",
+        "note": "Norman-Lott (knee/illness) has been ruled out for Sunday's Week 16 clash against the 49ers.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "injury": "NIR (Personal) / Knee",
@@ -2238,8 +2176,8 @@
       {
         "name": "Jeremy Chinn",
         "pos": "S",
-        "status": "QUESTIONABLE",
-        "note": "Chinn (back) didn't practice Thursday, Ryan McFadden of ESPN.com reports.",
+        "status": "OUT",
+        "note": "Chinn (back) is listed as out for Sunday's game versus the Titans.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.24,
@@ -2258,8 +2196,8 @@
       {
         "name": "Michael Mayer",
         "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Mayer didn't practice Wednesday due to a knee injury.",
+        "status": "OUT",
+        "note": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -2526,16 +2464,6 @@
         "impact_source": "madden"
       },
       {
-        "name": "Jordan Mason",
-        "pos": "RB1",
-        "status": "IR",
-        "note": "Head coach Kevin O'Connell said Friday that Mason (thumb) is listed as questionable for Sunday's game against the Colts after practicing fully all week, Alec Lewis of The Athletic reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
         "name": "Nick Samac",
         "pos": "C",
         "status": "IR",
@@ -2723,14 +2651,6 @@
         "impact_source": "madden"
       },
       {
-        "name": "Audric Estime",
-        "pos": "RB1",
-        "status": "IR",
-        "note": "The Saints placed Estime (thigh) on injured reserve Saturday, Ross Jackson of WWL Louisiana reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "Bryan Bresee",
         "pos": "IDL",
         "status": "IR",
@@ -2785,14 +2705,6 @@
         "pos": "C",
         "status": "IR",
         "note": "The Giants placed Hudson (ankle) on injured reserve Thursday, Dan Salomone of the team's official site reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Korie Black",
-        "pos": "CB1",
-        "status": "IR",
-        "note": "Black (groin) was not activated from injured reserve and has been ruled out for Sunday's game against the Browns, Dan Salomone and Matt Citak of the Giants' official site report.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3090,8 +3002,8 @@
       {
         "name": "Sean Murphy-Bunting",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Ravens, Brooke Pryor of ESPN.com reports.",
+        "status": "OUT",
+        "note": "Murphy-Bunting (quadriceps) has been ruled out for Sunday's game against the Panthers.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3140,6 +3052,14 @@
         "on": true,
         "impact": 0.2,
         "impact_source": "pff"
+      },
+      {
+        "name": "Chris Boswell",
+        "pos": "K",
+        "status": "QUESTIONABLE",
+        "note": "Boswell (back) is listed as questionable for Sunday's game against the Panthers, Teresa Varley of the Steelers' official site reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
       }
     ],
     "SEA": [
@@ -3272,8 +3192,8 @@
       {
         "name": "Deommodore Lenoir",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Lenoir (knee) will have a chance to return to practice ahead of the 49ers' Week 16 contest against the Chiefs, David Lombardi of SFStandard.com reports.",
+        "status": "OUT",
+        "note": "Lenoir (knee) has been ruled out for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "injury": "Knee (MCL sprain)",
@@ -3343,14 +3263,6 @@
         "on": true
       },
       {
-        "name": "Demarcus Robinson",
-        "pos": "WR2",
-        "status": "IR",
-        "note": "Robinson (ankle) is listed as questionable for Sunday's game against the Raiders, with 49ers coach Kyle Shanahan saying Friday that the wideout likely will be activated from injured reserve, Nick Wagoner of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "Nick Martin",
         "pos": "LB",
         "status": "IR",
@@ -3377,6 +3289,26 @@
         "on": true,
         "impact": 0.25,
         "impact_source": "pff"
+      },
+      {
+        "name": "Dominick Puni",
+        "pos": "OG",
+        "status": "OUT",
+        "note": "Puni (knee) has been ruled out for Sunday's Week 16 tilt against Kansas City, Harrison Rich of the San Francisco Chronicle reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Dre Greenlaw",
+        "pos": "LB",
+        "status": "QUESTIONABLE",
+        "note": "Greenlaw (neck) is listed as questionable for Sunday's game against the Chiefs, Harrison Rich of the San Francisco Chronicle reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
       }
     ],
     "TB": [
@@ -3777,5 +3709,5 @@
       }
     ]
   },
-  "stamp": "2026-12-25b"
+  "stamp": "2026-12-26a"
 }
