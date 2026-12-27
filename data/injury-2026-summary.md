@@ -128,3 +128,28 @@ Sources: ESPN injuries API; nfl.com Week 16 official injury report; Week 16 scor
 - SF Dominick Puni (OG): NEW -> OUT impact=0.25
 - SF Deommodore Lenoir (CB1): QUESTIONABLE -> OUT impact=0.24
 - SF Dre Greenlaw (LB): NEW -> QUESTIONABLE impact=0.25
+
+## Sunday update 2026-12-27a
+
+- BAL Adam Randall (RB1): IR -> CLEARED impact=None
+- CLE Quincy Williams (LB): QUESTIONABLE -> CLEARED impact=0.5
+- LV Carter Runyon (TE1): IR -> CLEARED impact=None
+- MIA Kyle Louis (LB): IR -> CLEARED impact=None
+- NYJ Tim Patrick (WR2): IR -> CLEARED impact=0.2
+- PIT Chris Boswell (K): QUESTIONABLE -> CLEARED impact=None
+- ARI Andrew Wingard (S): IR -> QUESTIONABLE impact=0.2
+- BAL Nate Wiggins (CB1): DOUBTFUL -> OUT impact=0.25
+- BAL Jaylinn Hawkins (S): NEW -> OUT impact=0.25
+- CAR Jaycee Horn (CB1): QUESTIONABLE -> IR impact=0.25
+- DAL Tyler Goodson (RB1): IR -> QUESTIONABLE impact=None
+- DET Trevor Nowaske (LB): NEW -> QUESTIONABLE impact=None
+- DET Blake Miller (RT): IR -> OUT impact=0.2
+- MIA Trey Moore (LB): IR -> QUESTIONABLE impact=0.2
+- NE Christian Gonzalez (CB1): NEW -> QUESTIONABLE impact=0.5
+- NYG Jon Runyan (OG): QUESTIONABLE -> OUT impact=None
+- NYG Deonte Banks (CB1): NEW -> OUT impact=0.25
+- NYG Paulson Adebo (CB1): QUESTIONABLE -> OUT impact=0.2
+- NYG Darnell Mooney (WR2): QUESTIONABLE -> OUT impact=0.2
+- NYJ Dylan Parham (OG): QUESTIONABLE -> DOUBTFUL impact=0.2
+- PIT Pat Freiermuth (TE1): QUESTIONABLE -> OUT impact=0.2
+- SF Isaac Guerendo (RB1): PUP -> OUT impact=None
