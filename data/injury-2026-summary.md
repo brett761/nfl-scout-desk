@@ -153,3 +153,15 @@ Sources: ESPN injuries API; nfl.com Week 16 official injury report; Week 16 scor
 - NYJ Dylan Parham (OG): QUESTIONABLE -> DOUBTFUL impact=0.2
 - PIT Pat Freiermuth (TE1): QUESTIONABLE -> OUT impact=0.2
 - SF Isaac Guerendo (RB1): PUP -> OUT impact=None
+
+## Monday update 2026-12-28a
+
+Pulled 2026-12-28 10:20 AM ET (America/New_York). Stamp injury_pulled=2026-12-28a WORKING-MON Monday ESPN refresh (prior seed 2026-12-27b WORKING-SUN). Week 16 Sunday/SNF FINAL; MNF NYG@DET tonight 8:15 PM ET (NYG/DET soft-protected); Week 17 open, all 32 clubs play, TNF CIN@BAL Thu 12/31. Official Week 17 sheet not out until Wed ~4pm ET — ESPN working list only. No rumor designations.
+
+Material / notable vs 2026-12-27b:
+- NEW QUESTIONABLE: BUF DJ Moore (WR1, knee), CAR Damien Lewis (OG, knee MRI), DAL CeeDee Lamb (WR, concussion protocol), JAX Brian Thomas Jr. (WR, hamstring), JAX Josh Cameron (WR, concussion evaluation), KC Jadon Canady (CB, separated shoulder), MIA Jarrett Kingston (RT, knee, did not return), NYJ Geno Smith (QB1, knee/MCL, imaging), TEN Alontae Taylor (CB, concussion).
+- NEW DOUBTFUL: CHI Kyle Monangai (RB, knee, expected to miss 2-to-4 weeks), CIN Shemar Stewart (EDGE, knee, week-to-week, not expected Week 17).
+- CLEARED played-through Questionable tags (ESPN Active): ARI Andrew Wingard, BAL Marlon Humphrey, BUF Greg Rousseau, CAR Jalen Coker, CHI Dillon Thieneman, CIN Jonathan Allen, CIN Oren Burks, CLE Tytus Howard, DEN Malcolm Roach, DEN Mike McGlinchey, GB Warren Brinson, LAC David Njoku, LAC Kimani Vidal, LAR Myles Garrett, MIA Trey Moore, NE Christian Gonzalez, NE Rhamondre Stevenson, NE Tommy DeVito, NYJ David Bailey, NYJ Jeremy Ruckert, SF Dre Greenlaw, TB Alex Anzalone, TB Justin Skule, WSH Frankie Luvu. BAL Bilhal Kone Q dropped (not on ESPN).
+- IR moves: BAL Mike Green, CIN Kyle Dugger, DAL Camden Brown, NE Reggie Gilliam, NE TreVeyon Henderson, NO Martin Emerson Jr., NYJ Anez Cooper, PIT Sean Murphy-Bunting. CHI Coby Bryant and Zavier Scott held at official Week 16 QUESTIONABLE.
+- Not re-added: finished-game inactive leftovers HOU Ed Ingram / Henry To'oTo'o / Marlin Klein / Tank Dell / Tommy Togiai, PHI Jonathan Jones, ATL C.J. Henderson, MIA JuJu Brents, DAL Malik Hooker, DAL Otito Ogbonnia.
+- Held: BAL Rashod Bateman OUT (Commissioner's Exempt List), BAL Kyle Hamilton Q, NE Harold Landry III OUT (PUP), JAX Daniel Faalele OUT impact 0.25.
