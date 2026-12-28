@@ -1,14 +1,14 @@
 {
-  "pulled": "2026-12-27a",
-  "pulled_et": "2026-12-27 10:08 AM ET (America/New_York)",
+  "pulled": "2026-12-27b",
+  "pulled_et": "2026-12-27 7:04 PM ET (America/New_York)",
   "phase": "WORKING-SUN",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/league/2026/reg16",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16&year=2026"
   ],
-  "note": "Sunday 2026-12-27a: Saturday 2026-12-26a plus ESPN changes since that pull (Week 16 Sun/SNF/MNF), before gameday inactives. W16 FINAL manual overrides: ATL London 0.45, SF Deebo 0.35, CAR Waller 0.30, LAC Tre Harris 0.20, MIA Savaiinaea 0.10; standing manuals kept (TB Sills 0.0). Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto",
-  "espn_timestamp": "2026-12-27T15:07:39Z",
+  "note": "WORKING-SUN 2026-12-27b (Sunday ~7:05 PM ET pre-kick SNF inactives; prior seed 2026-12-27a WORKING-SUN). JAX@DAL SNF tonight 8:20 PM ET: applied official inactives / actives for JAX and DAL only; other clubs left at 2026-12-27a. JAX: Travis Hunter Q->OUT (inactive, thumb); Daniel Faalele added OUT (starting G, ankle inactive, not on desk list; OG base 0.25); LeQuint Allen Jr. OUT held; IR held. Did not add depth-scratch inactives Bryan Thomas Jr., Albert Regis, Kaevon Merriweather, Jalen Huskey (coach's decision). DAL: Tyler Goodson Q->Active (cleared; ESPN Active, not inactive); Camden Brown OUT held; IR held. Did not add Otito Ogbonnia (ankle inactive, rotational DT, starter_flag 0, ~42% snaps) or depth-scratch inactives Zacch Pickens, Malik Hooker, Elijah Klein, Justin Barron (coach's decision) \u2014 no invented impacts. MNF NYG@DET and finished Week 16 clubs unchanged. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves. | prior: Sunday 2026-12-27a: Saturday 2026-12-26a plus ESPN changes since that pull (Week 16 Sun/SNF/MNF), before gameday inactives. W16 FINAL manual overrides: ATL London 0.45, SF Deebo 0.35, CAR Waller 0.30, LAC Tre Harris 0.20, MIA Savaiinaea 0.10; standing manuals kept (TB Sills 0.0). Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto",
+  "espn_timestamp": "2026-12-28T00:02:57Z",
   "teams": {
     "ARI": [
       {
@@ -1003,14 +1003,6 @@
     ],
     "DAL": [
       {
-        "name": "Tyler Goodson",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "The Cowboys activated Goodson (knee) from injured reserve Saturday, and he remains questionable for Sunday's tilt against Jacksonville, Joe Hoyt of The Dallas Morning News reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "DaRon Bland",
         "pos": "CB1",
         "status": "IR",
@@ -1667,8 +1659,8 @@
       {
         "name": "Travis Hunter",
         "pos": "WR2",
-        "status": "QUESTIONABLE",
-        "note": "Hunter (thumb) did not participate during the media-viewing portion of practice Thursday, Juston Lewis of The Florida Times-Union reports.",
+        "status": "OUT",
+        "note": "Travis Hunter is inactive for Sunday night vs Dallas (ESPN inactive, thumb, 2026-12-27 ~6:52 PM ET); was QUESTIONABLE. Hunter (thumb) did not participate during the media-viewing portion of practice Thursday, Juston Lewis of The Florida Times-Union reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
@@ -1769,6 +1761,16 @@
         "note": "Braswell (knee) reverted from waivers to Jacksonville's injured reserve list Wednesday, Aaron Wilson of KPRC 2 Houston reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
+      },
+      {
+        "name": "Daniel Faalele",
+        "pos": "OG",
+        "status": "OUT",
+        "note": "Faalele (ankle) is inactive for Sunday night vs Dallas (ESPN inactive, 2026-12-27 ~6:52 PM ET). Not on the desk injury list; starting G (Week 16 trail-4 snap 69.8%, starter_flag 1). No Madden/PFF match; OG position base 0.25.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "pos_base"
       }
     ],
     "KC": [
@@ -3694,5 +3696,5 @@
       }
     ]
   },
-  "stamp": "2026-12-27a"
+  "stamp": "2026-12-27b"
 }
