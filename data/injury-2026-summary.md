@@ -169,3 +169,19 @@ Material / notable vs 2026-12-27b:
 ## Monday MNF update 2026-12-28b
 
 Pulled 2026-12-28 7:06 PM ET (America/New_York). WORKING-MON 2026-12-28b (Monday pre-kick MNF inactives; prior seed 2026-12-28a WORKING-MON). NYG@DET MNF tonight 8:15 PM ET: applied official inactives / actives for NYG and DET only; other clubs left at 2026-12-28a. DET: Isiah Pacheco Q->OUT (inactive, ankle); Devin Cochran Q->OUT (inactive, knee); Amon-Ra St. Brown Q->Active (cleared; official Lions report says active); Trevor Nowaske Q->Active (cleared; not on Lions inactives); Tyler Lacy Q->Active (cleared; not on Lions inactives). Blake Miller OUT held; IR held. Did not add depth-scratch inactives Isaac TeSlaa, Tyrus Wheat, Keith Abney II, Ennis Rakestraw Jr. - no invented impacts. NYG: Jon Runyan, Deonte Banks, Paulson Adebo, Darnell Mooney OUT held; IR held. Did not add Giants depth-scratch inactives Dominic Zvada, J.C. Davis, Thomas Fidone II - no invented impacts. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves.
+
+
+## Tuesday update 2026-12-29a
+
+Pulled 2026-12-29 10:16 AM ET (America/New_York). Stamp `injury_pulled=2026-12-29a` **WORKING-TUE** Tuesday ESPN refresh (prior seed 2026-12-28b WORKING-MON). Week 16 fully FINAL incl. MNF NYG@DET; Week 17 open, all 32 clubs play, TNF BAL@CIN Thu 12/31. nfl.com Week 17 URL still redirects to the Week 16 official report, so ESPN working list only. No rumor designations. No protects.
+
+Material / notable vs 2026-12-28b:
+- NEW OUT: MIA Malik Willis (QB1, core muscle surgery, misses final two games), LV Tyler Linderbaum (C, season-ending biceps surgery), CLE Maliek Collins (IDL, torn Achilles), DAL Luke Schoonmaker (TE, high ankle sprain, final two games), DAL Shavon Revel Jr. (CB, dislocated ankle, remainder of season), SF Romello Height (EDGE, MCL sprain, final two games), TB Josiah Trotter (LB, torn ACL).
+- NEW DOUBTFUL: PHI Jeremiah Trotter Jr. (LB, torn ACL).
+- NEW QUESTIONABLE: DET Jahmyr Gibbs (RB1, hip contusion), DET Brian Branch (S, concussion protocol / torso and back), DET Chris Hubbard (OG, knee MRI Tuesday), BAL Marlon Humphrey (CB1, neck, DNP Monday walkthrough), BAL Kaimon Rucker (LB, shoulder), BUF Dalton Kincaid (TE1, hip), CIN Dax Hill (CB1, concussion/shoulder), CIN Samaje Perine (RB1, knee), LAR Colby Parkinson (TE1, hip), LAR David Quessenberry (RT, shin), LAR Emmanuel Forbes Jr. (CB1, dislocated elbow), SF Ji'Ayir Brown (S, groin, day-to-day), SF Mykel Williams (EDGE, concussion protocol), NYG J.J. McCarthy (backup QB, right hand).
+- CAR Damien Lewis QUESTIONABLE -> DOUBTFUL (Grade 2 MCL sprain, week-to-week).
+- ESPN reset many finished-game OUT tags to bare Questionable; followed ESPN working tags as-is (examples: ATL Bijan Robinson and Drake London OUT -> QUESTIONABLE, day-to-day; SF Mike Evans and Deebo Samuel OUT -> QUESTIONABLE; NYG Deonte Banks / Paulson Adebo / Darnell Mooney OUT -> QUESTIONABLE).
+- CLEARED: CIN Chase Brown and Colbie Young now ESPN Active.
+- Not re-added: DAL Malik Hooker Sunday-night inactive leftover (same ESPN Questionable stub).
+- Held: BAL Rashod Bateman OUT (Commissioner's Exempt List, absent from ESPN), NE Harold Landry III OUT (PUP, absent from ESPN). JAX Daniel Faalele ESPN Questionable; pos_base impact 0.25 preserved.
+- IR: ARI Jon Gaines II, BAL John Jenkins, NYJ Jordan Meredith placed on IR. CHI Coby Bryant and Zavier Scott now ESPN IR. NYJ Anez Cooper activated from IR, ESPN Questionable.
