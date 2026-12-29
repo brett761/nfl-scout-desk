@@ -6,11 +6,11 @@ Durable player store for the nfl-scout desk.
 |--|--|
 | DB | `pff-players-2026.sqlite` |
 | Index | `pff-players-2026-index.json` |
-| Season | 2026 REG weeks 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15 |
-| Pulled | 2026-12-22 09:59 ET |
-| Players | 1989 |
+| Season | 2026 REG weeks 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16 |
+| Pulled | 2026-12-29 09:58 ET |
+| Players | 2018 |
 | Teams | 32 |
-| With unit grade | 1929 |
+| With unit grade | 1960 |
 
 ## Schema (`players`)
 
