@@ -1,0 +1,840 @@
+{
+ "week": "2026-W16",
+ "pulled": "2026-12-29T15:18:38Z",
+ "pulled_et": "2026-12-29 10:18 AM ET",
+ "n_games": 16,
+ "summary": {
+  "helped_live": "11/16",
+  "helped_shrunk": "10/16",
+  "mae_with": 8.318,
+  "mae_without": 8.878,
+  "mae_half": 8.593,
+  "pool_w2_w16_helped": "112/221",
+  "pool_mae_with": 9.925,
+  "pool_mae_without": 9.901,
+  "pool_mae_half": 9.892,
+  "big_terms_w16": "5/7 (LAR@SEA +2.14 helped; WSH@MIN +1.80 hurt; ARI@NO +2.20 helped; CLE@BAL -4.05 hurt; NE@NYJ +2.61 helped; TEN@LV +1.87 helped; SF@KC +2.03 helped)",
+  "big_terms_pool": "32/68",
+  "backup_qb_sides_vs_close_w16": "4/6 (PHI W, NO W, BAL W, NE L, ATL L, NYG W)",
+  "backup_qb_sides_vs_close_w3_w16": "33/58",
+  "q_nonol_played_w16": "17/27 (63%)",
+  "q_nonol_played_w6_w16": "236/357 (66%)",
+  "q_all_w16": {
+   "n": 48,
+   "points": 4.67,
+   "played_points": 2.82,
+   "played": 24
+  },
+  "doubtful_out_w16": "2/2 non-OL (3/3 all)",
+  "doubtful_out_cum": "44/44",
+  "w11_rules": {
+   "drop_half_fired": true,
+   "confirm_half_fired": false
+  }
+ },
+ "qb_cases": [
+  {
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "qb": "Jalen Hurts (QB1 IR -0.99) \u2192 Tanner McKee 14/26",
+   "term": -0.99,
+   "result": "Actual home margin -4; QB term hurt by 0.99; team vs close W."
+  },
+  {
+   "team": "NO",
+   "game": "ARI@NO",
+   "qb": "Tyler Shough (QB1 OUT -0.74) \u2192 Spencer Rattler 18/27",
+   "term": -0.74,
+   "result": "Actual home margin +25; QB term hurt by 0.74; team vs close W."
+  },
+  {
+   "team": "BAL",
+   "game": "CLE@BAL",
+   "qb": "Lamar Jackson (QB1 IR -1.50), Tyler Huntley (QB1 IR -1.50) \u2192 Jacoby Brissett 22/33",
+   "term": -3.0,
+   "result": "Actual home margin +3; QB term hurt by 3.00; team vs close W."
+  },
+  {
+   "team": "NE",
+   "game": "NE@NYJ",
+   "qb": "Drake Maye (QB1 OUT -1.50) \u2192 Tommy DeVito 9/13, Behren Morton 0/1",
+   "term": 1.5,
+   "result": "Actual home margin +34; QB term helped by 1.50; team vs close L."
+  },
+  {
+   "team": "ATL",
+   "game": "TB@ATL",
+   "qb": "Michael Penix Jr. (QB1 IR -1.50) \u2192 Daniel Jones 20/31",
+   "term": -1.5,
+   "result": "Actual home margin -17; QB term helped by 1.50; team vs close L."
+  },
+  {
+   "team": "NYG",
+   "game": "NYG@DET",
+   "qb": "Jaxson Dart (QB1 IR -0.49) \u2192 J.J. McCarthy 16/29, Jameis Winston 2/3",
+   "term": 0.49,
+   "result": "Actual home margin +7; QB term hurt by 0.49; team vs close W."
+  }
+ ],
+ "ir_cluster_cases": [
+  {
+   "team": "HOU",
+   "game": "HOU@PHI",
+   "players": 12,
+   "points": 2.85,
+   "term": 2.85,
+   "delta_err_removing": 2.85,
+   "top": [
+    "Dylan Horton (EDGE1 IR -0.25)",
+    "Dominique Robinson (EDGE1 IR -0.25)",
+    "Blake Fisher (RT IR -0.25)",
+    "Jake Hummel (LB IR -0.25)"
+   ]
+  },
+  {
+   "team": "PHI",
+   "game": "HOU@PHI",
+   "players": 7,
+   "points": 1.89,
+   "term": -1.89,
+   "delta_err_removing": -1.89,
+   "top": [
+    "Zack Baun (LB IR -0.50)",
+    "Jakorian Bennett (CB1 IR -0.25)",
+    "Dameon Pierce (RB1 IR -0.25)",
+    "Grant Calcaterra (TE1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "GB",
+   "game": "GB@CHI",
+   "players": 8,
+   "points": 1.85,
+   "term": 1.85,
+   "delta_err_removing": -1.61,
+   "top": [
+    "Collin Oliver (EDGE1 IR -0.25)",
+    "Karl Brooks (IDL IR -0.25)",
+    "Tucker Kraft (TE1 IR -0.25)",
+    "Josh Whyle (TE1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "CHI",
+   "game": "GB@CHI",
+   "players": 10,
+   "points": 2.4,
+   "term": -2.4,
+   "delta_err_removing": 2.4,
+   "top": [
+    "Elijah Hicks (S IR -0.25)",
+    "Stephen Carlson (TE1 IR -0.25)",
+    "Devin Bush (LB IR -0.25)",
+    "Josh Blackwell (CB1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "BUF",
+   "game": "BUF@DEN",
+   "players": 7,
+   "points": 1.65,
+   "term": 1.65,
+   "delta_err_removing": -1.65,
+   "top": [
+    "Zane Durant (IDL IR -0.25)",
+    "Greg Gaines (IDL IR -0.25)",
+    "Joshua Palmer (WR2 IR -0.25)",
+    "Ar'maj Reed-Adams (OG IR -0.25)"
+   ]
+  },
+  {
+   "team": "DEN",
+   "game": "BUF@DEN",
+   "players": 6,
+   "points": 1.5,
+   "term": -1.5,
+   "delta_err_removing": 1.5,
+   "top": [
+    "Caleb Lohner (TE1 IR -0.25)",
+    "Sai'vion Jones (EDGE1 IR -0.25)",
+    "Jonah Elliss (LB IR -0.25)",
+    "Nick Gargiulo (OG PUP -0.25)"
+   ]
+  },
+  {
+   "team": "LAR",
+   "game": "LAR@SEA",
+   "players": 15,
+   "points": 3.85,
+   "term": 3.85,
+   "delta_err_removing": 3.85,
+   "top": [
+    "Puka Nacua (WR1 IR -0.50)",
+    "Davante Adams (WR2 IR -0.25)",
+    "Warren McClendon Jr. (RT IR -0.25)",
+    "Bill Murray (OG IR -0.25)"
+   ]
+  },
+  {
+   "team": "SEA",
+   "game": "LAR@SEA",
+   "players": 7,
+   "points": 1.6,
+   "term": -1.6,
+   "delta_err_removing": -1.6,
+   "top": [
+    "Julian Neal (CB1 IR -0.25)",
+    "George Holani (RB1 IR -0.25)",
+    "Anthony Bradford (OG IR -0.25)",
+    "Elijah Arroyo (TE1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "IND",
+   "game": "CIN@IND",
+   "players": 10,
+   "points": 2.7,
+   "term": -2.7,
+   "delta_err_removing": 2.7,
+   "top": [
+    "Sauce Gardner (CB1 IR -0.50)",
+    "CJ Allen (LB IR -0.25)",
+    "Grover Stewart (IDL IR -0.25)",
+    "Alec Pierce (WR1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "WSH",
+   "game": "WSH@MIN",
+   "players": 13,
+   "points": 3.3,
+   "term": 3.3,
+   "delta_err_removing": -3.3,
+   "top": [
+    "Terry McLaurin (WR2 IR -0.50)",
+    "Dyami Brown (WR2 IR -0.25)",
+    "Luke McCaffrey (WR2 IR -0.25)",
+    "Laremy Tunsil (LT IR -0.25)"
+   ]
+  },
+  {
+   "team": "MIN",
+   "game": "WSH@MIN",
+   "players": 8,
+   "points": 1.95,
+   "term": -1.95,
+   "delta_err_removing": 1.95,
+   "top": [
+    "Andrew Van Ginkel (LB IR -0.35)",
+    "Gavin Bartholomew (TE1 IR -0.25)",
+    "Bo Richter (LB IR -0.25)",
+    "Demond Claiborne (RB1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "ARI",
+   "game": "ARI@NO",
+   "players": 16,
+   "points": 3.7,
+   "term": 3.7,
+   "delta_err_removing": 3.7,
+   "top": [
+    "Jayden Williams (RT IR -0.25)",
+    "L.J. Collier (EDGE1 IR -0.25)",
+    "Hjalte Froholdt (C IR -0.25)",
+    "Teagan Quitoriano (TE1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "CAR",
+   "game": "CAR@PIT",
+   "players": 10,
+   "points": 2.6,
+   "term": 2.6,
+   "delta_err_removing": -2.6,
+   "top": [
+    "Akayleb Evans (CB1 IR -0.40)",
+    "Feleipe Franks (TE1 IR -0.25)",
+    "Xavier Legette (WR2 IR -0.25)",
+    "Thomas Incoom (LB IR -0.25)"
+   ]
+  },
+  {
+   "team": "BAL",
+   "game": "CLE@BAL",
+   "players": 7,
+   "points": 1.95,
+   "term": -1.95,
+   "delta_err_removing": -1.95,
+   "top": [
+    "Trey Hendrickson (LB IR -0.50)",
+    "Devontez Walker (WR2 IR -0.25)",
+    "Adam Randall (RB1 IR -0.25)",
+    "Tavius Robinson (LB IR -0.25)"
+   ]
+  },
+  {
+   "team": "LAC",
+   "game": "LAC@MIA",
+   "players": 10,
+   "points": 2.3,
+   "term": 2.3,
+   "delta_err_removing": 1.88,
+   "top": [
+    "Rashawn Slater (RT IR -0.25)",
+    "Brenen Thompson (WR2 IR -0.25)",
+    "Deane Leonard (CB1 IR -0.25)",
+    "Rodney Shelley (CB1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "MIA",
+   "game": "LAC@MIA",
+   "players": 14,
+   "points": 3.1,
+   "term": -3.1,
+   "delta_err_removing": 3.1,
+   "top": [
+    "Chukwuebuka Godrick (RT IR -0.25)",
+    "Rodney McGraw (EDGE1 IR -0.25)",
+    "Seydou Traore (TE1 IR -0.25)",
+    "Zach Sieler (IDL IR -0.25)"
+   ]
+  },
+  {
+   "team": "NE",
+   "game": "NE@NYJ",
+   "players": 7,
+   "points": 2.0,
+   "term": 2.0,
+   "delta_err_removing": 2.0,
+   "top": [
+    "A.J. Brown (WR1 IR -0.55)",
+    "Caleb Lomu (RT IR -0.25)",
+    "Marcus Bryant (RT IR -0.25)",
+    "Quintayvious Hutchins (LB IR -0.25)"
+   ]
+  },
+  {
+   "team": "TB",
+   "game": "TB@ATL",
+   "players": 7,
+   "points": 1.95,
+   "term": 1.95,
+   "delta_err_removing": -1.95,
+   "top": [
+    "Tristan Wirfs (RT IR -0.50)",
+    "Kameron Johnson (WR2 IR -0.25)",
+    "Vita Vea (IDL IR -0.25)",
+    "Benjamin Morrison (CB1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "TEN",
+   "game": "TEN@LV",
+   "players": 11,
+   "points": 2.54,
+   "term": 2.54,
+   "delta_err_removing": 2.4,
+   "top": [
+    "Jackson Slater (OG IR -0.25)",
+    "James Williams Sr. (LB IR -0.25)",
+    "Joshua Williams (CB1 IR -0.25)",
+    "Milo Eifler (LB IR -0.25)"
+   ]
+  },
+  {
+   "team": "SF",
+   "game": "SF@KC",
+   "players": 12,
+   "points": 2.9,
+   "term": 2.9,
+   "delta_err_removing": 2.9,
+   "top": [
+    "Isaac Guerendo (RB1 PUP -0.25)",
+    "De'Zhaun Stribling (WR2 IR -0.25)",
+    "C.J. West (IDL IR -0.25)",
+    "Colton McKivitz (RT IR -0.25)"
+   ]
+  },
+  {
+   "team": "KC",
+   "game": "SF@KC",
+   "players": 9,
+   "points": 1.95,
+   "term": -1.95,
+   "delta_err_removing": -1.95,
+   "top": [
+    "Melvin Smith Jr. (CB1 IR -0.25)",
+    "Jared Wiley (TE1 IR -0.25)",
+    "Brashard Smith (RB1 IR -0.25)",
+    "Cooper McDonald (LB IR -0.25)"
+   ]
+  },
+  {
+   "team": "JAX",
+   "game": "JAX@DAL",
+   "players": 10,
+   "points": 2.35,
+   "term": 2.35,
+   "delta_err_removing": 2.35,
+   "top": [
+    "Zach Durfee (EDGE1 IR -0.25)",
+    "Cole Van Lanen (RT IR -0.25)",
+    "Matt Dickerson (EDGE1 IR -0.25)",
+    "B.J. Green II (EDGE1 IR -0.25)"
+   ]
+  },
+  {
+   "team": "DAL",
+   "game": "JAX@DAL",
+   "players": 7,
+   "points": 1.5,
+   "term": -1.5,
+   "delta_err_removing": -1.5,
+   "top": [
+    "Jake Ferguson (TE1 IR -0.30)",
+    "LT Overton (IDL IR -0.25)",
+    "Malik Davis (RB1 IR -0.25)",
+    "DaRon Bland (CB1 IR -0.20)"
+   ]
+  },
+  {
+   "team": "NYG",
+   "game": "NYG@DET",
+   "players": 6,
+   "points": 1.65,
+   "term": 1.65,
+   "delta_err_removing": -1.65,
+   "top": [
+    "Brian Burns (LB IR -0.50)",
+    "Bryan Hudson (C IR -0.25)",
+    "Chauncey Golston (EDGE1 IR -0.25)",
+    "Braxton Berrios (WR2 IR -0.25)"
+   ]
+  },
+  {
+   "team": "DET",
+   "game": "NYG@DET",
+   "players": 12,
+   "points": 3.55,
+   "term": -3.55,
+   "delta_err_removing": 3.55,
+   "top": [
+    "Penei Sewell (RT IR -0.50)",
+    "Jack Campbell (LB IR -0.50)",
+    "Aidan Hutchinson (EDGE1 IR -0.50)",
+    "Thomas Harper (S IR -0.25)"
+   ]
+  }
+ ],
+ "position_groups": {
+  "QB": {
+   "name": "QB",
+   "n": 16,
+   "nonzero": 6,
+   "helped": 2,
+   "hurt": 4,
+   "mae_with": 8.318,
+   "mae_without": 8.224,
+   "players": 9,
+   "points": 8.94
+  },
+  "OL": {
+   "name": "OL",
+   "n": 16,
+   "nonzero": 15,
+   "helped": 12,
+   "hurt": 3,
+   "mae_with": 8.318,
+   "mae_without": 8.654,
+   "players": 65,
+   "points": 15.06
+  },
+  "RB/WR/TE": {
+   "name": "RB/WR/TE",
+   "n": 16,
+   "nonzero": 15,
+   "helped": 8,
+   "hurt": 7,
+   "mae_with": 8.318,
+   "mae_without": 8.374,
+   "players": 116,
+   "points": 26.82
+  },
+  "Defense": {
+   "name": "Defense",
+   "n": 16,
+   "nonzero": 16,
+   "helped": 11,
+   "hurt": 5,
+   "mae_with": 8.318,
+   "mae_without": 8.604,
+   "players": 201,
+   "points": 44.73
+  },
+  "Other": {
+   "name": "Other",
+   "n": 16,
+   "nonzero": 10,
+   "helped": 5,
+   "hurt": 5,
+   "mae_with": 8.318,
+   "mae_without": 8.338,
+   "players": 20,
+   "points": 3.77
+  }
+ },
+ "status_groups": {
+  "IR": {
+   "name": "IR",
+   "n": 16,
+   "nonzero": 16,
+   "helped": 12,
+   "hurt": 4,
+   "mae_with": 8.318,
+   "mae_without": 8.776,
+   "players": 273,
+   "points": 71.71
+  },
+  "PUP": {
+   "name": "PUP",
+   "n": 16,
+   "nonzero": 4,
+   "helped": 4,
+   "hurt": 0,
+   "mae_with": 8.318,
+   "mae_without": 8.377,
+   "players": 6,
+   "points": 1.45
+  },
+  "NFI": {
+   "name": "NFI",
+   "n": 16,
+   "nonzero": 1,
+   "helped": 0,
+   "hurt": 1,
+   "mae_with": 8.318,
+   "mae_without": 8.305,
+   "players": 1,
+   "points": 0.2
+  },
+  "OUT": {
+   "name": "OUT",
+   "n": 16,
+   "nonzero": 14,
+   "helped": 8,
+   "hurt": 6,
+   "mae_with": 8.318,
+   "mae_without": 8.397,
+   "players": 80,
+   "points": 20.54
+  },
+  "DOUBTFUL": {
+   "name": "DOUBTFUL",
+   "n": 16,
+   "nonzero": 3,
+   "helped": 1,
+   "hurt": 2,
+   "mae_with": 8.318,
+   "mae_without": 8.296,
+   "players": 3,
+   "points": 0.75
+  },
+  "QUESTIONABLE": {
+   "name": "QUESTIONABLE",
+   "n": 16,
+   "nonzero": 13,
+   "helped": 7,
+   "hurt": 6,
+   "mae_with": 8.318,
+   "mae_without": 8.321,
+   "players": 48,
+   "points": 4.67
+  }
+ },
+ "multiple_qb1": [
+  {
+   "team": "NE",
+   "players": [
+    "Drake Maye (QB1 OUT -1.50)",
+    "Tommy DeVito (QB1 QUESTIONABLE -0.52)"
+   ],
+   "notes": [
+    "Maye (fibula) could return to practice ahead of the Patriots' Week 17 game against the Broncos, Tom Pelissero of Netflix reports.",
+    "DeVito (chest/ribs) is expected to start Sunday's game against the Jets, Tom Pelissero of Netflix reports."
+   ],
+   "sources": [
+    "madden",
+    null
+   ],
+   "impacts": [
+    1.5,
+    null
+   ]
+  },
+  {
+   "team": "BAL",
+   "players": [
+    "Lamar Jackson (QB1 IR -1.50)",
+    "Tyler Huntley (QB1 IR -1.50)"
+   ],
+   "notes": [
+    "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.",
+    "Huntley (toe) was placed on injured reserve Thursday."
+   ],
+   "sources": [
+    "madden",
+    null
+   ],
+   "impacts": [
+    1.5,
+    null
+   ]
+  }
+ ],
+ "player_detail_note": "Player points recomputed from the git commit at each lock (GB@CHI and BUF@DEN: a1f2b6d); team totals match the locked injury terms. Group removals ignore the BAL \u22126.00 team cap (uncapped sum \u22126.13), a 0.13-point difference.",
+ "position_read": "Position groups (player points recomputed from each lock-time git commit; each group removed separately): QB: 8.94 pts across 9 players, helped 2/6 games (MAE 8.318 with vs 8.224 without); OL: 15.06 pts across 65 players, helped 12/15 games (MAE 8.318 with vs 8.654 without); RB/WR/TE: 26.82 pts across 116 players, helped 8/15 games (MAE 8.318 with vs 8.374 without); Defense: 44.73 pts across 201 players, helped 11/16 games (MAE 8.318 with vs 8.604 without); Other: 3.77 pts across 20 players, helped 5/10 games (MAE 8.318 with vs 8.338 without). These are one-week, correlated comparisons. No positional baseline edits.",
+ "games": [
+  {
+   "game": "HOU@PHI",
+   "window": "TNF",
+   "reconstructed": false,
+   "actual_home_margin": -4,
+   "model_home_spread": 9.27,
+   "close_spread": 6.5,
+   "injury_home_minus_away": -0.72,
+   "abs_err_with": 5.27,
+   "abs_err_without": 4.55,
+   "abs_err_half": 4.91,
+   "helped": false,
+   "delta_err_removing": -0.72,
+   "qb_note": "HOU C.J. Stroud 16/28 (0 TO); PHI Tanner McKee 14/26 (1 TO). Final HOU 17, PHI 13."
+  },
+  {
+   "game": "GB@CHI",
+   "window": "FRI",
+   "reconstructed": true,
+   "actual_home_margin": 2,
+   "model_home_spread": -3.73,
+   "close_spread": -3.5,
+   "injury_home_minus_away": -0.88,
+   "abs_err_with": 1.73,
+   "abs_err_without": 2.61,
+   "abs_err_half": 2.17,
+   "helped": true,
+   "delta_err_removing": 0.88,
+   "qb_note": "GB Jordan Love 21/37 + Christian Watson 1/1 (2 TO); CHI Caleb Williams 17/28 (1 TO). Final GB 19, CHI 21."
+  },
+  {
+   "game": "BUF@DEN",
+   "window": "FRI",
+   "reconstructed": true,
+   "actual_home_margin": -4,
+   "model_home_spread": -3.19,
+   "close_spread": 3.0,
+   "injury_home_minus_away": 0.09,
+   "abs_err_with": 7.19,
+   "abs_err_without": 7.1,
+   "abs_err_half": 7.14,
+   "helped": false,
+   "delta_err_removing": -0.09,
+   "qb_note": "BUF Josh Allen 26/39 (2 TO); DEN Bo Nix 28/46 (1 TO). Final BUF 24, DEN 20."
+  },
+  {
+   "game": "LAR@SEA",
+   "window": "FRI_PM",
+   "reconstructed": false,
+   "actual_home_margin": 7,
+   "model_home_spread": -5.38,
+   "close_spread": -3.5,
+   "injury_home_minus_away": 2.14,
+   "abs_err_with": 1.62,
+   "abs_err_without": 3.76,
+   "abs_err_half": 2.69,
+   "helped": true,
+   "delta_err_removing": 2.14,
+   "qb_note": "LAR Matthew Stafford 24/41 (2 TO); SEA Sam Darnold 19/23 (0 TO). Final LAR 13, SEA 20."
+  },
+  {
+   "game": "CIN@IND",
+   "window": "SAT",
+   "reconstructed": false,
+   "actual_home_margin": -18,
+   "model_home_spread": 10.24,
+   "close_spread": 8.5,
+   "injury_home_minus_away": -0.77,
+   "abs_err_with": 7.76,
+   "abs_err_without": 8.53,
+   "abs_err_half": 8.14,
+   "helped": true,
+   "delta_err_removing": 0.77,
+   "qb_note": "CIN Joe Burrow 17/23 + Joe Flacco 1/1 (0 TO); IND Anthony Richardson Sr. 18/33 + Riley Leonard 1/2 (5 TO). Final CIN 41, IND 23."
+  },
+  {
+   "game": "WSH@MIN",
+   "window": "SAT",
+   "reconstructed": false,
+   "actual_home_margin": -7,
+   "model_home_spread": -6.92,
+   "close_spread": -7.0,
+   "injury_home_minus_away": 1.8,
+   "abs_err_with": 13.92,
+   "abs_err_without": 12.12,
+   "abs_err_half": 13.02,
+   "helped": false,
+   "delta_err_removing": -1.8,
+   "qb_note": "WSH Jayden Daniels 13/19 (0 TO); MIN Kirk Cousins 27/36 (2 TO). Final WSH 17, MIN 10."
+  },
+  {
+   "game": "ARI@NO",
+   "window": "SUN_AM",
+   "reconstructed": false,
+   "actual_home_margin": 25,
+   "model_home_spread": -9.36,
+   "close_spread": -7.5,
+   "injury_home_minus_away": 2.2,
+   "abs_err_with": 15.64,
+   "abs_err_without": 17.84,
+   "abs_err_half": 16.74,
+   "helped": true,
+   "delta_err_removing": 2.2,
+   "qb_note": "ARI Carson Beck 15/32 (4 TO); NO Spencer Rattler 18/27 (0 TO). Final ARI 16, NO 41."
+  },
+  {
+   "game": "CAR@PIT",
+   "window": "SUN_AM",
+   "reconstructed": false,
+   "actual_home_margin": -10,
+   "model_home_spread": -3.74,
+   "close_spread": 3.0,
+   "injury_home_minus_away": 1.24,
+   "abs_err_with": 13.74,
+   "abs_err_without": 12.5,
+   "abs_err_half": 13.12,
+   "helped": false,
+   "delta_err_removing": -1.24,
+   "qb_note": "CAR Bryce Young 18/34 (3 TO); PIT Will Howard 10/26 + Drew Allar 6/7 (5 TO). Final CAR 16, PIT 6."
+  },
+  {
+   "game": "CLE@BAL",
+   "window": "SUN_AM",
+   "reconstructed": false,
+   "actual_home_margin": 3,
+   "model_home_spread": 3.21,
+   "close_spread": -2.5,
+   "injury_home_minus_away": -4.05,
+   "abs_err_with": 6.21,
+   "abs_err_without": 2.16,
+   "abs_err_half": 4.19,
+   "helped": false,
+   "delta_err_removing": -4.05,
+   "qb_note": "CLE Shedeur Sanders 23/37 (0 TO); BAL Jacoby Brissett 22/33 (2 TO). Final CLE 20, BAL 23."
+  },
+  {
+   "game": "LAC@MIA",
+   "window": "SUN_AM",
+   "reconstructed": false,
+   "actual_home_margin": -2,
+   "model_home_spread": 1.79,
+   "close_spread": 4.5,
+   "injury_home_minus_away": -0.54,
+   "abs_err_with": 0.21,
+   "abs_err_without": 0.75,
+   "abs_err_half": 0.48,
+   "helped": true,
+   "delta_err_removing": 0.54,
+   "qb_note": "LAC Justin Herbert 21/31 (0 TO); MIA Malik Willis 17/30 (2 TO). Final LAC 22, MIA 20."
+  },
+  {
+   "game": "NE@NYJ",
+   "window": "SUN_AM",
+   "reconstructed": false,
+   "actual_home_margin": 34,
+   "model_home_spread": -3.07,
+   "close_spread": -2.5,
+   "injury_home_minus_away": 2.61,
+   "abs_err_with": 30.93,
+   "abs_err_without": 33.54,
+   "abs_err_half": 32.23,
+   "helped": true,
+   "delta_err_removing": 2.61,
+   "qb_note": "NE Tommy DeVito 9/13 + Behren Morton 0/1 (1 TO); NYJ Cade Klubnik 18/27 + Geno Smith 3/3 (1 TO). Final NE 0, NYJ 34."
+  },
+  {
+   "game": "TB@ATL",
+   "window": "SUN_AM",
+   "reconstructed": false,
+   "actual_home_margin": -17,
+   "model_home_spread": 4.38,
+   "close_spread": 3.0,
+   "injury_home_minus_away": -1.21,
+   "abs_err_with": 12.62,
+   "abs_err_without": 13.83,
+   "abs_err_half": 13.22,
+   "helped": true,
+   "delta_err_removing": 1.21,
+   "qb_note": "TB Baker Mayfield 23/30 (0 TO); ATL Daniel Jones 20/31 (1 TO). Final TB 26, ATL 9."
+  },
+  {
+   "game": "TEN@LV",
+   "window": "SUN_PM",
+   "reconstructed": false,
+   "actual_home_margin": 6,
+   "model_home_spread": -6.07,
+   "close_spread": -1.5,
+   "injury_home_minus_away": 1.87,
+   "abs_err_with": 0.07,
+   "abs_err_without": 1.8,
+   "abs_err_half": 0.87,
+   "helped": true,
+   "delta_err_removing": 1.73,
+   "qb_note": "TEN Cam Ward 20/35 (2 TO); LV Fernando Mendoza 29/35 (1 TO). Final TEN 10, LV 16."
+  },
+  {
+   "game": "SF@KC",
+   "window": "SUN_PM",
+   "reconstructed": false,
+   "actual_home_margin": 11,
+   "model_home_spread": -1.66,
+   "close_spread": 1.5,
+   "injury_home_minus_away": 2.03,
+   "abs_err_with": 9.34,
+   "abs_err_without": 11.37,
+   "abs_err_half": 10.36,
+   "helped": true,
+   "delta_err_removing": 2.03,
+   "qb_note": "SF Brock Purdy 20/33 (3 TO); KC Patrick Mahomes 23/35 (1 TO). Final SF 9, KC 20."
+  },
+  {
+   "game": "JAX@DAL",
+   "window": "SNF",
+   "reconstructed": false,
+   "actual_home_margin": -6,
+   "model_home_spread": 9.18,
+   "close_spread": 3.0,
+   "injury_home_minus_away": 1.35,
+   "abs_err_with": 3.18,
+   "abs_err_without": 4.53,
+   "abs_err_half": 3.86,
+   "helped": true,
+   "delta_err_removing": 1.35,
+   "qb_note": "JAX Trevor Lawrence 12/24 (1 TO); DAL Dak Prescott 26/41 (2 TO). Final JAX 30, DAL 24."
+  },
+  {
+   "game": "NYG@DET",
+   "window": "MNF",
+   "reconstructed": false,
+   "actual_home_margin": 7,
+   "model_home_spread": -10.65,
+   "close_spread": -7.5,
+   "injury_home_minus_away": -1.41,
+   "abs_err_with": 3.65,
+   "abs_err_without": 5.06,
+   "abs_err_half": 4.36,
+   "helped": true,
+   "delta_err_removing": 1.41,
+   "qb_note": "NYG J.J. McCarthy 16/29 + Jameis Winston 2/3 (0 TO); DET Jared Goff 24/32 (2 TO). Final NYG 10, DET 17."
+  }
+ ]
+}

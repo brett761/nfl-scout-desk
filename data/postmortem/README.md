@@ -14,3 +14,4 @@ Sign convention: model/close spreads as **home points** (negative = home favorit
 Skill: Weekly NFL model postmortem.
 First full week grade completed Tue Sep 15, 2026 (W01 including MNF DEN@KC).
 Week 2 grade: Tue Sep 22, 2026 (W02 including MNF NYG@LAR).
+Week 16 grade: Tue Dec 29, 2026 (W16 including MNF NYG@DET; GB@CHI and BUF@DEN reconstructed from pre-kick history): model MAE 8.32 vs DK close 7.84, beat close 9/16 — [2026-W16](weeks/2026-W16.md).

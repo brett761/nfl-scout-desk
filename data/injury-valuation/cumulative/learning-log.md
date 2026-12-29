@@ -2,6 +2,71 @@
 
 Track whether projected injury points improve margin error.
 
+## 2026-W16 — 2026-12-29
+
+**Games with injury stack:** 16/16 (14 locked: TNF 12-23b; Fri night/Sat 12-25b; Sunday 12-26a; SNF 12-27b; MNF 12-28b. GB@CHI and BUF@DEN reconstructed from pre-kick commit a1f2b6d, injuries 12-25a). The term reduced error in **11/16** live and **10/16** under the shrunk base. W16 MAE with injury 8.318, without 8.878, 0.5× 8.593. W2–W16 pool: 9.925 with vs 9.901 without (112/221 helped); 0.5× 9.892. W11 rules: drop half (>=60% helped) **fired**; confirm half (0.5× beats live by >=0.10) **did not fire**.
+
+### Findings
+| Game | Injury (home − away) | Actual home margin | AE with | AE without | AE 0.5× |
+|---|---:|---:|---:|---:|---:|
+| HOU@PHI | -0.72 | -4 | 5.27 | 4.55 | 4.91 |
+| GB@CHI (R) | -0.88 | +2 | 1.73 | 2.61 | 2.17 |
+| BUF@DEN (R) | +0.09 | -4 | 7.19 | 7.10 | 7.14 |
+| LAR@SEA | +2.14 | +7 | 1.62 | 3.76 | 2.69 |
+| CIN@IND | -0.77 | -18 | 7.76 | 8.53 | 8.14 |
+| WSH@MIN | +1.80 | -7 | 13.92 | 12.12 | 13.02 |
+| ARI@NO | +2.20 | +25 | 15.64 | 17.84 | 16.74 |
+| CAR@PIT | +1.24 | -10 | 13.74 | 12.50 | 13.12 |
+| CLE@BAL | -4.05 | +3 | 6.21 | 2.16 | 4.19 |
+| LAC@MIA | -0.54 | -2 | 0.21 | 0.75 | 0.48 |
+| NE@NYJ | +2.61 | +34 | 30.93 | 33.54 | 32.23 |
+| TB@ATL | -1.21 | -17 | 12.62 | 13.83 | 13.22 |
+| TEN@LV | +1.87 | +6 | 0.07 | 1.80 | 0.87 |
+| SF@KC | +2.03 | +11 | 9.34 | 11.37 | 10.36 |
+| JAX@DAL | +1.35 | -6 | 3.18 | 4.53 | 3.86 |
+| NYG@DET | -1.41 | +7 | 3.65 | 5.06 | 4.36 |
+
+(R) = reconstructed.
+
+**Positions** (each group removed separately; one week, correlated):
+- QB: 8.94 pts, 9 players; reduced error in 2/6 games; MAE 8.318 with vs 8.224 without.
+- OL: 15.06 pts, 65 players; reduced error in 12/15 games; MAE 8.318 with vs 8.654 without.
+- RB/WR/TE: 26.82 pts, 116 players; reduced error in 8/15 games; MAE 8.318 with vs 8.374 without.
+- Defense: 44.73 pts, 201 players; reduced error in 11/16 games; MAE 8.318 with vs 8.604 without.
+- Other: 3.77 pts, 20 players; reduced error in 5/10 games; MAE 8.318 with vs 8.338 without.
+
+**Statuses:**
+- IR: 71.71 pts, 273 players; reduced error in 12/16 games; MAE 8.318 with vs 8.776 without.
+- PUP: 1.45 pts, 6 players; reduced error in 4/4 games; MAE 8.318 with vs 8.377 without.
+- NFI: 0.20 pts, 1 players; reduced error in 0/1 games; MAE 8.318 with vs 8.305 without.
+- OUT: 20.54 pts, 80 players; reduced error in 8/14 games; MAE 8.318 with vs 8.397 without.
+- DOUBTFUL: 0.75 pts, 3 players; reduced error in 1/3 games; MAE 8.318 with vs 8.296 without.
+- QUESTIONABLE: 4.67 pts, 48 players; reduced error in 7/13 games; MAE 8.318 with vs 8.321 without.
+
+Player points recomputed from the git commit at each lock (GB@CHI and BUF@DEN: a1f2b6d); team totals match the locked injury terms. Group removals ignore the BAL −6.00 team cap (uncapped sum −6.13), a 0.13-point difference.
+
+**Q designations (0.35):** W16 non-OL Q rows impact >=0.2: 17/27 (63%) with box stats vs 65% implied. W6–W16 236/357 (66%). All active Q rows: 24/48 with box stats; Q adjustments totaled 4.67 pts, removing them changed W16 MAE from 8.318 to 8.321.
+**Doubtful (1.0):** W16 2/2 non-OL Doubtful rows (3/3 all) had no box stats (HOU Ed Ingram, CAR Darren Waller, BAL Nate Wiggins). Cumulative 44/44 (W4, W6–W16).
+
+**Clusters:** Non-QB IR/PUP clusters of at least 1.5 team points: 14 of 25 reduced error, 11 increased it (each removed individually; both teams in a game can qualify). DET's Sewell/Campbell/Hutchinson cluster reduced error this week after hurting in W15. Big net terms >=1.5: 5/7 (LAR@SEA +2.14 helped; WSH@MIN +1.80 hurt; ARI@NO +2.20 helped; CLE@BAL -4.05 hurt; NE@NYJ +2.61 helped; TEN@LV +1.87 helped; SF@KC +2.03 helped); pool 32/68.
+
+**QB absences and replacements** (each QB term removed by itself):
+- PHI (HOU@PHI): Jalen Hurts (QB1 IR -0.99) → Tanner McKee 14/26; term -0.99. Actual home margin -4; QB term hurt by 0.99; team vs close W.
+- NO (ARI@NO): Tyler Shough (QB1 OUT -0.74) → Spencer Rattler 18/27; term -0.74. Actual home margin +25; QB term hurt by 0.74; team vs close W.
+- BAL (CLE@BAL): Lamar Jackson (QB1 IR -1.50), Tyler Huntley (QB1 IR -1.50) → Jacoby Brissett 22/33; term -3.00. Actual home margin +3; QB term hurt by 3.00; team vs close W.
+- NE (NE@NYJ): Drake Maye (QB1 OUT -1.50) → Tommy DeVito 9/13, Behren Morton 0/1; term +1.50. Actual home margin +34; QB term helped by 1.50; team vs close L.
+- ATL (TB@ATL): Michael Penix Jr. (QB1 IR -1.50) → Daniel Jones 20/31; term -1.50. Actual home margin -17; QB term helped by 1.50; team vs close L.
+- NYG (NYG@DET): Jaxson Dart (QB1 IR -0.49) → J.J. McCarthy 16/29, Jameis Winston 2/3; term +0.49. Actual home margin +7; QB term hurt by 0.49; team vs close W.
+
+- Replacement-QB sides vs close: 4/6 (PHI W, NO W, BAL W, NE L, ATL L, NYG W); cumulative W3–W16 33/58 (secondary measure).
+- **Duplicate QB1 pricing:** BAL carried two default/full QB1 penalties: Lamar Jackson IR −1.50 and Tyler Huntley IR −1.50 (Huntley had no stored impact, so the QB1 default applied). NE carried Drake Maye OUT −1.50 plus Tommy DeVito QUESTIONABLE −0.52, again from the QB1 default.
+- Non-QB replacements: records such as HOU Ed Ingram (Doubtful, replacement Wyatt Teller) are noted in the pre-lock injury file, but replacement quality is not stored as a separate numeric term, so it is not graded separately.
+
+### Actions
+1. **No positional baseline edits** (positional-values.json last_postmortem_review updated only; historical_adjustments unchanged).
+2. **Keep the live injury weight.** W16 reversed the W14–W15 case for halving it; pooled differences remain small (Insufficient evidence for a change).
+3. **Monitor:** QB1 tagging when a team lists multiple quarterbacks; QB replacement quality; IR duration. Test any change in shadow first.
+
 ## 2026-W15 — 2026-12-22
 
 **Games with injury stack at lock:** 16/16 (TNF 12-16b; SAT 12-18b; Sunday 12-19a at Sun 7:47 AM lock; SNF 12-20b; MNF 12-21b). The term reduced error in **8** of 16 live and **7** under the shrunk base. W15 MAE with injury 9.58, without 9.20, 0.5× 9.39. W2–W15 pool (n=207, 205 nonzero): live 10.049 with vs 9.980 without (101/205 helped, 49%); 0.5× 9.992. W11 rules: drop half (>=60% helped) did not fire; **confirm half (0.5× beats live by >=0.10) fired for the second consecutive week (−0.19)**.

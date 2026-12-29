@@ -2,6 +2,24 @@
 
 Beliefs about each input. Updated every Tuesday postmortem.
 
+## 2026-W16 (complete — MNF settled) — 2026-12-29
+
+**Headline:** Model MAE **8.32** (n=16: 14 locked, 2 reconstructed; official rounded 8.25) vs market MAE **7.84**. Lost to the close by 0.47; beat the close in **9/16**. Model ATS at close 9-5-2. Cumulative W1–W16: **10.000** (n=226) vs **9.227** (n=240). Signed bias home frame -0.71 (market -1.53); home teams 8-8-0. Fav-frame overprojection **-1.45** (market -3.66).
+- Best: TEN@LV 0.07, LAC@MIA 0.21, LAR@SEA 1.62, GB@CHI 1.73, JAX@DAL 3.18.
+- Worst: NE@NYJ 30.93, ARI@NO 15.64, WSH@MIN 13.92, CAR@PIT 13.74, TB@ATL 12.62.
+- **Locks:** 14/16 games had individual pre-kick locks. GB@CHI and BUF@DEN (Christmas daytime) had none; both were graded on the last pre-kick published line from Fri 12/25 10:51 AM ET, with feature stacks reconstructed from pre-kick commit a1f2b6d. Post-lock sensitivity 8.318 vs 8.361.
+- **Blind tests:** Twelfth blind week. Standing shrink (rating 0.25x, pff_ytd 0): W16 9.103 vs live 8.318. Fit-best grid 0.5/0: blind 8.638. Fit-best whole-model 0.6x: blind 8.272.
+- **pff_ytd (Emerging signal):** Drop improves pool W2–W16 from 9.925 → 9.453 (-0.472) (n=223); W16 drop 8.318 → 8.026 (-0.292), fifth straight week dropping it improved MAE. Correlated with 2026 rating (+0.66).
+- **Spread compression (Emerging signal):** Fit-best 0.6×: W16 8.272 vs live 8.318 (-0.046), fifth straight blind win but a much smaller gain than W15; pool 9.485 vs 9.925. W16 favorite-frame overprojection -1.45 (market -3.66); pool +2.82.
+- **Injury layer:** W16 injury term helped 11/16; MAE 8.318 with vs 8.878 without and 8.593 at 0.5×. This reverses W14–W15. W11 rules: drop-half (>=60% helped) fired; confirm-half did not. Pool W2–W16 112/221, 9.925 with vs 9.901 without (0.5× 9.892).
+- **QB replacements:** Removing each listed QB absence left the model worse in 2 of 6 cases: PHI (Jalen Hurts (QB1 IR -0.99)) → Tanner McKee 14/26: hurt 0.99; NO (Tyler Shough (QB1 OUT -0.74)) → Spencer Rattler 18/27: hurt 0.74; BAL (Lamar Jackson (QB1 IR -1.50), Tyler Huntley (QB1 IR -1.50)) → Jacoby Brissett 22/33: hurt 3.00; NE (Drake Maye (QB1 OUT -1.50)) → Tommy DeVito 9/13 + Behren Morton 0/1: helped 1.50; ATL (Michael Penix Jr. (QB1 IR -1.50)) → Daniel Jones 20/31: helped 1.50; NYG (Jaxson Dart (QB1 IR -0.49)) → J.J. McCarthy 16/29 + Jameis Winston 2/3: hurt 0.49. Replacement-QB sides vs close: 4-2-0 (W3–W16 33/58).
+- **IR clusters:** Non-QB IR/PUP clusters of at least 1.5 team points: 14 of 25 reduced error, 11 increased it (each removed individually; both teams in a game can qualify). DET's Sewell/Campbell/Hutchinson cluster reduced error this week after hurting in W15.
+- **Gaps:** No W16 game had an 8+ gap. Pool W2–W16 unchanged: 3/20 beat close; model MAE 14.33 vs market 7.1. W16 2/7 beat close (6.2 vs 4.14; beat: TEN@LV, SF@KC; lost: BUF@DEN, CAR@PIT, CLE@BAL, JAX@DAL, NYG@DET). Pool 44/98 (9.03 vs 8.39).
+- **HFA:** W16 home teams 8-8-0 (mean margin +1.69); W2–W16 non-neutral home margin +1.00 (n=215). Pool HFA scan: 2.0 → 9.925, 1.5 → 9.92, 0 → 10.012; W16 2.0 → 8.318, 0 → 8.566.
+- **Shadow (post-window):** W16 8.53 vs official 8.25 (+0.28, ATS 8-7-1 vs 9-5-2); W5–W16 9.54 vs 9.93 (-0.39, n=176, ATS 78-83-15 vs 86-82-8). **KEEP TESTING.**
+- **Tickets (Thu card, placement unconfirmed):** 4-0-0, +560.90 on $600 for the four card bets recorded in the lock files.
+- No live weight changes.
+
 ## 2026-W15 (complete — MNF settled) — 2026-12-22
 
 **Headline:** Model MAE **9.58** (n=16, all locked; official rounded 9.59) vs market MAE **8.44**. Lost to the close by 1.14 and won **6/16** head-to-head. Model ATS at close 7-9-0. Cumulative W1–W15: **10.128** (n=210) vs **9.326** (n=224). Signed bias home frame +0.16 (market +0.94); home teams 7–8–1. Fav-frame overprojection **+6.34** (market +3.50).

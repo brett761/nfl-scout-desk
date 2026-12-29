@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "updated": "2026-12-22T15:10:41Z",
+  "updated": "2026-12-29T15:18:38Z",
   "primary_metric": "abs_error_projected_vs_actual_margin",
   "secondary": [
     "ats",
@@ -22,7 +22,8 @@
     "2026-W12",
     "2026-W13",
     "2026-W14",
-    "2026-W15"
+    "2026-W15",
+    "2026-W16"
   ],
   "notes": "W14 complete (15/15, all locked). Model MAE 10.694 vs market 10.467; beat market 8/15; ATS at close 7-6-2 (2 pushes = official equals close). Tenth blind test: standing shrink won blind (9.910 vs 10.694); fit-best grid 1.0/0 and 0.6x whole-model beat live for the third straight week. pff_ytd drop helped third straight week (W13 confirm condition met; Sandmoney priority). Injury layer 7/15; blind 0.5x beat live by 0.15 (confirm half fired once). 8+ gap TEN@DET falsified (3/19). Shadow W14 10.47 vs 10.63; W5\u2013W14 9.7 vs 10.15, KEEP TESTING. No weight edits.",
   "features": {
@@ -41,13 +42,19 @@
       "ablation_w2_w11_drop": 10.343,
       "ablation_w2_w12_drop": 10.088,
       "ablation_w2_w13_drop": 10.13,
-      "ablation_w2_w14_drop": 10.174
+      "ablation_w2_w14_drop": 10.174,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.998,
+        "drop_minus_base": 0.073
+      }
     },
     "injury": {
       "games_with_model": 194,
-      "label": "Emerging signal (over-weighted team term)",
-      "trend": "Confirming 0.5\u00d7",
-      "notes": "W15 8/16 helped (9.576 with vs 9.201 without); blind 0.5\u00d7 9.388 beat live by 0.19 \u2014 second straight confirm-half fire. Pool W2\u2013W15 101/205, 10.049 vs 9.98.",
+      "label": "Insufficient evidence (for reducing weight)",
+      "trend": "Reversed in W16; live full weight best this week",
+      "notes": "W16 injury term helped 11/16; MAE 8.318 with vs 8.878 without and 8.593 at 0.5\u00d7. This reverses W14\u2013W15. W11 rules: drop-half (>=60% helped) fired; confirm-half did not. Pool W2\u2013W16 112/221, 9.925 with vs 9.901 without (0.5\u00d7 9.892).",
       "ablation_w2_w4": {
         "drop": 10.156,
         "half": 10.136,
@@ -112,7 +119,55 @@
         "half": 10.043,
         "base": 10.089
       },
-      "w14_drop": 10.566
+      "w14_drop": 10.566,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.901,
+        "drop_minus_base": -0.024,
+        "pool": {
+          "used": {
+            "n": 221,
+            "mae": 9.86
+          },
+          "unused": {
+            "n": 2,
+            "mae": 17.42
+          },
+          "heavy_threshold": 1.5,
+          "heavy": {
+            "n": 68,
+            "mae": 10.21
+          },
+          "light": {
+            "n": 153,
+            "mae": 9.7
+          },
+          "accurate_lt5": 72,
+          "inaccurate_ge10": 92
+        },
+        "w16": {
+          "used": {
+            "n": 16,
+            "mae": 8.32
+          },
+          "unused": {
+            "n": 0,
+            "mae": null
+          },
+          "heavy_threshold": 1.5,
+          "heavy": {
+            "n": 7,
+            "mae": 11.1
+          },
+          "light": {
+            "n": 9,
+            "mae": 6.15
+          },
+          "accurate_lt5": 6,
+          "inaccurate_ge10": 5
+        }
+      }
     },
     "injury_freshness": {
       "games_with_model": 48,
@@ -122,9 +177,9 @@
     },
     "pff_ytd": {
       "games_with_model": 194,
-      "label": "Strong signal (decrease/remove candidate)",
-      "trend": "Confirming",
-      "notes": "W15 drop 9.576\u21928.925 (\u22120.65), fourth straight blind win; W2\u2013W15 pool 10.049\u21929.563 (\u22120.49, n=207). Sandmoney priority #1.",
+      "label": "Emerging signal (decrease candidate)",
+      "trend": "Confirming; smaller W16 gain",
+      "notes": "Drop improves pool W2\u2013W16 from 9.925 \u2192 9.453 (-0.472) (n=223); W16 drop 8.318 \u2192 8.026 (-0.292), fifth straight week dropping it improved MAE. Correlated with 2026 rating (+0.66).",
       "ablation_w2_w4": {
         "drop": 9.201,
         "half": 9.603,
@@ -189,13 +244,61 @@
         "half": 9.798,
         "base": 10.089
       },
-      "w14_drop": 10.501
+      "w14_drop": 10.501,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.453,
+        "drop_minus_base": -0.472,
+        "pool": {
+          "used": {
+            "n": 206,
+            "mae": 10.0
+          },
+          "unused": {
+            "n": 17,
+            "mae": 8.98
+          },
+          "heavy_threshold": 2,
+          "heavy": {
+            "n": 88,
+            "mae": 9.71
+          },
+          "light": {
+            "n": 118,
+            "mae": 10.22
+          },
+          "accurate_lt5": 66,
+          "inaccurate_ge10": 88
+        },
+        "w16": {
+          "used": {
+            "n": 13,
+            "mae": 10.09
+          },
+          "unused": {
+            "n": 3,
+            "mae": 0.63
+          },
+          "heavy_threshold": 2,
+          "heavy": {
+            "n": 4,
+            "mae": 4.96
+          },
+          "light": {
+            "n": 9,
+            "mae": 12.37
+          },
+          "accurate_lt5": 3,
+          "inaccurate_ge10": 5
+        }
+      }
     },
     "large_model_market_gap": {
       "games_with_model": 194,
-      "label": "Strong signal",
-      "trend": "Confirming",
-      "notes": "W15 0/1 (BAL@PIT +9.77, tied 13\u201313). W2\u2013W15 3/20 beat close; model MAE 14.33 vs close 7.1."
+      "label": "Emerging signal",
+      "trend": "Unchanged (no W16 cases)",
+      "notes": "No W16 game had an 8+ gap. Pool W2\u2013W16 unchanged: 3/20 beat close; model MAE 14.33 vs market 7.1."
     },
     "qb_doubtful_to_out": {
       "games_with_model": 1,
@@ -208,7 +311,7 @@
       "label": "Insufficient evidence",
       "trend": "Flat",
       "ablation_w2_w4_drop": 10.205,
-      "notes": "W15 home 7\u20138\u20131 (+0.50); W2\u2013W15 non-neutral +0.94 (n=199). Scan flat 1.5 (10.041) vs 2.0 (10.049).",
+      "notes": "W16 home teams 8-8-0 (mean margin +1.69); W2\u2013W16 non-neutral home margin +1.00 (n=215). Pool HFA scan: 2.0 \u2192 9.925, 1.5 \u2192 9.92, 0 \u2192 10.012; W16 2.0 \u2192 8.318, 0 \u2192 8.566.",
       "ablation_w2_w5_drop": 10.5,
       "ablation_w2_w6_drop": 10.127,
       "ablation_w2_w7_drop": 10.471,
@@ -218,7 +321,13 @@
       "ablation_w2_w11_drop": 10.199,
       "ablation_w2_w12_drop": 9.896,
       "ablation_w2_w13_drop": 10.021,
-      "ablation_w2_w14_drop": 10.168
+      "ablation_w2_w14_drop": 10.168,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 10.012,
+        "drop_minus_base": 0.087
+      }
     },
     "prior": {
       "games_with_model": 194,
@@ -289,7 +398,55 @@
         "half": 9.749,
         "base": 10.089
       },
-      "w14_drop": 10.379
+      "w14_drop": 10.379,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.882,
+        "drop_minus_base": -0.043,
+        "pool": {
+          "used": {
+            "n": 223,
+            "mae": 9.92
+          },
+          "unused": {
+            "n": 0,
+            "mae": null
+          },
+          "heavy_threshold": 3,
+          "heavy": {
+            "n": 142,
+            "mae": 9.75
+          },
+          "light": {
+            "n": 81,
+            "mae": 10.24
+          },
+          "accurate_lt5": 72,
+          "inaccurate_ge10": 94
+        },
+        "w16": {
+          "used": {
+            "n": 16,
+            "mae": 8.32
+          },
+          "unused": {
+            "n": 0,
+            "mae": null
+          },
+          "heavy_threshold": 3,
+          "heavy": {
+            "n": 7,
+            "mae": 7.76
+          },
+          "light": {
+            "n": 9,
+            "mae": 8.75
+          },
+          "accurate_lt5": 6,
+          "inaccurate_ge10": 5
+        }
+      }
     },
     "madden": {
       "games_with_model": 194,
@@ -306,7 +463,55 @@
       "ablation_w2_w11_drop": 10.193,
       "ablation_w2_w12_drop": 9.96,
       "ablation_w2_w13_drop": 10.021,
-      "ablation_w2_w14_drop": 10.049
+      "ablation_w2_w14_drop": 10.049,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.876,
+        "drop_minus_base": -0.049,
+        "pool": {
+          "used": {
+            "n": 223,
+            "mae": 9.92
+          },
+          "unused": {
+            "n": 0,
+            "mae": null
+          },
+          "heavy_threshold": 0.5,
+          "heavy": {
+            "n": 111,
+            "mae": 9.01
+          },
+          "light": {
+            "n": 112,
+            "mae": 10.83
+          },
+          "accurate_lt5": 72,
+          "inaccurate_ge10": 94
+        },
+        "w16": {
+          "used": {
+            "n": 16,
+            "mae": 8.32
+          },
+          "unused": {
+            "n": 0,
+            "mae": null
+          },
+          "heavy_threshold": 0.5,
+          "heavy": {
+            "n": 8,
+            "mae": 8.05
+          },
+          "light": {
+            "n": 8,
+            "mae": 8.59
+          },
+          "accurate_lt5": 6,
+          "inaccurate_ge10": 5
+        }
+      }
     },
     "pff": {
       "games_with_model": 194,
@@ -323,7 +528,55 @@
       "ablation_w2_w11_drop": 10.238,
       "ablation_w2_w12_drop": 10.001,
       "ablation_w2_w13_drop": 10.058,
-      "ablation_w2_w14_drop": 10.1
+      "ablation_w2_w14_drop": 10.1,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.923,
+        "drop_minus_base": -0.002,
+        "pool": {
+          "used": {
+            "n": 222,
+            "mae": 9.95
+          },
+          "unused": {
+            "n": 1,
+            "mae": 4.62
+          },
+          "heavy_threshold": 0.5,
+          "heavy": {
+            "n": 127,
+            "mae": 9.21
+          },
+          "light": {
+            "n": 95,
+            "mae": 10.94
+          },
+          "accurate_lt5": 71,
+          "inaccurate_ge10": 94
+        },
+        "w16": {
+          "used": {
+            "n": 16,
+            "mae": 8.32
+          },
+          "unused": {
+            "n": 0,
+            "mae": null
+          },
+          "heavy_threshold": 0.5,
+          "heavy": {
+            "n": 7,
+            "mae": 9.87
+          },
+          "light": {
+            "n": 9,
+            "mae": 7.11
+          },
+          "accurate_lt5": 6,
+          "inaccurate_ge10": 5
+        }
+      }
     },
     "sos": {
       "games_with_model": 194,
@@ -340,12 +593,24 @@
       "ablation_w2_w11_drop": 10.15,
       "ablation_w2_w12_drop": 9.912,
       "ablation_w2_w13_drop": 9.969,
-      "ablation_w2_w14_drop": 10.026
+      "ablation_w2_w14_drop": 10.026,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.871,
+        "drop_minus_base": -0.054
+      }
     },
     "prep": {
       "games_with_model": 65,
       "label": "Insufficient evidence",
-      "trend": "Unchanged"
+      "trend": "Unchanged",
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.929,
+        "drop_minus_base": 0.004
+      }
     },
     "ats_coach": {
       "games_with_model": 194,
@@ -377,12 +642,66 @@
       "ablation_w2_w11_drop": 10.229,
       "ablation_w2_w12_drop": 9.977,
       "ablation_w2_w13_drop": 10.027,
-      "ablation_w2_w14_drop": 10.09
+      "ablation_w2_w14_drop": 10.09,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.927,
+        "drop_minus_base": 0.002,
+        "pool": {
+          "used": {
+            "n": 101,
+            "mae": 8.96
+          },
+          "unused": {
+            "n": 122,
+            "mae": 10.73
+          },
+          "heavy_threshold": 0.5,
+          "heavy": {
+            "n": 24,
+            "mae": 9.42
+          },
+          "light": {
+            "n": 77,
+            "mae": 8.81
+          },
+          "accurate_lt5": 34,
+          "inaccurate_ge10": 38
+        },
+        "w16": {
+          "used": {
+            "n": 11,
+            "mae": 7.58
+          },
+          "unused": {
+            "n": 5,
+            "mae": 9.93
+          },
+          "heavy_threshold": 0.5,
+          "heavy": {
+            "n": 2,
+            "mae": 3.7
+          },
+          "light": {
+            "n": 9,
+            "mae": 8.45
+          },
+          "accurate_lt5": 5,
+          "inaccurate_ge10": 2
+        }
+      }
     },
     "matchup_chips": {
       "games_with_model": 65,
       "label": "Insufficient evidence",
-      "trend": "Unchanged"
+      "trend": "Unchanged",
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.925,
+        "drop_minus_base": 0.0
+      }
     },
     "draft": {
       "games_with_model": 194,
@@ -398,7 +717,13 @@
       "ablation_w2_w11_drop": 10.247,
       "ablation_w2_w12_drop": 10.001,
       "ablation_w2_w13_drop": 10.05,
-      "ablation_w2_w14_drop": 10.101
+      "ablation_w2_w14_drop": 10.101,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.935,
+        "drop_minus_base": 0.01
+      }
     },
     "return": {
       "games_with_model": 194,
@@ -414,7 +739,13 @@
       "ablation_w2_w11_drop": 10.223,
       "ablation_w2_w12_drop": 9.979,
       "ablation_w2_w13_drop": 10.03,
-      "ablation_w2_w14_drop": 10.082
+      "ablation_w2_w14_drop": 10.082,
+      "ablation_w2_w16": {
+        "n": 223,
+        "base_mae": 9.925,
+        "drop_mae": 9.919,
+        "drop_minus_base": -0.006
+      }
     },
     "late_injury_qb_process": {
       "games_with_model": 1,
@@ -425,20 +756,20 @@
     "mid_gap_value": {
       "games_with_model": 194,
       "label": "Insufficient evidence",
-      "trend": "Flat",
-      "notes": "W15 3\u20138 gap 3/7; pool 42/91 (9.25 vs 8.71)."
+      "trend": "W16 unfavorable",
+      "notes": "W16 2/7 beat close (6.2 vs 4.14; beat: TEN@LV, SF@KC; lost: BUF@DEN, CAR@PIT, CLE@BAL, JAX@DAL, NYG@DET). Pool 44/98 (9.03 vs 8.39)."
     },
     "qb1_roster_map": {
       "games_with_model": 3,
-      "label": "Emerging signal",
-      "trend": "Process fix",
-      "notes": "W4 LAC 'Trey Lance QB1 Q' (Herbert played); LV O'Connell QB1 Q (Cousins started); NE A.J. Brown WR1 IR persists from W2. W5: LV Cousins and LAC Herbert started as tagged; no new QB1 mapping misses found."
+      "label": "Insufficient evidence",
+      "trend": "Monitor",
+      "notes": "BAL carried two default/full QB1 penalties: Lamar Jackson IR \u22121.50 and Tyler Huntley IR \u22121.50 (Huntley had no stored impact, so the QB1 default applied). NE carried Drake Maye OUT \u22121.50 plus Tommy DeVito QUESTIONABLE \u22120.52, again from the QB1 default."
     },
     "doubtful_full_out": {
       "games_with_model": 194,
       "label": "Emerging signal",
       "trend": "Stable",
-      "notes": "W15 0/2 non-OL Doubtful played (0/3 all); cumulative 42/42 out."
+      "notes": "W16 2/2 non-OL Doubtful rows (3/3 all) had no box stats (HOU Ed Ingram, CAR Darren Waller, BAL Nate Wiggins). Cumulative 44/44 (W4, W6\u2013W16)."
     },
     "qb1_out_cap": {
       "games_with_model": 194,
@@ -460,20 +791,20 @@
     },
     "shadow_dvoa_blend": {
       "games_with_model": 194,
-      "label": "Emerging signal (MAE edge, ATS lags)",
+      "label": "Emerging signal (cumulative MAE edge, ATS lags)",
       "trend": "KEEP TESTING",
-      "notes": "W15 shadow 9.13 vs official 9.59 (-0.46), ATS 6-10-0 vs 7-9-0; W5\u2013W15 9.64 vs 10.1 (-0.46, n=160), ATS 70-76-14 vs 77-77-6. KEEP TESTING."
+      "notes": "W16 shadow 8.53 vs official 8.25 (+0.28), ATS 8-7-1 vs 9-5-2; W5\u2013W16 9.54 vs 9.93 (-0.39, n=176), ATS 78-83-15 vs 86-82-8. KEEP TESTING."
     },
     "non_qb_injury_clusters": {
-      "label": "Emerging signal (possible IR double count)",
-      "trend": "Strengthening",
-      "notes": "W15 DET IR cluster (+3.60) and CAR IR cluster (\u22122.58) both hurt; 4/4 hurt across W14\u2013W15 (LAC, CAR\u00d72, DET).",
+      "label": "Insufficient evidence",
+      "trend": "Weakened in W16",
+      "notes": "Non-QB IR/PUP clusters of at least 1.5 team points: 14 of 25 reduced error, 11 increased it (each removed individually; both teams in a game can qualify). DET's Sewell/Campbell/Hutchinson cluster reduced error this week after hurting in W15.",
       "games_with_model": 194
     },
     "q_designation_035": {
       "label": "Emerging signal (on prior)",
       "trend": "Stable",
-      "notes": "W15 non-OL impact>=0.2: 19/30 (63%) played; W6\u2013W15 219/330 (66%).",
+      "notes": "W16 non-OL Q rows impact >=0.2: 17/27 (63%) with box stats vs 65% implied. W6\u2013W16 236/357 (66%).",
       "games_with_model": 194
     },
     "data_rating_zero_check": {
@@ -484,20 +815,20 @@
     },
     "lock_coverage": {
       "label": "Strong (process)",
-      "trend": "Stable",
-      "notes": "W15 16/16 locked before kick; only IND@TEN moved between 7:47 AM Sun lock and pre-kick snapshot (sensitivity 9.576 vs 9.584).",
+      "trend": "Regressed: 2 games without locks",
+      "notes": "14/16 games had individual pre-kick locks. GB@CHI and BUF@DEN (Christmas daytime) had none; both were graded on the last pre-kick published line from Fri 12/25 10:51 AM ET, with feature stacks reconstructed from pre-kick commit a1f2b6d. Post-lock sensitivity MAE 8.318 vs 8.361.",
       "games_with_model": 194
     },
     "spread_compression": {
-      "label": "Strong signal",
-      "trend": "Confirming",
-      "notes": "W15 blind 0.6\u00d7 8.225 vs live 9.576 (\u22121.35, beat 8.438 close!), fourth straight blind win; W2\u2013W15 pool 9.579 vs 10.049. Fav overproj W15 +6.34 / pool +3.15.",
+      "label": "Emerging signal",
+      "trend": "Confirming; smaller W16 gain",
+      "notes": "Fit-best 0.6\u00d7: W16 8.272 vs live 8.318 (-0.046), fifth straight blind win but a much smaller gain than W15; pool 9.485 vs 9.925. W16 favorite-frame overprojection -1.45 (market -3.66); pool +2.82.",
       "games_with_model": 194
     },
     "ir_qb_experienced_backup": {
-      "label": "Emerging signal",
-      "trend": "Strengthening",
-      "notes": "W15 0/6 non-neutral QB-out terms helped (BAL Brissett \u22123.81 4th straight, PHI \u22122.01, NE DeVito \u22121.35, NO Rattler \u22120.56, NYG McCarthy \u22120.53, JAX Ewers \u22120.41; ATL Dalton neutral). Backup sides 7/8 ATS vs close (29/52 W3\u2013W15).",
+      "label": "Insufficient evidence",
+      "trend": "Weakened in W16",
+      "notes": "Removing each listed QB absence left the model worse in 2 of 6 cases: PHI (Jalen Hurts (QB1 IR -0.99)) \u2192 Tanner McKee 14/26: hurt 0.99; NO (Tyler Shough (QB1 OUT -0.74)) \u2192 Spencer Rattler 18/27: hurt 0.74; BAL (Lamar Jackson (QB1 IR -1.50), Tyler Huntley (QB1 IR -1.50)) \u2192 Jacoby Brissett 22/33: hurt 3.00; NE (Drake Maye (QB1 OUT -1.50)) \u2192 Tommy DeVito 9/13 + Behren Morton 0/1: helped 1.50; ATL (Michael Penix Jr. (QB1 IR -1.50)) \u2192 Daniel Jones 20/31: helped 1.50; NYG (Jaxson Dart (QB1 IR -0.49)) \u2192 J.J. McCarthy 16/29 + Jameis Winston 2/3: hurt 0.49. Replacement-QB sides vs close: 4-2-0 (W3\u2013W16 33/58).",
       "games_with_model": 194
     },
     "rating_injury_same_side_stack": {
@@ -514,10 +845,10 @@
     "market_mae_w02": 11.75,
     "model_mae_w03": 9.129,
     "market_mae_w03": 8.25,
-    "model_mae_cumulative": 10.128,
-    "market_mae_cumulative_approx": 9.326,
-    "model_n": 210,
-    "market_n": 224,
+    "model_mae_cumulative": 10.0,
+    "market_mae_cumulative_approx": 9.227,
+    "model_n": 226,
+    "market_n": 240,
     "model_games_w03": [
       "ATL@GB",
       "LAC@BUF",
@@ -3452,6 +3783,63 @@
       "drop_injury": 9.98,
       "whole_0_6": 9.579,
       "injury_0_5": 9.992
+    },
+    "model_mae_w16": 8.318,
+    "official_rounded_mae_w16": 8.25,
+    "market_mae_w16": 7.844,
+    "model_games_w16": [
+      "HOU@PHI",
+      "GB@CHI",
+      "BUF@DEN",
+      "LAR@SEA",
+      "CIN@IND",
+      "WSH@MIN",
+      "ARI@NO",
+      "CAR@PIT",
+      "CLE@BAL",
+      "LAC@MIA",
+      "NE@NYJ",
+      "TB@ATL",
+      "TEN@LV",
+      "SF@KC",
+      "JAX@DAL",
+      "NYG@DET"
+    ],
+    "model_abs_errors_w16": {
+      "HOU@PHI": 5.27,
+      "GB@CHI": 1.73,
+      "BUF@DEN": 7.19,
+      "LAR@SEA": 1.62,
+      "CIN@IND": 7.76,
+      "WSH@MIN": 13.92,
+      "ARI@NO": 15.64,
+      "CAR@PIT": 13.74,
+      "CLE@BAL": 6.21,
+      "LAC@MIA": 0.21,
+      "NE@NYJ": 30.93,
+      "TB@ATL": 12.62,
+      "TEN@LV": 0.07,
+      "SF@KC": 9.34,
+      "JAX@DAL": 3.18,
+      "NYG@DET": 3.65
+    },
+    "model_beat_market_w16": 9,
+    "extreme_gap_beat_w16": "0/0",
+    "extreme_gap_beat_cum_w2_w16": "3/20",
+    "mid_gap_beat_cum_w2_w16": "44/98",
+    "fav_frame_overprojection_w16": -1.45,
+    "fav_frame_overprojection_w2_w16": 2.82,
+    "model_signed_error_home_w16": -0.71,
+    "model_ats_at_close_w16": "9-5-2",
+    "light_ablation_w2_w16": {
+      "n": 223,
+      "base": 9.925,
+      "mkt": 9.0,
+      "drop_pff_ytd": 9.453,
+      "drop_prior": 9.882,
+      "drop_injury": 9.901,
+      "whole_0_6": 9.485,
+      "injury_0_5": 9.892
     }
   }
 }
