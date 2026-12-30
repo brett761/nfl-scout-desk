@@ -1,3 +1,9 @@
+## 2026-12-30b — Week 17 TNF BAL@CIN Wednesday FINAL
+- **BAL (Official Wed FINAL, baltimoreravens.com)**: OUT (4) — Kyle Hamilton (groin, manual 0.60), Marlon Humphrey (stinger, manual 0.40), Ronnie Stanley (ankle, manual 0.35), Chidobe Awuzie (neck, manual 0.12). Cleared/dropped: Nate Wiggins, Keyon Martin. Jaylinn Hawkins and other IR players retained; Rashod Bateman exempt retained.
+- **CIN (Official Wed FINAL, bengals.com)**: OUT (5) — Dalton Risner (illness/knee, manual 0.30), Dax Hill (concussion/shoulder, auto 0.20), Shemar Stewart (knee, manual 0.08), Cedric Johnson (shoulder, manual 0.08), Swayze Bozeman (neck, manual 0.05). Cleared/dropped: Samaje Perine.
+- **Source note**: NFL.com central page still showed practice participation only; both official club final reports agree. Other Week 17 clubs remain on 2026-12-30a WORKING-WED.
+- **Terms & Model**: BAL -6.00 -> -6.00 (capped; uncapped -6.17 -> -7.02); CIN -1.97 -> -2.11. B$ CIN -14.05 -> -13.91 (official CIN -14 unchanged) vs DK CIN -11.5 / 51.5 (shadow DVOA blend CIN -10.27). Cache ?v=w17wed30b.
+
 # 2026 NFL injuries — Scout desk Week 16 Friday FINAL
 
 Pulled 2026-12-25 4:28 PM ET (America/New_York). Stamp `injury_pulled=2026-12-25b` **FINAL** Friday Game Status refresh (prior seed 2026-12-25a WORKING-FRI). Week 16, all 32 clubs play. TNF HOU@PHI FINAL Thu night (HOU 17-13): HOU/PHI Thursday gameday leftovers dropped, multi-week OUT + IR/PUP/NFI kept. Friday Christmas (GB@CHI, BUF@DEN, LAR@SEA) & Saturday (CIN@IND, WSH@MIN) official final Game Status from nfl.com applied where ESPN differed. Sunday/MNF clubs: Thursday practice reports / ESPN working list; Friday Game Status ~4pm ET. No rumor designations.

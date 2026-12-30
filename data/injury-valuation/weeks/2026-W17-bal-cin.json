@@ -1,0 +1,763 @@
+{
+  "week": 17,
+  "season": 2026,
+  "game": "BAL@CIN",
+  "window": "TNF",
+  "stamp": "2026-12-30b",
+  "phase": "FINAL",
+  "sources": [
+    "https://www.baltimoreravens.com/team/injury-report/week/reg-17",
+    "https://www.bengals.com/team/injury-report/week/reg-17",
+    "https://www.nfl.com/injuries/league/2026/REG17",
+    "https://www.baltimoreravens.com/news/injury-report-ravens-bengals-kyle-hamilton-marlon-humphrey-2026",
+    "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873156"
+  ],
+  "source_note": "NFL.com central Week 17 page had blank Game Status and injury columns at pull time. Both official club injury tables (Week 17) posted matching final Wednesday game statuses, and both clubs' Dec 30 articles list the same nine players OUT. No designations were invented. Player data: Madden 27 and PFF 2026 player table through Week 16 (pulled Dec 29), plus current ESPN depth charts.",
+  "pulled_et": "2026-12-30 4:28 PM ET (America/New_York)",
+  "raw": "data/injury-valuation/weeks/2026-W17-bal-cin-official-raw.md",
+  "official": {
+    "BAL": [
+      {
+        "name": "Kyle Hamilton",
+        "pos": "S",
+        "injury": "Groin",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 0.5,
+        "player_quality": "Elite: Madden 91; PFF player table 71.7",
+        "role_usage": "Near every-down safety/nickel, 925 snaps (94.6%)",
+        "replacement": "K'Von Wallace (PFF 52.4, 204 snaps) / Rayshawn Jenkins (Madden 75, PFF 63.1, 28 snaps); Keyon Martin at nickel",
+        "replacement_quality": "below average",
+        "drop_off": "large",
+        "scheme": "Versatile safety who disguises coverage and plays nickel; replacements are narrower fits",
+        "opponent": "CIN has the league's top passing attack: Joe Burrow, Ja'Marr Chase, Tee Higgins",
+        "range": [
+          0.45,
+          0.75
+        ],
+        "auto_prior": {
+          "impact": 0.5,
+          "source": "madden"
+        },
+        "desk_impact": 0.6,
+        "impact_source": "manual",
+        "previous_live_points": 0.18,
+        "confidence": "Moderate",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Elite: Madden 91; PFF player table 71.7. Near every-down safety/nickel, 925 snaps (94.6%). Replacement: K'Von Wallace (PFF 52.4, 204 snaps) / Rayshawn Jenkins (Madden 75, PFF 63.1, 28 snaps); Keyon Martin at nickel. Versatile safety who disguises coverage and plays nickel; replacements are narrower fits. CIN has the league's top passing attack: Joe Burrow, Ja'Marr Chase, Tee Higgins. Desk impact 0.60 x 1.0 = 0.60 (auto prior 0.50 madden; previous live 0.18)."
+      },
+      {
+        "name": "Marlon Humphrey",
+        "pos": "CB1",
+        "injury": "Stinger",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 1.2,
+        "player_quality": "Above average: Madden 83; PFF player table 68.3",
+        "role_usage": "Starting outside CB, 691 snaps (70.7%)",
+        "replacement": "T.J. Tampa (PFF 62.6, 315 snaps); Nate Wiggins returns on the other side",
+        "replacement_quality": "average",
+        "drop_off": "moderate",
+        "scheme": "Tampa is a reasonable outside replacement; Wiggins' return restores BAL's top corner",
+        "opponent": "Ja'Marr Chase and Tee Higgins (PFF 90.2 and 90.7) raise the cost of any outside CB loss",
+        "range": [
+          0.3,
+          0.5
+        ],
+        "auto_prior": {
+          "impact": 0.48,
+          "source": "madden"
+        },
+        "desk_impact": 0.4,
+        "impact_source": "manual",
+        "previous_live_points": 0.17,
+        "confidence": "Moderate",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Above average: Madden 83; PFF player table 68.3. Starting outside CB, 691 snaps (70.7%). Replacement: T.J. Tampa (PFF 62.6, 315 snaps); Nate Wiggins returns on the other side. Tampa is a reasonable outside replacement; Wiggins' return restores BAL's top corner. Ja'Marr Chase and Tee Higgins (PFF 90.2 and 90.7) raise the cost of any outside CB loss. Desk impact 0.40 x 1.0 = 0.40 (auto prior 0.48 madden; previous live 0.17)."
+      },
+      {
+        "name": "Ronnie Stanley",
+        "pos": "LT",
+        "injury": "Ankle",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 2.0,
+        "player_quality": "Good: Madden 86; PFF player table 68.1",
+        "role_usage": "Starting LT, 825 snaps (86.3%)",
+        "replacement": "Carson Vinson (Madden 67, PFF 67.4, 179 snaps), making his second career start",
+        "replacement_quality": "below average",
+        "drop_off": "moderate",
+        "scheme": "Blind-side protection for pocket passer Jacoby Brissett; BAL leans on Derrick Henry and can use quick throws",
+        "opponent": "CIN edge Boye Mafe (PFF 90.6) and Myles Murphy",
+        "range": [
+          0.25,
+          0.45
+        ],
+        "auto_prior": {
+          "impact": 0.25,
+          "source": "madden"
+        },
+        "desk_impact": 0.35,
+        "impact_source": "manual",
+        "previous_live_points": 0.09,
+        "confidence": "Moderate",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Good: Madden 86; PFF player table 68.1. Starting LT, 825 snaps (86.3%). Replacement: Carson Vinson (Madden 67, PFF 67.4, 179 snaps), making his second career start. Blind-side protection for pocket passer Jacoby Brissett; BAL leans on Derrick Henry and can use quick throws. CIN edge Boye Mafe (PFF 90.6) and Myles Murphy. Desk impact 0.35 x 1.0 = 0.35 (auto prior 0.25 madden; previous live 0.09)."
+      },
+      {
+        "name": "Chidobe Awuzie",
+        "pos": "CB1",
+        "injury": "Neck",
+        "practice": "LP/LP/LP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 0.2,
+        "player_quality": "Below-average rotational: Madden 76; PFF player table 57.3",
+        "role_usage": "Rotational CB, 261 snaps (26.7%)",
+        "replacement": "Chandler Rivers (Madden 71, PFF 57.4, 157 snaps) or Bilhal Kone (Madden 69, no recorded PFF snaps)",
+        "replacement_quality": "below average",
+        "drop_off": "small",
+        "scheme": "Rotational corner; absence removes the next option behind Tampa",
+        "opponent": "CIN three-receiver sets force BAL into deeper CB rotation",
+        "range": [
+          0.07,
+          0.18
+        ],
+        "auto_prior": {
+          "impact": 0.25,
+          "source": "pff"
+        },
+        "desk_impact": 0.12,
+        "impact_source": "manual",
+        "previous_live_points": 0,
+        "confidence": "Low",
+        "valuation": "Official Wed FINAL OUT (LP/LP/LP). Below-average rotational: Madden 76; PFF player table 57.3. Rotational CB, 261 snaps (26.7%). Replacement: Chandler Rivers (Madden 71, PFF 57.4, 157 snaps) or Bilhal Kone (Madden 69, no recorded PFF snaps). Rotational corner; absence removes the next option behind Tampa. CIN three-receiver sets force BAL into deeper CB rotation. Desk impact 0.12 x 1.0 = 0.12 (auto prior 0.25 pff; previous live 0.00)."
+      },
+      {
+        "name": "Nate Wiggins",
+        "pos": "CB1",
+        "injury": "Concussion",
+        "practice": "FP/FP/FP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Good: Madden 84; PFF player table 57.8",
+        "role_usage": "Starting CB, 727 snaps (74.3%)",
+        "replacement": "T.J. Tampa",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0.09,
+        "confidence": "Moderate",
+        "valuation": "Cleared to return after missing the past two games. Off the number."
+      },
+      {
+        "name": "John Simpson",
+        "pos": "OG",
+        "injury": "Groin",
+        "practice": "FP/FP/FP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Average: Madden 76; PFF 53.0",
+        "role_usage": "Starting LG, 956 snaps (100%)",
+        "replacement": "Ryan Neuzil / Chuma Edoga",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0,
+        "confidence": "Moderate",
+        "valuation": "No game designation. Off the number."
+      },
+      {
+        "name": "Vega Ioane",
+        "pos": "OG",
+        "injury": "Hand",
+        "practice": "FP/FP/FP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Average: Madden 78; PFF 62.9",
+        "role_usage": "Starting RG, 703 snaps (73.5%)",
+        "replacement": "Emery Jones Jr.",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0,
+        "confidence": "Moderate",
+        "valuation": "Listed as Olaivavega Ioane. Off the number."
+      },
+      {
+        "name": "Calais Campbell",
+        "pos": "IDL",
+        "injury": "NIR-Rest/Ribs",
+        "practice": "DNP/FP/DNP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Average: Madden 81; PFF player table 63.2",
+        "role_usage": "Rotational DL, 458 snaps (46.8%)",
+        "replacement": "Broderick Washington",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0,
+        "confidence": "Moderate",
+        "valuation": "No game designation despite Wednesday DNP. Off the number."
+      },
+      {
+        "name": "Keyon Martin",
+        "pos": "CB1",
+        "injury": "Concussion",
+        "practice": "FP/FP/FP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Backup: Madden 65; PFF 65.6",
+        "role_usage": "Nickel CB, 210 snaps (21.5%)",
+        "replacement": "Chandler Rivers",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0.09,
+        "confidence": "Moderate",
+        "valuation": "Cleared; available to help replace Kyle Hamilton. Off the number."
+      }
+    ],
+    "CIN": [
+      {
+        "name": "Dalton Risner",
+        "pos": "OG",
+        "injury": "Illness / Knee",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 0.5,
+        "player_quality": "Very good 2026 play: Madden 77; PFF player table 78.4 (11th of 73 guards)",
+        "role_usage": "Starting RG, 793 snaps (82.6%)",
+        "replacement": "Jalen Rivers (Madden 67, PFF 31.0, 169 snaps); alternative Jacob Bayer (PFF 62.0, 17 snaps)",
+        "replacement_quality": "poor",
+        "drop_off": "large",
+        "scheme": "Interior gap protection for Burrow in a pass-heavy offense; Rivers' sample is small but very poor",
+        "opponent": "BAL interior Travis Jones (PFF 73.1) and Nnamdi Madubuike (PFF 65.0); BAL edge rush is itself depleted",
+        "range": [
+          0.2,
+          0.4
+        ],
+        "auto_prior": {
+          "impact": 0.2,
+          "source": "madden"
+        },
+        "desk_impact": 0.3,
+        "impact_source": "manual",
+        "previous_live_points": 0,
+        "confidence": "Moderate",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Very good 2026 play: Madden 77; PFF player table 78.4 (11th of 73 guards). Starting RG, 793 snaps (82.6%). Replacement: Jalen Rivers (Madden 67, PFF 31.0, 169 snaps); alternative Jacob Bayer (PFF 62.0, 17 snaps). Interior gap protection for Burrow in a pass-heavy offense; Rivers' sample is small but very poor. BAL interior Travis Jones (PFF 73.1) and Nnamdi Madubuike (PFF 65.0); BAL edge rush is itself depleted. Desk impact 0.30 x 1.0 = 0.30 (auto prior 0.20 madden; previous live 0.00)."
+      },
+      {
+        "name": "Dax Hill",
+        "pos": "CB1",
+        "injury": "Concussion / Shoulder",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 1.2,
+        "player_quality": "Below-average 2026 grades: Madden 78; PFF player table 53.6",
+        "role_usage": "Starting outside CB, 894 snaps (91.7%)",
+        "replacement": "Tacario Davis (Madden 71, PFF 35.6, 117 snaps); alternative DJ Ivey (PFF 54.1, 274 snaps)",
+        "replacement_quality": "below average",
+        "drop_off": "moderate",
+        "scheme": "Every-down outside corner; CIN could move healthier depth players into the role",
+        "opponent": "Zay Flowers (Madden 90, PFF 81.3); BAL has Jacoby Brissett at QB and is missing Rashod Bateman",
+        "range": [
+          0.15,
+          0.3
+        ],
+        "auto_prior": {
+          "impact": 0.2,
+          "source": "madden"
+        },
+        "desk_impact": 0.2,
+        "impact_source": "madden",
+        "previous_live_points": 0.07,
+        "confidence": "Low",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Below-average 2026 grades: Madden 78; PFF player table 53.6. Starting outside CB, 894 snaps (91.7%). Replacement: Tacario Davis (Madden 71, PFF 35.6, 117 snaps); alternative DJ Ivey (PFF 54.1, 274 snaps). Every-down outside corner; CIN could move healthier depth players into the role. Zay Flowers (Madden 90, PFF 81.3); BAL has Jacoby Brissett at QB and is missing Rashod Bateman. Desk impact 0.20 x 1.0 = 0.20 (auto prior 0.20 madden; previous live 0.07)."
+      },
+      {
+        "name": "Shemar Stewart",
+        "pos": "EDGE1",
+        "injury": "Knee",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 0.2,
+        "player_quality": "Average: Madden 74; PFF player table 57.4",
+        "role_usage": "Backup edge, 127 snaps (13.0%)",
+        "replacement": "Boye Mafe (Madden 86, PFF 90.6) and Myles Murphy (Madden 74, PFF 57.0) absorb snaps",
+        "replacement_quality": "good",
+        "drop_off": "small",
+        "scheme": "Rotational snaps only; both starting edges remain",
+        "opponent": "BAL left tackle is already a backup, so CIN starters still have a favorable rush target",
+        "range": [
+          0.03,
+          0.13
+        ],
+        "auto_prior": {
+          "impact": 0.25,
+          "source": "pos_base"
+        },
+        "desk_impact": 0.08,
+        "impact_source": "manual",
+        "previous_live_points": 0.25,
+        "confidence": "Moderate",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Average: Madden 74; PFF player table 57.4. Backup edge, 127 snaps (13.0%). Replacement: Boye Mafe (Madden 86, PFF 90.6) and Myles Murphy (Madden 74, PFF 57.0) absorb snaps. Rotational snaps only; both starting edges remain. BAL left tackle is already a backup, so CIN starters still have a favorable rush target. Desk impact 0.08 x 1.0 = 0.08 (auto prior 0.25 pos_base; previous live 0.25)."
+      },
+      {
+        "name": "Cedric Johnson",
+        "pos": "EDGE1",
+        "injury": "Shoulder",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 0.2,
+        "player_quality": "Below average: Madden 70; PFF player table 59.5",
+        "role_usage": "Rotational edge, 208 snaps (21.3%)",
+        "replacement": "Boye Mafe / Myles Murphy, with Cashius Howell also on IR",
+        "replacement_quality": "good",
+        "drop_off": "small",
+        "scheme": "Second rotational edge out; both starters remain healthy",
+        "opponent": "BAL backup LT Carson Vinson remains exposed to CIN's starters",
+        "range": [
+          0.03,
+          0.13
+        ],
+        "auto_prior": {
+          "impact": 0.25,
+          "source": "pos_base"
+        },
+        "desk_impact": 0.08,
+        "impact_source": "manual",
+        "previous_live_points": 0.09,
+        "confidence": "Moderate",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Below average: Madden 70; PFF player table 59.5. Rotational edge, 208 snaps (21.3%). Replacement: Boye Mafe / Myles Murphy, with Cashius Howell also on IR. Second rotational edge out; both starters remain healthy. BAL backup LT Carson Vinson remains exposed to CIN's starters. Desk impact 0.08 x 1.0 = 0.08 (auto prior 0.25 pos_base; previous live 0.09)."
+      },
+      {
+        "name": "Swayze Bozeman",
+        "pos": "LB",
+        "injury": "Neck",
+        "practice": "DNP/DNP/DNP",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "baseline_position_importance": 0.2,
+        "player_quality": "Below average: Madden 65; PFF player table 58.0",
+        "role_usage": "Backup LB, 86 snaps (8.8%)",
+        "replacement": "Barrett Carter (PFF 60.7, 975 snaps) and Demetrius Knight Jr. (PFF 54.5, 753 snaps); backup depth Oren Burks / Joe Giles-Harris",
+        "replacement_quality": "average",
+        "drop_off": "minimal",
+        "scheme": "Mostly a depth/special-teams loss; listed third on PFF depth",
+        "opponent": "BAL runs Derrick Henry, but both main CIN linebackers remain",
+        "range": [
+          0.0,
+          0.1
+        ],
+        "auto_prior": {
+          "impact": 0.25,
+          "source": "pos_base"
+        },
+        "desk_impact": 0.05,
+        "impact_source": "manual",
+        "previous_live_points": 0.09,
+        "confidence": "Moderate",
+        "valuation": "Official Wed FINAL OUT (DNP/DNP/DNP). Below average: Madden 65; PFF player table 58.0. Backup LB, 86 snaps (8.8%). Replacement: Barrett Carter (PFF 60.7, 975 snaps) and Demetrius Knight Jr. (PFF 54.5, 753 snaps); backup depth Oren Burks / Joe Giles-Harris. Mostly a depth/special-teams loss; listed third on PFF depth. BAL runs Derrick Henry, but both main CIN linebackers remain. Desk impact 0.05 x 1.0 = 0.05 (auto prior 0.25 pos_base; previous live 0.09)."
+      },
+      {
+        "name": "Joe Burrow",
+        "pos": "QB1",
+        "injury": "Ribs",
+        "practice": "FP/FP/FP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Elite: Madden 97; PFF 90.4",
+        "role_usage": "Starting QB, 935 snaps (97.4%)",
+        "replacement": "Joe Flacco (Madden 71, PFF 68.0)",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0,
+        "confidence": "Moderate",
+        "valuation": "No game designation; full practice all week. Off the number."
+      },
+      {
+        "name": "Chase Brown",
+        "pos": "RB1",
+        "injury": "Ankle",
+        "practice": "FP/FP/FP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Good: Madden 82; PFF 69.3",
+        "role_usage": "Lead RB, 623 snaps (64.9%)",
+        "replacement": "Samaje Perine (Madden 77, PFF 70.1)",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0,
+        "confidence": "Moderate",
+        "valuation": "Returns after missing Week 16. Off the number."
+      },
+      {
+        "name": "Jonathan Allen",
+        "pos": "IDL",
+        "injury": "NIR - Rest",
+        "practice": "DNP/DNP/LP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Mixed: Madden 87; PFF player table 48.2",
+        "role_usage": "Starting DT, 588 snaps (60.3%)",
+        "replacement": "B.J. Hill / T.J. Slaton",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0,
+        "confidence": "Moderate",
+        "valuation": "No game designation; listed as non-injury rest. Off the number."
+      },
+      {
+        "name": "Samaje Perine",
+        "pos": "RB1",
+        "injury": "Knee",
+        "practice": "LP/LP/FP",
+        "status": "No game designation",
+        "p_play": 1.0,
+        "on": false,
+        "player_quality": "Average: Madden 77; PFF 70.1",
+        "role_usage": "RB2, 370 snaps (38.5%)",
+        "replacement": "Chase Brown",
+        "drop_off": "none",
+        "scheme": "No adjustment; no official game designation.",
+        "opponent": "No adjustment.",
+        "range": [
+          0,
+          0
+        ],
+        "desk_impact": 0,
+        "impact_source": null,
+        "previous_live_points": 0.07,
+        "confidence": "Moderate",
+        "valuation": "Full participation Wednesday. Off the number."
+      }
+    ]
+  },
+  "retained_long_term": {
+    "BAL": [
+      {
+        "name": "Mike Green",
+        "pos": "LB",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.2,
+        "live_points": 0.2,
+        "impact_source": "madden",
+        "note": "Edge rusher on IR (PFF 71.8); further thins the BAL pass rush."
+      },
+      {
+        "name": "Jaylinn Hawkins",
+        "pos": "S",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.25,
+        "live_points": 0.25,
+        "impact_source": "pff",
+        "note": "Safety placed on IR Tuesday (back). K'Von Wallace (PFF 52.4) or Rayshawn Jenkins (PFF 63.1) replaces him; compounds Kyle Hamilton's absence."
+      },
+      {
+        "name": "John Jenkins",
+        "pos": "IDL",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.2,
+        "live_points": 0.2,
+        "impact_source": "pff",
+        "note": "Interior DL on IR. Travis Jones, Nnamdi Madubuike and Calais Campbell remain."
+      },
+      {
+        "name": "Lamar Jackson",
+        "pos": "QB1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 1.5,
+        "live_points": 1.5,
+        "impact_source": "madden",
+        "note": "QB carried on IR. Jacoby Brissett (Madden 74, PFF 77.9, 395 snaps) starts. Long-standing absence already known to the market."
+      },
+      {
+        "name": "Trey Hendrickson",
+        "pos": "LB",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.5,
+        "live_points": 0.5,
+        "impact_source": "madden",
+        "note": "Edge rusher on IR. Zion Young and Ethan Burke remain; BAL has less pass rush against Joe Burrow."
+      },
+      {
+        "name": "Devontez Walker",
+        "pos": "WR2",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "Head coach Jesse Minter said Monday that Walker (knee) faces a three-to-four-week recovery, but he's hopeful the wide receiver won't need surgery, Jeff Zrebiec of The Athletic reports. Carried unchanged."
+      },
+      {
+        "name": "Tyler Huntley",
+        "pos": "QB1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 1.5,
+        "impact_source": null,
+        "note": "Backup QB on IR, still tagged QB1 and priced at 1.50 by positional default. W16 postmortem flagged two priced BAL QB1 rows. Carried unchanged because this FINAL rebuild only reprices the weekly report; worth a separate review."
+      },
+      {
+        "name": "Tavius Robinson",
+        "pos": "LB",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "The Ravens placed Robinson (pectoral) on injured reserve Saturday. Carried unchanged."
+      },
+      {
+        "name": "Durham Smythe",
+        "pos": "TE1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "The Ravens placed Smythe (Achilles) on their injured reserve list Wednesday, Ryan Mink of the Ravens' official site reports. Carried unchanged."
+      },
+      {
+        "name": "Ethan Pocic",
+        "pos": "C",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.2,
+        "live_points": 0.2,
+        "impact_source": "pff",
+        "note": "Baltimore placed Pocic (knee) on injured reserve Saturday. Carried unchanged."
+      },
+      {
+        "name": "Jovaughn Gwyn",
+        "pos": "OG",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "The Ravens moved Gwyn (ankle) to injured reserve Saturday. Carried unchanged."
+      },
+      {
+        "name": "Rashod Bateman",
+        "pos": "WR2",
+        "status": "OUT",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.2,
+        "live_points": 0.2,
+        "impact_source": "madden",
+        "note": "Not an injury: Commissioner's Exempt List. Ja'Kobi Lane and Zay Flowers remain."
+      }
+    ],
+    "CIN": [
+      {
+        "name": "Cashius Howell",
+        "pos": "EDGE1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.2,
+        "live_points": 0.2,
+        "impact_source": "madden",
+        "note": "Edge rusher on IR; adds to the rotational edge losses."
+      },
+      {
+        "name": "Kyle Dugger",
+        "pos": "S",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": 0.2,
+        "live_points": 0.2,
+        "impact_source": "madden",
+        "note": "Depth safety on IR; Jordan Battle and Bryan Cook remain."
+      },
+      {
+        "name": "Jalen Davis",
+        "pos": "CB1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "Depth CB carried on IR; thins CIN corner depth with Dax Hill out."
+      },
+      {
+        "name": "Erick All Jr.",
+        "pos": "TE1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "Bengals head coach Zac Taylor confirmed Wednesday that All has been diagnosed with a torn ACL in his right knee and will require season-ending surgery, Jay Morrison of SI.com reports. Carried unchanged."
+      },
+      {
+        "name": "Tanner Hudson",
+        "pos": "TE1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "Hudson (pectoral) was placed on injured reserve by the Bengals on Monday. Carried unchanged."
+      },
+      {
+        "name": "Ja'Sir Taylor",
+        "pos": "CB1",
+        "status": "IR",
+        "p_play": 0,
+        "on": true,
+        "desk_impact": null,
+        "live_points": 0.25,
+        "impact_source": null,
+        "note": "Depth CB carried on IR; thins CIN corner depth."
+      }
+    ]
+  },
+  "unit_effects": {
+    "BAL_secondary": "Kyle Hamilton (OUT), Marlon Humphrey (OUT), Chidobe Awuzie (OUT) and Jaylinn Hawkins (IR) compound against CIN's league-leading passing offense. Nate Wiggins and Keyon Martin returning are partial offsets. Hamilton 0.60 and Awuzie 0.12 include this depth/matchup concern.",
+    "BAL_offense": "Carson Vinson replaces Ronnie Stanley in BAL's eighth different starting OL combination this season per beat reporting; John Simpson and Vega Ioane have no game designation. Jacoby Brissett starts for Lamar Jackson (IR).",
+    "BAL_defense_front": "Trey Hendrickson, Mike Green and Tavius Robinson remain on IR, limiting pressure on Burrow.",
+    "CIN_offense": "Dalton Risner OUT is the main CIN loss; Jalen Rivers has graded poorly. Burrow and Chase Brown have no game designation.",
+    "CIN_defense": "Dax Hill is replaced by rookie Tacario Davis. Shemar Stewart and Cedric Johnson are rotational edges; Boye Mafe and Myles Murphy remain, so those two losses do not collapse the pass rush."
+  },
+  "team_injury_term": {
+    "BAL": {
+      "before": -6,
+      "after": -6
+    },
+    "CIN": {
+      "before": -1.97,
+      "after": -2.11
+    }
+  },
+  "team_rollup": {
+    "BAL": {
+      "weekly_designated_out_points": 1.47,
+      "gross_sum_all_injuries": 7.02,
+      "interaction_adjustment": 0,
+      "interaction_note": "Matchup and unit effects are included in the individual player values; no separate additive adjustment.",
+      "team_cap_adjustment": -1.02,
+      "final_injury_adjustment": -6,
+      "confidence": "Moderate"
+    },
+    "CIN": {
+      "weekly_designated_out_points": 0.71,
+      "gross_sum_all_injuries": 2.11,
+      "interaction_adjustment": 0,
+      "interaction_note": "Matchup and unit effects are included in the individual player values; no separate additive adjustment.",
+      "team_cap_adjustment": 0.0,
+      "final_injury_adjustment": -2.11,
+      "confidence": "Moderate"
+    }
+  },
+  "net_injury_swing_toward_BAL": 0.14,
+  "model_note": "BAL uncapped injury sum -6.17 -> -7.02, but BAL remains at the existing -6.00 team cap, so its effective injury term is unchanged. CIN -1.97 -> -2.11. Raw B$ CIN -14.05 -> CIN -13.91; official CIN -14 unchanged.",
+  "b_line_home_spread": {
+    "before_raw": -14.05,
+    "after_raw": -13.91,
+    "published": -14,
+    "street_dk": -11.5,
+    "ou_dk": 51.5,
+    "shadow_dvoa_blend": -10.27
+  },
+  "confidence": "Moderate (both official club final reports posted; NFL.com central page lagging)"
+}

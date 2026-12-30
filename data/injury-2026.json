@@ -1,14 +1,17 @@
 {
-  "pulled": "2026-12-30a",
-  "pulled_et": "2026-12-30 10:16 AM ET (America/New_York)",
-  "phase": "WORKING-WED",
+  "pulled": "2026-12-30b",
+  "pulled_et": "2026-12-30 4:28 PM ET (America/New_York)",
+  "phase": "FINAL",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
     "https://www.nfl.com/injuries/",
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15&year=2026",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16&year=2026"
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16&year=2026",
+    "https://www.baltimoreravens.com/team/injury-report/week/reg-17",
+    "https://www.bengals.com/team/injury-report/week/reg-17",
+    "https://www.nfl.com/injuries/league/2026/REG17"
   ],
-  "note": "WORKING-WED 2026-12-30a (Wednesday AM ESPN refresh; Week 17 open, all 32 clubs play, TNF BAL@CIN Thu 12/31; official game status Wed ~4pm ET not yet out). nfl.com Week 17 page is up with Tuesday practice participation for TNF BAL@CIN and Saturday WSH@JAX / KC@LAC, but Game Status is blank and Sunday/Monday clubs still say No Injuries Reported, so ESPN working list only. No rumor moves. Finished clubs: drop gameday noise; keep multi-week OUT + IR/PUP/NFI. Did not re-add DAL Malik Hooker (Sunday night inactive leftover, still the same ESPN Questionable stub). Held BAL Rashod Bateman OUT (Commissioner's Exempt List, absent from ESPN) and NE Harold Landry III OUT (PUP, absent from ESPN). JAX Daniel Faalele follows ESPN Questionable; pos_base impact 0.25 preserved. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. | prior: WORKING-TUE 2026-12-29a (Tuesday ESPN refresh; Week 16 fully FINAL incl. MNF NYG@DET, no protects; Week 17 open, all 32 clubs play, TNF BAL@CIN Thu 12/31; official sheet Wed ~4pm E",
+  "note": "FINAL 2026-12-30b (Week 17 TNF BAL@CIN Thu 12/31: official Wed Game Status FINAL from baltimoreravens.com and bengals.com; BAL OUT Kyle Hamilton, Marlon Humphrey, Ronnie Stanley, Chidobe Awuzie; CIN OUT Dalton Risner, Dax Hill, Shemar Stewart, Cedric Johnson, Swayze Bozeman; no Doubtful or Questionable designations; cleared BAL Nate Wiggins/Keyon Martin and CIN Samaje Perine dropped; NFL.com central page still showed practice participation only; existing IR and BAL Rashod Bateman exempt held; non-TNF Week 17 clubs untouched on 2026-12-30a WORKING-WED) | prior: 2026-12-30a WORKING-WED. Doubtful = 1.0 out. Preserve manuals. Cap team 6.0. No rumor moves.",
   "espn_timestamp": "2026-12-30T15:15:54Z",
   "teams": {
     "ARI": [
@@ -287,12 +290,13 @@
       {
         "name": "Ronnie Stanley",
         "pos": "LT",
-        "status": "QUESTIONABLE",
-        "note": "Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Good: Madden 86; PFF player table 68.1. Starting LT, 825 snaps (86.3%). Replacement: Carson Vinson (Madden 67, PFF 67.4, 179 snaps), making his second career start. Blind-side protection for pocket passer Jacoby Brissett; BAL leans on Derrick Henry and can use quick throws. CIN edge Boye Mafe (PFF 90.6) and Myles Murphy. Desk impact 0.35 x 1.0 = 0.35 (auto prior 0.25 madden; previous live 0.09).",
+        "source": "https://www.baltimoreravens.com/team/injury-report/week/reg-17",
         "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
+        "impact": 0.35,
+        "impact_source": "manual",
+        "injury": "Ankle"
       },
       {
         "name": "Mike Green",
@@ -315,24 +319,6 @@
         "impact_source": "pff"
       },
       {
-        "name": "Nate Wiggins",
-        "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Wiggins (concussion) has been ruled out from suiting up Sunday versus the Browns.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Keyon Martin",
-        "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Martin (concussion) is out for Sunday's game at Pittsburgh, Jeff Zrebiec of The Athletic reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "John Jenkins",
         "pos": "IDL",
         "status": "IR",
@@ -345,22 +331,24 @@
       {
         "name": "Marlon Humphrey",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Humphrey (neck) did not participate in Monday's walkthrough practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Above average: Madden 83; PFF player table 68.3. Starting outside CB, 691 snaps (70.7%). Replacement: T.J. Tampa (PFF 62.6, 315 snaps); Nate Wiggins returns on the other side. Tampa is a reasonable outside replacement; Wiggins' return restores BAL's top corner. Ja'Marr Chase and Tee Higgins (PFF 90.2 and 90.7) raise the cost of any outside CB loss. Desk impact 0.40 x 1.0 = 0.40 (auto prior 0.48 madden; previous live 0.17).",
+        "source": "https://www.baltimoreravens.com/team/injury-report/week/reg-17",
         "on": true,
-        "impact": 0.48,
-        "impact_source": "madden"
+        "impact": 0.4,
+        "impact_source": "manual",
+        "injury": "Stinger"
       },
       {
         "name": "Kyle Hamilton",
         "pos": "S",
-        "status": "QUESTIONABLE",
-        "note": "Hamilton (groin) was listed as a DNP on Monday's injury report.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Elite: Madden 91; PFF player table 71.7. Near every-down safety/nickel, 925 snaps (94.6%). Replacement: K'Von Wallace (PFF 52.4, 204 snaps) / Rayshawn Jenkins (Madden 75, PFF 63.1, 28 snaps); Keyon Martin at nickel. Versatile safety who disguises coverage and plays nickel; replacements are narrower fits. CIN has the league's top passing attack: Joe Burrow, Ja'Marr Chase, Tee Higgins. Desk impact 0.60 x 1.0 = 0.60 (auto prior 0.50 madden; previous live 0.18).",
+        "source": "https://www.baltimoreravens.com/team/injury-report/week/reg-17",
         "on": true,
-        "impact": 0.5,
-        "impact_source": "madden"
+        "impact": 0.6,
+        "impact_source": "manual",
+        "injury": "Groin"
       },
       {
         "name": "Lamar Jackson",
@@ -442,6 +430,17 @@
         "on": true,
         "impact": 0.2,
         "impact_source": "madden"
+      },
+      {
+        "name": "Chidobe Awuzie",
+        "pos": "CB1",
+        "status": "OUT",
+        "injury": "Neck",
+        "source": "https://www.baltimoreravens.com/team/injury-report/week/reg-17",
+        "on": true,
+        "note": "Official Wed FINAL OUT (LP/LP/LP). Below-average rotational: Madden 76; PFF player table 57.3. Rotational CB, 261 snaps (26.7%). Replacement: Chandler Rivers (Madden 71, PFF 57.4, 157 snaps) or Bilhal Kone (Madden 69, no recorded PFF snaps). Rotational corner; absence removes the next option behind Tampa. CIN three-receiver sets force BAL into deeper CB rotation. Desk impact 0.12 x 1.0 = 0.12 (auto prior 0.25 pff; previous live 0.00).",
+        "impact": 0.12,
+        "impact_source": "manual"
       }
     ],
     "BUF": [
@@ -826,40 +825,37 @@
     ],
     "CIN": [
       {
-        "name": "Samaje Perine",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Perine (knee) was listed as a limited participant in Tuesday's practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
         "name": "Swayze Bozeman",
         "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Zac Taylor said Tuesday that Bozeman (neck) won't play in Week 16, Paul Dehner Jr. of The Athletic reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Below average: Madden 65; PFF player table 58.0. Backup LB, 86 snaps (8.8%). Replacement: Barrett Carter (PFF 60.7, 975 snaps) and Demetrius Knight Jr. (PFF 54.5, 753 snaps); backup depth Oren Burks / Joe Giles-Harris. Mostly a depth/special-teams loss; listed third on PFF depth. BAL runs Derrick Henry, but both main CIN linebackers remain. Desk impact 0.05 x 1.0 = 0.05 (auto prior 0.25 pos_base; previous live 0.09).",
+        "source": "https://www.bengals.com/team/injury-report/week/reg-17",
+        "on": true,
+        "injury": "Neck",
+        "impact": 0.05,
+        "impact_source": "manual"
       },
       {
         "name": "Dax Hill",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Hill (concussion/shoulder) did not participate in Monday's walkthrough practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Below-average 2026 grades: Madden 78; PFF player table 53.6. Starting outside CB, 894 snaps (91.7%). Replacement: Tacario Davis (Madden 71, PFF 35.6, 117 snaps); alternative DJ Ivey (PFF 54.1, 274 snaps). Every-down outside corner; CIN could move healthier depth players into the role. Zay Flowers (Madden 90, PFF 81.3); BAL has Jacoby Brissett at QB and is missing Rashod Bateman. Desk impact 0.20 x 1.0 = 0.20 (auto prior 0.20 madden; previous live 0.07).",
+        "source": "https://www.bengals.com/team/injury-report/week/reg-17",
         "on": true,
         "impact": 0.2,
-        "impact_source": "madden"
+        "impact_source": "madden",
+        "injury": "Concussion / Shoulder"
       },
       {
         "name": "Cedric Johnson",
         "pos": "EDGE1",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Zac Taylor indicated Monday that Johnson is still considered week-to-week due to a shoulder injury, Kelsey Conway of The Cincinnati Enquirer reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Below average: Madden 70; PFF player table 59.5. Rotational edge, 208 snaps (21.3%). Replacement: Boye Mafe / Myles Murphy, with Cashius Howell also on IR. Second rotational edge out; both starters remain healthy. BAL backup LT Carson Vinson remains exposed to CIN's starters. Desk impact 0.08 x 1.0 = 0.08 (auto prior 0.25 pos_base; previous live 0.09).",
+        "source": "https://www.bengals.com/team/injury-report/week/reg-17",
+        "on": true,
+        "injury": "Shoulder",
+        "impact": 0.08,
+        "impact_source": "manual"
       },
       {
         "name": "Cashius Howell",
@@ -874,10 +870,13 @@
       {
         "name": "Shemar Stewart",
         "pos": "EDGE1",
-        "status": "DOUBTFUL",
-        "note": "Stewart is considered week-to-week with a knee injury and is not expected to play in the Bengals' Week 17 game versus the Ravens, Ian Rapoport of NFL Network reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
+        "status": "OUT",
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Average: Madden 74; PFF player table 57.4. Backup edge, 127 snaps (13.0%). Replacement: Boye Mafe (Madden 86, PFF 90.6) and Myles Murphy (Madden 74, PFF 57.0) absorb snaps. Rotational snaps only; both starting edges remain. BAL left tackle is already a backup, so CIN starters still have a favorable rush target. Desk impact 0.08 x 1.0 = 0.08 (auto prior 0.25 pos_base; previous live 0.25).",
+        "source": "https://www.bengals.com/team/injury-report/week/reg-17",
+        "on": true,
+        "injury": "Knee",
+        "impact": 0.08,
+        "impact_source": "manual"
       },
       {
         "name": "Kyle Dugger",
@@ -920,6 +919,17 @@
         "note": "The Bengals placed Taylor (undisclosed) on injured reserve Sunday with a designation to return, Geoff Hobson of the team's official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
+      },
+      {
+        "name": "Dalton Risner",
+        "pos": "OG",
+        "status": "OUT",
+        "injury": "Illness / Knee",
+        "source": "https://www.bengals.com/team/injury-report/week/reg-17",
+        "on": true,
+        "note": "Official Wed FINAL OUT (DNP/DNP/DNP). Very good 2026 play: Madden 77; PFF player table 78.4 (11th of 73 guards). Starting RG, 793 snaps (82.6%). Replacement: Jalen Rivers (Madden 67, PFF 31.0, 169 snaps); alternative Jacob Bayer (PFF 62.0, 17 snaps). Interior gap protection for Burrow in a pass-heavy offense; Rivers' sample is small but very poor. BAL interior Travis Jones (PFF 73.1) and Nnamdi Madubuike (PFF 65.0); BAL edge rush is itself depleted. Desk impact 0.30 x 1.0 = 0.30 (auto prior 0.20 madden; previous live 0.00).",
+        "impact": 0.3,
+        "impact_source": "manual"
       }
     ],
     "CLE": [
@@ -3838,5 +3848,5 @@
       }
     ]
   },
-  "stamp": "2026-12-30a"
+  "stamp": "2026-12-30b"
 }
