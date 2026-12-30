@@ -185,3 +185,18 @@ Material / notable vs 2026-12-28b:
 - Not re-added: DAL Malik Hooker Sunday-night inactive leftover (same ESPN Questionable stub).
 - Held: BAL Rashod Bateman OUT (Commissioner's Exempt List, absent from ESPN), NE Harold Landry III OUT (PUP, absent from ESPN). JAX Daniel Faalele ESPN Questionable; pos_base impact 0.25 preserved.
 - IR: ARI Jon Gaines II, BAL John Jenkins, NYJ Jordan Meredith placed on IR. CHI Coby Bryant and Zavier Scott now ESPN IR. NYJ Anez Cooper activated from IR, ESPN Questionable.
+
+## Wednesday AM update 2026-12-30a
+
+Pulled 2026-12-30 10:16 AM ET (America/New_York). Stamp `injury_pulled=2026-12-30a` **WORKING-WED** Wednesday AM ESPN refresh (prior seed 2026-12-29a WORKING-TUE). Week 17 open, all 32 clubs play, TNF BAL@CIN Thu 12/31. nfl.com Week 17 page has Tuesday practice participation for TNF BAL@CIN and Saturday WSH@JAX / KC@LAC, but Game Status is blank and Sunday/Monday clubs still say No Injuries Reported, so ESPN working list only. No rumor designations. No protects.
+
+Material / notable vs 2026-12-29a:
+- NEW QUESTIONABLE: BAL Ronnie Stanley (LT, ankle, DNP Tuesday walkthrough), JAX Jessie Bates III (S, concussion, DNP Tuesday walkthrough), JAX Chris Rodriguez Jr. (RB, neck, limited), KC Xavier Worthy (WR, shoulder, won't practice Wednesday), WSH Stefon Diggs (WR, illness, DNP Tuesday), WSH Amik Robertson (CB, ankle, limited Tuesday).
+- NEW OUT: HOU Tommy Togiai (IDL, hip; ruled out for Monday night vs GB), DET Chris Hubbard (OG, knee; remainder of season).
+- CHI Kyle Monangai DOUBTFUL -> OUT (knee, left MCL sprain, will miss some time).
+- NYG J.J. McCarthy QUESTIONABLE -> OUT (backup QB, fractured right thumb).
+- DET Blake Miller DOUBTFUL -> QUESTIONABLE (knee, outside shot Sunday vs CHI). NYJ Dylan Parham DOUBTFUL -> QUESTIONABLE. WSH Quan Martin DOUBTFUL -> QUESTIONABLE. KC Felix Anudike-Uzomah DOUBTFUL -> QUESTIONABLE.
+- To IR (still unavailable): MIA Malik Willis OUT -> IR, LV Tyler Linderbaum OUT -> IR, CLE Maliek Collins OUT -> IR, BAL Jaylinn Hawkins Q -> IR, LV Michael Mayer Q -> IR, TEN Alontae Taylor Q -> IR, ATL Billy Bowman Jr. Q -> IR, PHI Jeremiah Trotter Jr. D -> IR. New IR rows: ARI Jared Harrison-Hunte, JAX Dennis Gardeck, LAC Teair Tart, MIA Jaylin Simpson, TEN David Martin-Robinson, WSH Deatrich Wise Jr.
+- CLEARED: BAL Kaimon Rucker now ESPN Active (full participant Tuesday). DET Brian Branch Monday-night in-game Questionable stub dropped.
+- Not re-added: DAL Malik Hooker Sunday-night inactive leftover (same ESPN Questionable stub).
+- Held: BAL Rashod Bateman OUT (Commissioner's Exempt List, absent from ESPN), NE Harold Landry III OUT (PUP, absent from ESPN). JAX Daniel Faalele ESPN Questionable; pos_base impact 0.25 preserved.

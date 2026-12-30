@@ -1,17 +1,25 @@
 {
-  "pulled": "2026-12-29a",
-  "pulled_et": "2026-12-29 10:16 AM ET (America/New_York)",
-  "phase": "WORKING-TUE",
+  "pulled": "2026-12-30a",
+  "pulled_et": "2026-12-30 10:16 AM ET (America/New_York)",
+  "phase": "WORKING-WED",
   "sources": [
     "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-    "https://www.nfl.com/injuries/league/2026/reg17",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16&year=2026",
-    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=17&year=2026"
+    "https://www.nfl.com/injuries/",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=15&year=2026",
+    "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?seasontype=2&week=16&year=2026"
   ],
-  "note": "WORKING-TUE 2026-12-29a (Tuesday ESPN refresh; Week 16 fully FINAL incl. MNF NYG@DET, no protects; Week 17 open, all 32 clubs play, TNF BAL@CIN Thu 12/31; official sheet Wed ~4pm ET). nfl.com Week 17 URL still redirects to the Week 16 official report, so ESPN working list only. Finished clubs: drop gameday noise; keep multi-week OUT + IR/PUP/NFI. Did not re-add DAL Malik Hooker (Sunday night inactive leftover, still the same ESPN Questionable stub). Held BAL Rashod Bateman OUT (Commissioner's Exempt List, absent from ESPN) and NE Harold Landry III OUT (PUP, absent from ESPN). JAX Daniel Faalele follows ESPN Questionable; pos_base impact 0.25 preserved. CHI Coby Bryant and Zavier Scott now ESPN IR (Week 16 official-Q override not carried). Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. No rumor moves. | prior: WORKING-MON 2026-12-28b (Monday pre-kick MNF inactives; prior seed 2026-12-28a WORKING-MON). NYG@DET MNF tonight 8:15 PM ET: applied official inactives / actives for NYG and DET only; other clubs left at 2026-12-28a. DET: Isiah Pacheco Q->OUT (inactive, ankle); Devin Cochran Q->OUT (inactive, knee); Amon-Ra St. Brown Q->Active (cleared; official Lions report says active); Trevor Nowaske Q->Active ",
-  "espn_timestamp": "2026-12-29T15:15:40Z",
+  "note": "WORKING-WED 2026-12-30a (Wednesday AM ESPN refresh; Week 17 open, all 32 clubs play, TNF BAL@CIN Thu 12/31; official game status Wed ~4pm ET not yet out). nfl.com Week 17 page is up with Tuesday practice participation for TNF BAL@CIN and Saturday WSH@JAX / KC@LAC, but Game Status is blank and Sunday/Monday clubs still say No Injuries Reported, so ESPN working list only. No rumor moves. Finished clubs: drop gameday noise; keep multi-week OUT + IR/PUP/NFI. Did not re-add DAL Malik Hooker (Sunday night inactive leftover, still the same ESPN Questionable stub). Held BAL Rashod Bateman OUT (Commissioner's Exempt List, absent from ESPN) and NE Harold Landry III OUT (PUP, absent from ESPN). JAX Daniel Faalele follows ESPN Questionable; pos_base impact 0.25 preserved. Doubtful = 1.0 out. Preserve manuals. Tier caps QB<=1.5 / All-Pro<=0.5 / other<=0.25 on auto; Madden-first else PFF; floor 0.2x status; Cap team 6.0. | prior: WORKING-TUE 2026-12-29a (Tuesday ESPN refresh; Week 16 fully FINAL incl. MNF NYG@DET, no protects; Week 17 open, all 32 clubs play, TNF BAL@CIN Thu 12/31; official sheet Wed ~4pm E",
+  "espn_timestamp": "2026-12-30T15:15:54Z",
   "teams": {
     "ARI": [
+      {
+        "name": "Jared Harrison-Hunte",
+        "pos": "EDGE1",
+        "status": "IR",
+        "note": "Harrison-Hunte (hamstring) was placed on injured reserve by the Cardinals on Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
       {
         "name": "Wydett Williams Jr.",
         "pos": "S",
@@ -185,8 +193,8 @@
       {
         "name": "Billy Bowman Jr.",
         "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Bowman (hamstring) has been ruled out for Sunday's game against the Buccaneers, Will McFadden of the Falcons' official site reports.",
+        "status": "IR",
+        "note": "The Falcons placed Bowman (hamstring) on injured reserve Tuesday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -277,6 +285,36 @@
     ],
     "BAL": [
       {
+        "name": "Ronnie Stanley",
+        "pos": "LT",
+        "status": "QUESTIONABLE",
+        "note": "Stanley (ankle) was listed as a non-participant at the Ravens' walkthrough practice Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Mike Green",
+        "pos": "LB",
+        "status": "IR",
+        "note": "Coach Jesse Minter said Tuesday that Green (foot) will undergo surgery and should have an \"easy recovery\" during the offseason, Jamison Hensley of ESPN.com reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Jaylinn Hawkins",
+        "pos": "S",
+        "status": "IR",
+        "note": "The Ravens placed Hawkins (back) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "pff"
+      },
+      {
         "name": "Nate Wiggins",
         "pos": "CB1",
         "status": "QUESTIONABLE",
@@ -295,14 +333,6 @@
         "on": true
       },
       {
-        "name": "Kaimon Rucker",
-        "pos": "LB",
-        "status": "QUESTIONABLE",
-        "note": "Rucker (shoulder) was considered to be a limited participant at the Ravens' walkthrough practice Monday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
         "name": "John Jenkins",
         "pos": "IDL",
         "status": "IR",
@@ -310,16 +340,6 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
-        "impact_source": "pff"
-      },
-      {
-        "name": "Jaylinn Hawkins",
-        "pos": "S",
-        "status": "QUESTIONABLE",
-        "note": "Hawkins (back) was listed as a DNP for Monday's walkthrough practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
         "impact_source": "pff"
       },
       {
@@ -350,16 +370,6 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 1.5,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Mike Green",
-        "pos": "LB",
-        "status": "IR",
-        "note": "The Ravens placed Green (foot) on injured reserve Saturday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
         "impact_source": "madden"
       },
       {
@@ -525,7 +535,7 @@
         "name": "Dorian Strong",
         "pos": "DEPTH",
         "status": "NFI",
-        "note": "FINAL TNF. Neck — reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
+        "note": "FINAL TNF. Neck \u2014 reserve/NFI. ESPN summary Out (NFI-R). Depth CB; on for completeness.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401872932",
         "on": true
       }
@@ -535,7 +545,7 @@
         "name": "Darren Waller",
         "pos": "TE1",
         "status": "QUESTIONABLE",
-        "note": "Darren Waller — official Week 16 Game Status DOUBTFUL (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. Waller (knee) did not practice Thursday.",
+        "note": "Darren Waller \u2014 official Week 16 Game Status DOUBTFUL (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. Waller (knee) did not practice Thursday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.3,
@@ -545,7 +555,7 @@
         "name": "Patrick Jones II",
         "pos": "LB",
         "status": "QUESTIONABLE",
-        "note": "Patrick Jones II — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. questionable",
+        "note": "Patrick Jones II \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. questionable",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -553,7 +563,7 @@
         "name": "Ikem Ekwonu",
         "pos": "RT",
         "status": "QUESTIONABLE",
-        "note": "Ikem Ekwonu — official Week 16 Game Status QUESTIONABLE (nfl.com, Fri 12/25 AM); ESPN showed OUT at pull. Ekwonu (knee) could be activated from the reserve/PUP list for Sunday's game against the Steelers, Mike Kaye of ESPN.com reports.",
+        "note": "Ikem Ekwonu \u2014 official Week 16 Game Status QUESTIONABLE (nfl.com, Fri 12/25 AM); ESPN showed OUT at pull. Ekwonu (knee) could be activated from the reserve/PUP list for Sunday's game against the Steelers, Mike Kaye of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -669,6 +679,16 @@
     ],
     "CHI": [
       {
+        "name": "Kyle Monangai",
+        "pos": "RB1",
+        "status": "OUT",
+        "note": "Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) \"will miss some time\" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
         "name": "Clark Phillips III",
         "pos": "CB1",
         "status": "QUESTIONABLE",
@@ -694,16 +714,6 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.23,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Kyle Monangai",
-        "pos": "RB1",
-        "status": "DOUBTFUL",
-        "note": "Monangai is expected to miss 2-to-4 weeks due to the left knee injury that he suffered during a Week 16 win against the Packers, Jeremy Fowler of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
         "impact_source": "madden"
       },
       {
@@ -803,7 +813,7 @@
         "on": true,
         "impact": 0.25,
         "impact_source": "manual",
-        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone — fills missing auto at tier cap."
+        "valuation_note": "W6 FINAL valuation: ESPN Out; with Montez Sweat suspended both starting EDGEs are gone \u2014 fills missing auto at tier cap."
       },
       {
         "name": "Noah Sewell",
@@ -815,6 +825,16 @@
       }
     ],
     "CIN": [
+      {
+        "name": "Samaje Perine",
+        "pos": "RB1",
+        "status": "QUESTIONABLE",
+        "note": "Perine (knee) was listed as a limited participant in Tuesday's practice.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
       {
         "name": "Swayze Bozeman",
         "pos": "LB",
@@ -828,16 +848,6 @@
         "pos": "CB1",
         "status": "QUESTIONABLE",
         "note": "Hill (concussion/shoulder) did not participate in Monday's walkthrough practice.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Samaje Perine",
-        "pos": "RB1",
-        "status": "QUESTIONABLE",
-        "note": "Perine was limited at Monday's walkthrough due to a knee injury.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -885,9 +895,7 @@
         "status": "IR",
         "note": "Davis (hamstring) has been downgraded to out for Sundays game against the Saints, Paul Dehner Jr. of The Athletic reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
+        "on": true
       },
       {
         "name": "Erick All Jr.",
@@ -916,6 +924,16 @@
     ],
     "CLE": [
       {
+        "name": "Maliek Collins",
+        "pos": "IDL",
+        "status": "IR",
+        "note": "The Browns placed Collins (Achilles) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
         "name": "Tyson Campbell",
         "pos": "CB1",
         "status": "QUESTIONABLE",
@@ -932,16 +950,6 @@
         "note": "Browns' head coach said Monday that Hall (concussion) is expected to return to practice in preparation for Week 17, NFL reporter Andrew Siciliano reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Maliek Collins",
-        "pos": "IDL",
-        "status": "OUT",
-        "note": "Collins tore his Achilles during Sunday's overtime loss to Baltimore and will miss the remainder of the campaign, Adam Schefter of ESPN reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
       },
       {
         "name": "Carson Schwesinger",
@@ -1004,7 +1012,7 @@
         "name": "Kendrick Green",
         "pos": "OG",
         "status": "IR",
-        "note": "ir Explicit impact 0 — depth IR; no pos_base fallthrough.",
+        "note": "ir Explicit impact 0 \u2014 depth IR; no pos_base fallthrough.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0,
@@ -1016,7 +1024,7 @@
         "name": "Luke Schoonmaker",
         "pos": "TE1",
         "status": "OUT",
-        "note": "Schoomaker is expected to miss the final two games of the season and is a likely injured reserve candidate with a high ankle sprain, Ian Rapoport of NFL Network reports.",
+        "note": "Schoonmaker sustained a high-ankle sprain in Sunday's 30-24 loss to the Jaguars and is expected to miss the Cowboys' final two games of the season, Ian Rapoport of NFL Network reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1191,8 +1199,8 @@
       {
         "name": "Blake Miller",
         "pos": "RT",
-        "status": "DOUBTFUL",
-        "note": "doubtful",
+        "status": "QUESTIONABLE",
+        "note": "Coach Dan Campbell said Tuesday that Miller (knee) has an \"outside shot\" at returning for Sunday's game against the Bears, Justin Rogers of Detroit Football Network reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -1201,20 +1209,10 @@
       {
         "name": "Chris Hubbard",
         "pos": "OG",
-        "status": "QUESTIONABLE",
-        "note": "Hubbard (knee) will get an MRI on Tuesday, Richard Silva of The Detroit News reports.",
+        "status": "OUT",
+        "note": "Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
-      },
-      {
-        "name": "Brian Branch",
-        "pos": "S",
-        "status": "QUESTIONABLE",
-        "note": "Branch is in concussion protocol, and doctors are \"running studies\" on his torso and back injuries, Jeremy Reisman of PrideOfDetroit.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
       },
       {
         "name": "Jahmyr Gibbs",
@@ -1460,6 +1458,16 @@
     ],
     "HOU": [
       {
+        "name": "Tommy Togiai",
+        "pos": "IDL",
+        "status": "OUT",
+        "note": "Coach DeMeco Ryans said Tuesday that Togiai (hip) will not play Monday night against the Packers, Aaron Wilson of KPRC 2 Houston reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "pff"
+      },
+      {
         "name": "Dylan Horton",
         "pos": "EDGE1",
         "status": "IR",
@@ -1667,20 +1675,10 @@
     ],
     "JAX": [
       {
-        "name": "Daniel Faalele",
-        "pos": "OG",
-        "status": "QUESTIONABLE",
-        "note": "Faalele (ankle) is inactive for Sunday night vs Dallas (ESPN inactive, 2026-12-27 ~6:52 PM ET). Not on the desk injury list; starting G (Week 16 trail-4 snap 69.8%, starter_flag 1). No Madden/PFF match; OG position base 0.25.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "pos_base"
-      },
-      {
         "name": "LeQuint Allen Jr.",
         "pos": "RB1",
         "status": "QUESTIONABLE",
-        "note": "Allen (shoulder) is listed as out for Sunday's game against Dallas.",
+        "note": "Allen (shoulder) was listed as a limited participant at the Jaguars' walkthrough practice Tuesday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -1688,17 +1686,37 @@
         "name": "Travis Hunter",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Jaguars head coach Liam Cohen said Sunday that he expects Hunter (thumb) to be back in action before the beginning of the playoffs, Michael DiRocco of ESPN.com reports.",
+        "note": "Hunter (thumb) was estimated as limited on Tuesday's practice report.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
         "impact_source": "madden"
       },
       {
+        "name": "Jessie Bates III",
+        "pos": "S",
+        "status": "QUESTIONABLE",
+        "note": "Bates (concussion) did not participate at the Jaguars' walkthrough practice Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.5,
+        "impact_source": "madden"
+      },
+      {
         "name": "Brian Thomas Jr.",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Thomas suffered a hamstring injury during Sunday night's 30-24 loss to the Jaguars.",
+        "note": "Thomas (hamstring) was deemed a non-participant in Tuesday's practice walkthrough.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Chris Rodriguez Jr.",
+        "pos": "RB1",
+        "status": "QUESTIONABLE",
+        "note": "Rodriguez (neck) was estimated as a limited participant on Tuesday's practice report.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -1708,9 +1726,27 @@
         "name": "Josh Cameron",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Cameron (head) is being evaluated for a concussion Sunday night against the Cowboys.",
+        "note": "Cameron (neck) was estimated as limited on Tuesday's practice report.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
+      },
+      {
+        "name": "Dennis Gardeck",
+        "pos": "LB",
+        "status": "IR",
+        "note": "The Jaguars placed Gardeck (biceps) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Daniel Faalele",
+        "pos": "OG",
+        "status": "QUESTIONABLE",
+        "note": "Faalele (ankle) is inactive for Sunday night vs Dallas (ESPN inactive, 2026-12-27 ~6:52 PM ET). Not on the desk injury list; starting G (Week 16 trail-4 snap 69.8%, starter_flag 1). No Madden/PFF match; OG position base 0.25.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "pos_base"
       },
       {
         "name": "Zach Durfee",
@@ -1803,6 +1839,24 @@
     ],
     "KC": [
       {
+        "name": "Felix Anudike-Uzomah",
+        "pos": "EDGE1",
+        "status": "QUESTIONABLE",
+        "note": "doubtful",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Xavier Worthy",
+        "pos": "WR2",
+        "status": "QUESTIONABLE",
+        "note": "Chiefs head coach Andy Reid said that Worthy won't practice Wednesday due to a left shoulder injury, Nate Taylor of ESPN.com reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
         "name": "Omarr Norman-Lott",
         "pos": "IDL",
         "status": "QUESTIONABLE",
@@ -1812,14 +1866,6 @@
         "injury": "NIR (Personal) / Knee",
         "impact": 0.1,
         "impact_source": "manual"
-      },
-      {
-        "name": "Felix Anudike-Uzomah",
-        "pos": "EDGE1",
-        "status": "DOUBTFUL",
-        "note": "doubtful",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
       },
       {
         "name": "Jadon Canady",
@@ -1911,20 +1957,10 @@
     ],
     "LAC": [
       {
-        "name": "RJ Mickens",
-        "pos": "S",
-        "status": "QUESTIONABLE",
-        "note": "R.J. Mickens — official Week 16 Game Status QUESTIONABLE (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
-      },
-      {
         "name": "Tre' Harris",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Tre' Harris — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. Harris (back) didn't participate in Wednesday's practice.",
+        "note": "Harris (back) was limited in Tuesday's practice.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "injury": "Back",
@@ -1932,10 +1968,38 @@
         "impact_source": "manual"
       },
       {
+        "name": "Deane Leonard",
+        "pos": "CB1",
+        "status": "IR",
+        "note": "The Chargers designated Leonard (hand) to return from injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Teair Tart",
+        "pos": "IDL",
+        "status": "IR",
+        "note": "The Chargers placed Tart (hamstring) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
+        "name": "RJ Mickens",
+        "pos": "S",
+        "status": "QUESTIONABLE",
+        "note": "R.J. Mickens \u2014 official Week 16 Game Status QUESTIONABLE (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "pff"
+      },
+      {
         "name": "Daiyan Henley",
         "pos": "LB",
         "status": "QUESTIONABLE",
-        "note": "Daiyan Henley — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
+        "note": "Daiyan Henley \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -1974,14 +2038,6 @@
         "pos": "WR2",
         "status": "IR",
         "note": "The Chargers placed Thompson (hamstring) on injured reserve Saturday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Deane Leonard",
-        "pos": "CB1",
-        "status": "IR",
-        "note": "The Chargers placed Leonard (groin) on injured reserve Thursday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -2205,10 +2261,28 @@
     ],
     "LV": [
       {
+        "name": "Tyler Linderbaum",
+        "pos": "C",
+        "status": "IR",
+        "note": "Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Tim Keenan III",
+        "pos": "IDL",
+        "status": "IR",
+        "note": "The Raiders designated Keenan (knee) for return from injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
         "name": "Michael Mayer",
         "pos": "TE1",
-        "status": "QUESTIONABLE",
-        "note": "Head coach Klint Kubiak ruled out Mayer (knee) for Sunday's contest against the Titans, Heidi Fang of the Las Vegas Review-Journal reports.",
+        "status": "IR",
+        "note": "The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -2235,16 +2309,6 @@
         "impact_source": "madden"
       },
       {
-        "name": "Tyler Linderbaum",
-        "pos": "C",
-        "status": "OUT",
-        "note": "Linderbaum is expected to undergo season-ending bicep surgery, Ryan McFadden of ESPN.com reports Monday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.25,
-        "impact_source": "madden"
-      },
-      {
         "name": "Jackson Powers-Johnson",
         "pos": "OG",
         "status": "IR",
@@ -2253,22 +2317,30 @@
         "on": true,
         "impact": 0.2,
         "impact_source": "madden"
-      },
-      {
-        "name": "Tim Keenan III",
-        "pos": "IDL",
-        "status": "IR",
-        "note": "The Raiders placed Keenan (knee) on injured reserve Saturday.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
       }
     ],
     "MIA": [
       {
+        "name": "Jaylin Simpson",
+        "pos": "S",
+        "status": "IR",
+        "note": "The Dolphins placed Simpson (knee) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Malik Willis",
+        "pos": "QB1",
+        "status": "IR",
+        "note": "The Dolphins placed Willis (core) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
         "name": "Jalen Reagor",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Jalen Reagor — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed DOUBTFUL at pull. Head coach Jeff Hafley said Wednesday that Reagor (groin) is unlikely to suit up Sunday against the Chargers, Joe Schad of The Palm Beach Post reports.",
+        "note": "Jalen Reagor \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed DOUBTFUL at pull. Head coach Jeff Hafley said Wednesday that Reagor (groin) is unlikely to suit up Sunday against the Chargers, Joe Schad of The Palm Beach Post reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -2276,7 +2348,7 @@
         "name": "Jonah Savaiinaea",
         "pos": "OG",
         "status": "QUESTIONABLE",
-        "note": "Jonah Savaiinaea — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. Savaiinaea (ankle) is unlikely to play in Sunday's game against the Chargers, C. Isaiah Smalls II of the Miami Herald reports.",
+        "note": "Jonah Savaiinaea \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. Savaiinaea (ankle) is unlikely to play in Sunday's game against the Chargers, C. Isaiah Smalls II of the Miami Herald reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.1,
@@ -2286,15 +2358,7 @@
         "name": "Zayne Anderson",
         "pos": "S",
         "status": "QUESTIONABLE",
-        "note": "Zayne Anderson — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true
-      },
-      {
-        "name": "Malik Willis",
-        "pos": "QB1",
-        "status": "OUT",
-        "note": "Willis will undergo core muscle surgery and miss the final two games of the regular season, Ian Rapoport of NFL Network reports.",
+        "note": "Zayne Anderson \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -2445,7 +2509,7 @@
         "note": "Oliver (biceps) has been ruled out for Saturday's game against the Commanders, Craig Peters of the Vikings' official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
-        "impact": 0.2,
+        "impact": 0.21,
         "impact_source": "pff"
       },
       {
@@ -2517,7 +2581,7 @@
         "name": "Drake Maye",
         "pos": "QB1",
         "status": "OUT",
-        "note": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) will not practice this week, Doug Kyed of the Boston Herald reports.",
+        "note": "Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "injury": "Fibula",
@@ -2610,7 +2674,7 @@
         "name": "Anfernee Jennings",
         "pos": "EDGE1",
         "status": "QUESTIONABLE",
-        "note": "Anfernee Jennings — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
+        "note": "Anfernee Jennings \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -2675,6 +2739,26 @@
     ],
     "NYG": [
       {
+        "name": "Jaxson Dart",
+        "pos": "QB1",
+        "status": "IR",
+        "note": "Giants head coach John Harbaugh said Tuesday that Dart has looked good during his recent throwing sessions and is \"on schedule\" in his recovery from his Sept. 25 left knee surgery, Mike Garafolo of NFL Network reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.48,
+        "impact_source": "madden"
+      },
+      {
+        "name": "J.J. McCarthy",
+        "pos": "DEPTH",
+        "status": "OUT",
+        "note": "Head coach John Harbaugh confirmed Tuesday that McCarthy fractured his right thumb in Monday's 17-10 loss to the Lions, but the Giants expect him to avoid surgery and potentially return in \"a couple weeks,\" Ryan Dunleavy of the New York Post reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "pff"
+      },
+      {
         "name": "Jon Runyan",
         "pos": "OG",
         "status": "QUESTIONABLE",
@@ -2710,26 +2794,6 @@
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.25,
-        "impact_source": "madden"
-      },
-      {
-        "name": "J.J. McCarthy",
-        "pos": "DEPTH",
-        "status": "QUESTIONABLE",
-        "note": "Giants coach John Harbaugh said during his postgame meeting with the press Monday that he hasn't yet spoken with the trainers about McCarthy, who injured his right hand near the end of the 17-10 loss to Detroit, Connor Hughes of SNY.tv reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
-      },
-      {
-        "name": "Jaxson Dart",
-        "pos": "QB1",
-        "status": "IR",
-        "note": "Giants head coach John Harbaugh confirmed that while Dart (knee) did some throwing Saturday and took part in rehab work during Wednesday's practice, nothing has changed regarding his long-term outlook, Jordan Raanan of ESPN.com reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.48,
         "impact_source": "madden"
       },
       {
@@ -2791,7 +2855,7 @@
       {
         "name": "Dylan Parham",
         "pos": "OG",
-        "status": "DOUBTFUL",
+        "status": "QUESTIONABLE",
         "note": "doubtful",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
@@ -2879,8 +2943,8 @@
       {
         "name": "Jeremiah Trotter Jr.",
         "pos": "LB",
-        "status": "DOUBTFUL",
-        "note": "Trotter sustained a torn ACL in the Eagles' Thursday night loss to the Texans, Tim McManus of ESPN.com reports.",
+        "status": "IR",
+        "note": "The Eagles placed Trotter (Knee) on injured reserve Tuesday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -2997,7 +3061,7 @@
         "name": "Mason Rudolph",
         "pos": "DEPTH",
         "status": "OUT",
-        "note": "Steelers head coach Mike McCarthy said Monday that the team does expect Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.",
+        "note": "Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3099,7 +3163,7 @@
         "name": "Irv Charles",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Irv Charles — official Week 16 Game Status QUESTIONABLE (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
+        "note": "Irv Charles \u2014 official Week 16 Game Status QUESTIONABLE (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3197,7 +3261,7 @@
         "name": "Romello Height",
         "pos": "EDGE1",
         "status": "OUT",
-        "note": "Head coach Kyle Shanahan said Monday that Height has an MCL sprain in his knee that will prevent him from playing in the final two games of the regular season, Nick Wagoner of ESPN.com reports.",
+        "note": "Head coach Kyle Shanahan said Monday that Height has an MCL sprain that will prevent him from playing in the final two games of the regular season, Nick Wagoner of ESPN.com reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3355,7 +3419,7 @@
         "name": "Antoine Winfield Jr.",
         "pos": "S",
         "status": "QUESTIONABLE",
-        "note": "Antoine Winfield Jr. — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. Winfield (ankle) returned to practice Wednesday as a limited participant, Brianna Dix of the Buccaneers' official site reports.",
+        "note": "Antoine Winfield Jr. \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. Winfield (ankle) returned to practice Wednesday as a limited participant, Brianna Dix of the Buccaneers' official site reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.5,
@@ -3365,7 +3429,7 @@
         "name": "Josiah Trotter",
         "pos": "LB",
         "status": "OUT",
-        "note": "Trotter was diagnosed with a torn ACL in his left knee, which he sustained during the Buccaneers' 26-9 win over the Falcons on Sunday, Adam Schefter of ESPN reports.",
+        "note": "Trotter was diagnosed with a torn ACL in his left knee after he was forced out of Sunday's 26-9 win over the Falcons, Adam Schefter of ESPN reports.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -3457,6 +3521,24 @@
     ],
     "TEN": [
       {
+        "name": "David Martin-Robinson",
+        "pos": "TE1",
+        "status": "IR",
+        "note": "The Titans placed Martin-Robinson (undisclosed) on injured reserve Tuesday, Jim Wyatt of the team's official site reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Alontae Taylor",
+        "pos": "CB1",
+        "status": "IR",
+        "note": "The Titans placed Taylor (concussion) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
         "name": "Carnell Tate",
         "pos": "WR2",
         "status": "QUESTIONABLE",
@@ -3470,7 +3552,7 @@
         "name": "Truman Jones",
         "pos": "EDGE1",
         "status": "QUESTIONABLE",
-        "note": "Truman Jones — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. questionable",
+        "note": "Truman Jones \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); ESPN showed QUESTIONABLE at pull. questionable",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
       },
@@ -3478,17 +3560,7 @@
         "name": "John Franklin-Myers",
         "pos": "IDL",
         "status": "QUESTIONABLE",
-        "note": "John Franklin-Myers — official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "madden"
-      },
-      {
-        "name": "Alontae Taylor",
-        "pos": "CB1",
-        "status": "QUESTIONABLE",
-        "note": "Taylor (concussion) has been ruled out ahead of Sunday's game against the Raiders.",
+        "note": "John Franklin-Myers \u2014 official Week 16 Game Status OUT (nfl.com, Fri 12/25 AM); not on ESPN list at pull.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -3593,20 +3665,10 @@
     ],
     "WSH": [
       {
-        "name": "Charles Omenihu",
-        "pos": "EDGE1",
+        "name": "Amik Robertson",
+        "pos": "CB1",
         "status": "QUESTIONABLE",
-        "note": "Omenihu (calf) has been ruled out for Saturday's Week 16 battle versus the Vikings, Tashan Reed of The Washington Post reports.",
-        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
-        "on": true,
-        "impact": 0.2,
-        "impact_source": "pff"
-      },
-      {
-        "name": "Quan Martin",
-        "pos": "S",
-        "status": "DOUBTFUL",
-        "note": "doubtful",
+        "note": "Robertson (ankle) was limited in Tuesday's practice.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true,
         "impact": 0.2,
@@ -3616,9 +3678,47 @@
         "name": "Treylon Burks",
         "pos": "WR2",
         "status": "QUESTIONABLE",
-        "note": "Burks (quadriceps) won't play Saturday against Minnesota, Tashan Reed of The Washington Post reports.",
+        "note": "Burks (quadriceps) did not practice Tuesday.",
         "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
         "on": true
+      },
+      {
+        "name": "Stefon Diggs",
+        "pos": "WR2",
+        "status": "QUESTIONABLE",
+        "note": "Diggs (illness) was listed as a non-participant on Tuesday's injury report.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.25,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Deatrich Wise Jr.",
+        "pos": "EDGE1",
+        "status": "IR",
+        "note": "The Commanders placed Wise (shoulder) on injured reserve Tuesday.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true
+      },
+      {
+        "name": "Quan Martin",
+        "pos": "S",
+        "status": "QUESTIONABLE",
+        "note": "doubtful",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "madden"
+      },
+      {
+        "name": "Charles Omenihu",
+        "pos": "EDGE1",
+        "status": "QUESTIONABLE",
+        "note": "Omenihu (calf) has been ruled out for Saturday's Week 16 battle versus the Vikings, Tashan Reed of The Washington Post reports.",
+        "source": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "on": true,
+        "impact": 0.2,
+        "impact_source": "pff"
       },
       {
         "name": "Drew Stevens",
@@ -3738,5 +3838,5 @@
       }
     ]
   },
-  "stamp": "2026-12-29a"
+  "stamp": "2026-12-30a"
 }
